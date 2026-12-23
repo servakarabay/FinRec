@@ -15,7 +15,7 @@ FILES = [
     "data/external/company_sectors.csv", "data/external/kap_line_items.csv",
     "data/external/company_links.csv", "data/external/kap_business_lines.csv",
     "artifacts/engine_settings.json", "artifacts/reference_scorer.json", "artifacts/knn_training_profiles.csv",
-    "outputs/16_all_models_common_protocol.csv", "outputs/14_hw3_original_protocol_reproduction.csv"]
+    "outputs/sub_strategies_2025.csv", "outputs/16_all_models_common_protocol.csv", "outputs/14_hw3_original_protocol_reproduction.csv"]
 
 if __name__ == "__main__":
     if len(sys.argv) not in (2, 3):
