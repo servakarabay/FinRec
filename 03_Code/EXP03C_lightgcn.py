@@ -49,7 +49,7 @@ def bpr_loss_grad(E0, M, n, u, i, j, reg):
 
 
 def train(s, ids, count, layers, edges, reg, seed):
-    """Best validation epoch of one model: (validation NDCG@3, epoch, profile scores)."""
+    """Best validation epoch of one model: (validation NDCG@3, epoch, profile scores, company embeddings)."""
     B = (count > 0).astype(float)
     M, n = propagation(B if edges == "binary" else count, layers), len(B)
     rng = np.random.default_rng(seed)
@@ -68,7 +68,7 @@ def train(s, ids, count, layers, edges, reg, seed):
             P = to_profiles(s, ids, count, E[:n] @ E[n:].T)
             v = ndcg(s, P, s.val).mean()
             if best is None or v > best[0] + 1e-9:
-                best, wait = (v, t, P), 0
+                best, wait = (v, t, P, E[:n]), 0
             else:
                 wait += 1
                 if wait >= PATIENCE:
@@ -97,7 +97,7 @@ def main():
         for q in SEEDS:
             with common.start_run("EXP03C", __file__, f"LightGCN, {L} layers", {"layers": L, "edges": edges, "l2": reg, "dim": DIM, "lr": LR},
                                   seed=q, scenario=HISTORY, notes="seconds covers scoring only; the grid is trained once for all runs") as run:
-                v, epoch, P = out[(L, edges, reg, q)]
+                v, epoch, P, _ = out[(L, edges, reg, q)]
                 run["other_metrics"] = {"best_epoch": epoch}
                 score_run(run, s, P)
                 run["output_path"] = common.save_predictions(s, P, f"EXP03C_lightgcn_L{L}_seed{q}")

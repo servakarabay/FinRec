@@ -35,7 +35,8 @@ def main():
     with common.start_run("EXP03D", __file__, "Comparison with history-only baselines", {"n_boot": 2000, "n_perm": N_PERM},
                           seed=common.SEED, scenario=HISTORY) as run:
         models = {}
-        done = [r for r in common.read_registry() if r["status"] == "executed" and r["scenario"] == HISTORY and r["test_ndcg"]]
+        done = [r for r in common.read_registry() if r["status"] == "executed" and r["scenario"] == HISTORY and r["test_ndcg"]
+                and r["experiment_id"].startswith(("BASE", "EXP03")) and r["output_path"].startswith("04_Results/predictions/")]
         for r in done:
             if r["experiment_id"] not in GRAPH:
                 P = scores(s, r)
