@@ -106,6 +106,11 @@ def T(caption, head, rows, widths, bold=()):
     t.alignment, t.autofit = WD_TABLE_ALIGNMENT.CENTER, False
     for j, w in enumerate(widths):
         t.columns[j].width = Cm(w)
+    margins = OxmlElement("w:tblCellMar")
+    for side in ("left", "right"):
+        e = OxmlElement(f"w:{side}"); e.set(qn("w:w"), "20"); e.set(qn("w:type"), "dxa"); margins.append(e)
+    look = t._tbl.tblPr.find(qn("w:tblLook"))
+    look.addprevious(margins) if look is not None else t._tbl.tblPr.append(margins)
     for i, row in enumerate([head] + rows):
         trp = t.rows[i]._tr.get_or_add_trPr()
         trp.append(OxmlElement("w:cantSplit"))
@@ -120,7 +125,7 @@ def T(caption, head, rows, widths, bold=()):
             pr = c._tc.get_or_add_tcPr()
             mar = OxmlElement("w:tcMar")
             for side in ("left", "right"):
-                e = OxmlElement(f"w:{side}"); e.set(qn("w:w"), "45"); e.set(qn("w:type"), "dxa"); mar.append(e)
+                e = OxmlElement(f"w:{side}"); e.set(qn("w:w"), "20"); e.set(qn("w:type"), "dxa"); mar.append(e)
             b = OxmlElement("w:tcBorders")
             for side, on in (("top", i == 0), ("bottom", i in (0, len(rows)))):
                 if on:
@@ -188,8 +193,8 @@ short = {MAIN: "Two-tower + NeuMF", "Two-tower retriever only": "Two-tower only"
          "LightGCN, 1 layer": "LightGCN, 1 layer", "SVD": "SVD (best base)"}
 order = sorted(order, key=lambda k: -ev.loc[k, "test_NDCG@3"])
 T("Table 1. History-only models, FY2025, 602 firms, metrics at 3. Δ is against SVD. R@1 = Recall@1.", ["Model", "NDCG", "R@1", "MRR", "Δ", "p", "Runs"],
-  [[short.get(k, k), f3(ev.loc[k, "test_NDCG@3"]), f3(ev.loc[k, "test_Recall@1"]), f3(ev.loc[k, "test_MRR@3"]), "" if k == base else sg(ev.loc[k, "difference_vs_best"], 3),
-    "" if k == base else pv(ev.loc[k, "p_sign_flip_vs_best"]), span(ev.loc[k, "run_ids"])] for k in order], [2.45, .95, .8, .8, .95, .95, 1.5], bold=(order.index(MAIN),))
+  [[short.get(k, k), f3(ev.loc[k, "test_NDCG@3"]), f3(ev.loc[k, "test_Recall@1"]), f3(ev.loc[k, "test_MRR@3"]), "–" if k == base else sg(ev.loc[k, "difference_vs_best"], 3),
+    "–" if k == base else pv(ev.loc[k, "p_sign_flip_vs_best"]), span(ev.loc[k, "run_ids"])] for k in order], [2.8, .9, .75, .8, .9, .9, 1.3], bold=(order.index(MAIN),))
 g = ev.loc[["Random walk with restart", "P3alpha", "RP3beta", "LightGCN, 1 layer", "DeepWalk"]]
 P(f"Table 1 shows uncorrected p-values. The main model leads SVD by {f4(m.difference_vs_best)} (95% interval {f4(m.ci95_low_vs_best)} to {f4(m.ci95_high_vs_best)}; {rid('EVAL04')}). With 602 firms a gap of about "
   f"{power:.3f} would be needed for an 80% chance of detection, so we can neither claim a win nor rule out a small one. The five graph models trail SVD, and each gap stays significant after correction "
