@@ -56,7 +56,7 @@ def report(company, cap=None):
     else:
         out += ["   no link, so graph models can only return the average order"]
     out += ["", "Other models on the same information"]
-    out += [f"   {m:<24}{order(np.mean(v[3], 0)[i])}" for m, v in history_models(s).items() if m in ("Company history", "NMF", "P3alpha", "LightGCN, 1 layer")]
+    out += [f"   {m:<24}{order(np.mean(v[3], 0)[i])}" for m, v in history_models(s).items() if m in ("Company history", "SVD", "P3alpha", "LightGCN, 1 layer")]
     y = s.Y[i]
     out += ["", "FY2025 labels, for checking only: " + "  ".join(f"{a} {'-' if np.isnan(v) else int(v)}" for a, v in zip(common.S, y)),
             "The labels are a rule of reported ratios. This is decision support, not investment advice."]

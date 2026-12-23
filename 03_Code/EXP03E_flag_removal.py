@@ -46,12 +46,13 @@ def settings():
     return out
 
 
-def nmf(s):
-    from surprise import NMF, Dataset, Reader
+def factorization(s, kind, params, seed):
+    import surprise
+    from surprise import Dataset, Reader
     ids, M = training_matrix(s)
     i, j = np.where(np.isfinite(M))
     long = pd.DataFrame({"u": ids[i], "i": np.array(common.S)[j], "r": M[i, j]})
-    m = NMF(n_factors=20, n_epochs=50, random_state=42).fit(Dataset.load_from_df(long, Reader(rating_scale=(1, 5))).build_full_trainset())
+    m = getattr(surprise, kind)(**params, random_state=seed).fit(Dataset.load_from_df(long, Reader(rating_scale=(1, 5))).build_full_trainset())
     return with_fallback(s, B.expand(s, ids, np.array([[m.predict(u, k).est for k in common.S] for u in ids])))
 
 
@@ -69,6 +70,7 @@ def models(cfg):
         ids, M = training_matrix(s, "mean" if c["graph"].startswith("weighted") else "count")
         return with_fallback(s, B.expand(s, ids, B.random_walk_scores(M, c["restart"], c["popularity_lift"])))
 
+    mf = lambda kind: [lambda s, q=q: factorization(s, kind, cfg[f"{kind}, tuned"], q) for q in SEEDS]
     g = cfg["LightGCN, 1 layers"]
     lgcn = lambda q: lambda s: lightgcn(s, *positives(s), 1, g["edges"], g["l2"], q)[2]
     t, n = cfg["Two-tower retriever only"], cfg["Two-tower + NeuMF, C=3"]
@@ -80,7 +82,8 @@ def models(cfg):
             return profile_scores(s, fit(NeuMF, data, ev, n["dim"], n["weight_decay"], q, r, 3))
         return f
 
-    return {"Company history": [lambda s: history_scores(s, cfg["Company history"]["gamma"])], "NMF": [nmf], "Random walk with restart": [rwr],
+    return {"Company history": [lambda s: history_scores(s, cfg["Company history"]["gamma"])], 
+            "NMF": mf("NMF"), "SVD": mf("SVD"), "Random walk with restart": [rwr],
             "P3alpha": walk("P3alpha"), "RP3beta": walk("RP3beta"), "LightGCN, 1 layer": [lgcn(q) for q in SEEDS],
             "Two-tower + NeuMF": [main(q) for q in SEEDS]}
 

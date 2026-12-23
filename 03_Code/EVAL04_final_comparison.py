@@ -1,4 +1,4 @@
-"""EVAL04 - One table for every history-only model on the same 602 test firms (FY2025), plus the hardest-to-read numbers.
+"""EVAL04 - One table for every history-only model on the same 602 test firms (FY2025).
 
 Best baseline = highest FY2024 NDCG@3 among BASE runs. Paired tests against it are Holm-corrected over all other models.
 Models that read the ratios of the scored year (MAIN01, EXP02) stay out: the label is a rule of those ratios."""
@@ -12,7 +12,8 @@ from EXP02B_main_model_ablations import holm
 from EXP03D_comparison import paired
 from EXP05_business_rule import first_share
 
-NAMES = {"HW3 NMF": "NMF", "HW3 SVD": "SVD", "LightGCN, 1 layers": "LightGCN, 1 layer"}
+NAMES = {"HW3 NMF": "NMF, HW3 settings", "HW3 SVD": "SVD, HW3 settings", "NMF, tuned": "NMF", "SVD, tuned": "SVD", "LightGCN, 1 layers": "LightGCN, 1 layer"}
+WEEK12 = "NMF, HW3 settings"
 SKIP = tuple(f"LightGCN, {L} layers" for L in (0, 2, 3, 4)) + ("Main model, mean history only",)
 
 
@@ -49,9 +50,10 @@ def main():
         t["p_holm"] = holm(t.p_sign_flip)
         d = d.merge(t.add_suffix("_vs_best"), left_on="model", right_index=True, how="left").sort_values("test_NDCG@3", ascending=False)
         # A second reference: the baseline that was best in the Week 12 package.
-        w = pd.DataFrame({m: paired(per[m] - per["NMF"]) for m in d.model if m != "NMF"}).T
-        d = d.merge(w.add_suffix("_vs_NMF"), left_on="model", right_index=True, how="left")
-        run["other_metrics"] = {"best_baseline": base, "models": len(d), "test_firms": len(per[base])}
+        w = pd.DataFrame({m: paired(per[m] - per[WEEK12]) for m in d.model if m != WEEK12}).T
+        d = d.merge(w.add_suffix("_vs_week12_NMF"), left_on="model", right_index=True, how="left")
+        se = per["Two-tower + NeuMF, C=3"] - per[base]
+        run["other_metrics"] = {"best_baseline": base, "detectable_difference_80pct_power": round(float(2.8 * se.std(ddof=1) / len(se) ** .5), 6), "models": len(d), "test_firms": len(per[base])}
         run["output_path"] = common.save_csv(d, "EVAL04_final_comparison.csv")
     print(base, "\n", d.drop(columns=["run_ids", "experiment_id"]).round(4).to_string())
 

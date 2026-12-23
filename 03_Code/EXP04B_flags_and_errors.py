@@ -11,7 +11,7 @@ from EVAL01_ranking_metrics import SCENARIO, per_profile
 from EVAL04_final_comparison import history_models
 from EXP03D_comparison import paired
 
-MODELS = ("Two-tower + NeuMF, C=3", "Company history", "NMF", "P3alpha", "LightGCN, 1 layer")
+MODELS = ("Two-tower + NeuMF, C=3", "SVD", "Company history", "P3alpha", "LightGCN, 1 layer")
 
 
 def affected_ids(s):
@@ -63,9 +63,9 @@ def main():
                     continue
                 for name in MODELS:
                     t = per[name]["NDCG@3"][m]
-                    d = paired(t - per["Company history"]["NDCG@3"][m]) if name != "Company history" else {}
+                    d = paired(t - per["SVD"]["NDCG@3"][m]) if name != "SVD" else {}
                     rows.append({"group_type": kind, "group": g, "n": int(m.sum()), "model": name, "test_NDCG@3": t.mean(), "largest_need_ranked_first": per[name]["Top1_accuracy"][m].mean(),
-                                 **{k + "_vs_history": v for k, v in d.items()}})
+                                 **{k + "_vs_SVD": v for k, v in d.items()}})
         run["other_metrics"] = {f"{r.flag}_firm_years": r.firm_years for r in summary.itertuples()}
         run["output_path"] = common.save_csv(pd.DataFrame(rows), "EXP04B_errors_by_group.csv")
     print(summary, "\n", pd.DataFrame(rows).pivot_table(index=["group_type", "group", "n"], columns="model", values="test_NDCG@3").round(3).to_string())
