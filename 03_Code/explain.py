@@ -2,6 +2,7 @@
 
     python explain.py --user C0002          latest year of the company
     python explain.py --user C0002_2025     one company-year, as in the ratings file
+    python explain.py --user C0002 --submission [--cap 0.50]     the history-only model behind submission.csv
 
 The ranking and the reasons come from the FinRec V4 engine (finrec/explain.py). Nothing is trained,
 no score is changed and no run is registered. DATA01_preprocessing.py must have been run once."""
@@ -47,7 +48,10 @@ def report(r) -> str:
 def main():
     a = argparse.ArgumentParser(description="Explain the FinRec recommendations of one company.")
     a.add_argument("--user", required=True, metavar="ID", help="company (C0002) or company-year (C0002_2025)")
-    user = a.parse_args().user
+    a.add_argument("--submission", action="store_true", help="explain the history-only model and the business rule behind submission.csv")
+    a.add_argument("--cap", type=float, help="with --submission: try another cap, for example 0.50")
+    args = a.parse_args()
+    user = args.user
     if not (C.PROCESSED / "company_year_profiles.csv").exists():
         sys.exit("Input missing: run setup_data.py and DATA01_preprocessing.py first.")
     engine = FinRecEngine.load()
@@ -57,6 +61,13 @@ def main():
         sys.exit(f"Error: {e}")
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    if args.submission:
+        import explain_submission
+        try:
+            print(explain_submission.report(company, args.cap))
+        except (LookupError, FileNotFoundError) as e:
+            sys.exit(f"Error: {e}")
+        return
     print(report(engine.recommend_existing_company(company, year)))
 
 
