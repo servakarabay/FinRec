@@ -7,6 +7,9 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
+import re
+import resource
 import sys
 import time
 from contextlib import contextmanager
@@ -20,9 +23,12 @@ ROOT = Path(__file__).resolve().parent
 RAW = ROOT / "data" / "raw"
 PROCESSED = ROOT / "data" / "processed"
 PREVIOUS = ROOT / "data" / "previous_results"
-RESULTS = ROOT.parent / "04_Results"
+OUT = Path(os.environ.get("FINREC_OUT", ROOT.parent)).resolve()      # make_smoke.sh writes to its own folder
+SMOKE = os.environ.get("FINREC_SMOKE") == "1"                        # fewer seeds and settings; never quoted in the report
+RESULTS = OUT / "04_Results"
 PREDICTIONS = RESULTS / "predictions"
-REGISTRY = ROOT.parent / "05_Run_Registry" / "run_registry.csv"
+REGISTRY = OUT / "05_Run_Registry" / "run_registry.csv"
+TRACKING = OUT / "05_Run_Registry" / "mlflow.db"
 RATINGS_FILE = RAW / "FinRec_HW4_FM_Model_Data_with_Split.csv"
 
 SEED = 42
@@ -62,6 +68,38 @@ def next_run_id() -> str:
     return f"R{max(used, default=0) + 1:03d}"
 
 
+def _mlflow():
+    os.environ.setdefault("MLFLOW_DISABLE_AGENT_HINT", "1")
+    os.environ.setdefault("MLFLOW_DISABLE_TELEMETRY", "true")
+    import logging
+    logging.getLogger("alembic").setLevel(logging.ERROR)
+    import mlflow
+    TRACKING.parent.mkdir(parents=True, exist_ok=True)
+    mlflow.set_tracking_uri(f"sqlite:///{TRACKING}")
+    if mlflow.get_experiment_by_name("FinRec") is None:
+        mlflow.create_experiment("FinRec", artifact_location="mlflow-artifacts-not-used")
+    mlflow.set_experiment("FinRec")
+    return mlflow
+
+
+def log_mlflow(row: dict, extra_tags=None):
+    """Copy one registry row to MLflow. The run name is the Run ID, so R042 is found by its name."""
+    mlflow = _mlflow()
+    load = lambda k: json.loads(row[k]) if isinstance(row.get(k), str) and row[k].startswith("{") else row.get(k) or {}
+    with mlflow.start_run(run_name=row["run_id"]):
+        mlflow.set_tags({k: str(row.get(k, "")) for k in ("experiment_id", "run_id", "status", "model", "source_file", "dataset_version",
+                                                          "split", "scenario", "output_path", "notes", "started_utc")} | (extra_tags or {}))
+        mlflow.log_params({k: str(v)[:480] for k, v in {"seed": row.get("seed", ""), **load("parameters")}.items()})
+        m = {k: row.get(k) for k in ("val_ndcg", "test_ndcg", "test_ndcg_ci95_low", "test_ndcg_ci95_high", "test_recall_at_1", "test_mrr", "seconds")}
+        for k, v in {**m, **load("other_metrics")}.items():
+            try:
+                v = float(v)
+            except (TypeError, ValueError):
+                continue
+            if v == v:
+                mlflow.log_metric(re.sub(r"[^\w\-. /]", "_", k), v)
+
+
 @contextmanager
 def start_run(experiment_id, source, model, params=None, seed="", scenario="", notes=""):
     """Register one execution. A failed run is registered as failed and the error is raised."""
@@ -81,6 +119,7 @@ def start_run(experiment_id, source, model, params=None, seed="", scenario="", n
             if isinstance(run.get(k), dict):
                 run[k] = json.dumps(run[k], default=float)
         append_row(run)
+        log_mlflow(run, {"peak_memory_mb": str(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024)})
         print(f"{run['experiment_id']} / {run['run_id']} {run['status']}: {model} "
               f"val={run.get('val_ndcg', '')} test={run.get('test_ndcg', '')} ({run['seconds']}s)")
 
@@ -90,7 +129,7 @@ def save_csv(df: pd.DataFrame, name: str) -> str:
     path = RESULTS / name
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path, index=False, float_format="%.6g")
-    return path.relative_to(ROOT.parent).as_posix()
+    return path.relative_to(OUT).as_posix()
 
 
 def save_predictions(s, P, name) -> str:

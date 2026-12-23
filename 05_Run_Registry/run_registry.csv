@@ -57,7 +57,7 @@ ARCH01,,archived,iALS,not available,FinRec-HW4 sha256:bca2b9b32a4f,"toolkit temp
 ARCH01,,archived,Persistence,not available,FinRec-HW4 sha256:bca2b9b32a4f,"toolkit temporal split, 345 test companies (different protocol, not comparable)",2026,"{""gamma"": 0.25}",,3,,0.956945,0.943711,0.969308,,0.941063,,RecSys Project Table updated(1).xlsx: Results,,,"Copied from the project table; code not available, not re-run"
 ARCH01,,archived,Explicit-MF,not available,FinRec-HW4 sha256:bca2b9b32a4f,"toolkit temporal split, 345 test companies (different protocol, not comparable)","2026,2027,2028","{""dim"": 1, ""reg"": 0.001}",,3,,0.955779,0.94306,0.967627,,0.937842,,RecSys Project Table updated(1).xlsx: Results,,,"Copied from the project table; code not available, not re-run"
 ARCH01,,archived,FinRec-FM,not available,FinRec-HW4 sha256:bca2b9b32a4f,"toolkit temporal split, 345 test companies (different protocol, not comparable)","2026,2027,2028","{""k"": 4, ""reg"": 0.1}",,3,,0.961289,0.949258,0.972272,,0.945411,,RecSys Project Table updated(1).xlsx: Results,,,"Copied from the project table; code not available, not re-run"
-EXP01,,pending,Two-stage,EXP01_two_stage.py,,,,,,,,,,,,,,,,,Not implemented; no run and no result
-EXP05,,pending,Business rule,EXP05_business_rule.py,,,,,,,,,,,,,,,,,Not implemented; no run and no result
-EXP06,,pending,Submission,EXP06_submission.py,,,,,,,,,,,,,,,,,Not implemented; no run and no result
-EXP03,,pending,Flag removal,EXP03_graph_models.py,,,,,,,,,,,,,,,,,Not implemented; no run and no result
+EXP01,,superseded,Two-stage,EXP01_two_stage.py,,,,,,,,,,,,,,,,,Pending in the Week 12 package; FinRec version done from R042 on. The issued-data version is still open.
+EXP05,,superseded,Business rule,EXP05_business_rule.py,,,,,,,,,,,,,,,,,Pending in the Week 12 package; FinRec version done from R042 on. The issued-data version is still open.
+EXP06,,superseded,Submission,EXP06_submission.py,,,,,,,,,,,,,,,,,Pending in the Week 12 package; FinRec version done from R042 on. The issued-data version is still open.
+EXP03,,superseded,Flag removal,EXP03_graph_models.py,,,,,,,,,,,,,,,,,Pending in the Week 12 package; FinRec version done from R042 on. The issued-data version is still open.
