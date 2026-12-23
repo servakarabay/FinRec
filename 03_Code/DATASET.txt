@@ -1,0 +1,20 @@
+FinRec dataset
+==============
+Dataset link: NOT ADDED YET (no link is recorded in the project files)
+Before sharing: check that the KAP terms and the course rules allow it, and limit access to the instructor if needed.
+Original source: Public Disclosure Platform (KAP), https://www.kap.org.tr
+
+The files are not included in this package. setup_data.py copies them from FinRec_Engine_v4.zip.
+
+SHA-256                                                           File in 03_Code/
+bca2b9b32a4f51b265d96fdd12f4f1bd7b1272990a7b5d185276969522b5a3e8  data/raw/FinRec_HW4_FM_Model_Data_with_Split.csv
+70164feae6987b9915fef674367472950df867cbab8790962de0e2f5af723f0a  data/raw/FinRec_Surprise_Data.xlsx
+90d3dc8099294039ab01405c40a54e4e6ddc68e53e461ee6c80e00e9424f3c53  data/external/company_links.csv
+c7435f1e4efe87c6a1a8258c41c3357fc6ff43f2dc157b5ce8e69130214420ed  data/external/company_sectors.csv
+86082a1cbdb4c4fca0f45397af65e91bf18f368ed18ba93e4e4b3bb753e7a0b5  data/external/kap_balance_structure.csv
+2670cb1acf110e641a49e68b826d307503a55493992b8d5faeb26dd97ee95a8e  data/external/kap_business_lines.csv
+c7e01cf8a2723eff78d43755275c657b3b91dd9ca602175a7e9ee4839015c40f  data/external/kap_line_items.csv
+b7e86c96f03603089284d9fb37139796943374e3816d5303add60720efee52bf  data/external/kap_verified_filings.csv
+8628e58c28752b595e5c7f5ae99dd03e2b027ecff82b4467e8f9b7fd0e9dd4c1  artifacts/engine_settings.json
+24e8bf6e2772bc1ed0a0132c5f771c28f07a5b7590d686c8cb7abf275dac4d4f  artifacts/knn_training_profiles.csv
+306c2dfe51daf81fb667cf5b854f63ed45566bd09f88fd90bbbf1167f4eb7339  artifacts/reference_scorer.json

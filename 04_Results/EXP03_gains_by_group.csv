@@ -1,0 +1,7 @@
+model,run_id,group,n,NDCG@3,best_baseline,gain_vs_best_baseline
+Random walk with restart,R014,no training history,97,0.922123,HW3 NMF,0
+Random walk with restart,R014,1-2 training years,114,0.918927,HW3 NMF,-0.01542
+Random walk with restart,R014,3-4 training years,391,0.932498,HW3 NMF,-0.00143487
+DeepWalk,R015,no training history,97,0.922123,HW3 NMF,0
+DeepWalk,R015,1-2 training years,114,0.906893,HW3 NMF,-0.0274531
+DeepWalk,R015,3-4 training years,391,0.921857,HW3 NMF,-0.0120752

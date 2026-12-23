@@ -1,0 +1,5 @@
+03_Code/data/
+03_Code/artifacts/
+__pycache__/
+smoke_output/
+.venv/

@@ -1,0 +1,4 @@
+model,run_id,selected_on,before,after,score_before,score_after
+Rule v2 reference,R017,validation NDCG@3,pooled reference,regime reference,0.947639,0.981706
+Feature-kNN,R018,validation MAE,"percentile, k=20, distance","percentile, k=5, distance",0.481282,0.450665
+Feature-FM,R019,validation MAE,"factors=8, reg=0.001","factors=4, reg=0.0",0.499492,0.483355

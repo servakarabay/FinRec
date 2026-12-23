@@ -1,0 +1,22 @@
+model,group,n,test_NDCG@3,gain_vs_best_baseline
+P3alpha,no history,97,0.922123,0
+P3alpha,1-2 years,114,0.917895,-0.0164516
+P3alpha,3-4 years,391,0.931466,-0.00246677
+RP3beta,no history,97,0.922123,0
+RP3beta,1-2 years,114,0.918502,-0.0158449
+RP3beta,3-4 years,391,0.930653,-0.0032801
+"LightGCN, 0 layers",no history,97,0.922123,5.7228e-18
+"LightGCN, 0 layers",1-2 years,114,0.90146,-0.0328869
+"LightGCN, 0 layers",3-4 years,391,0.908557,-0.0253757
+"LightGCN, 1 layers",no history,97,0.922123,5.7228e-18
+"LightGCN, 1 layers",1-2 years,114,0.9164,-0.0179463
+"LightGCN, 1 layers",3-4 years,391,0.930075,-0.00385744
+"LightGCN, 2 layers",no history,97,0.922123,5.7228e-18
+"LightGCN, 2 layers",1-2 years,114,0.896398,-0.037949
+"LightGCN, 2 layers",3-4 years,391,0.919893,-0.0140395
+"LightGCN, 3 layers",no history,97,0.922123,5.7228e-18
+"LightGCN, 3 layers",1-2 years,114,0.896005,-0.0383418
+"LightGCN, 3 layers",3-4 years,391,0.919868,-0.0140647
+"LightGCN, 4 layers",no history,97,0.922123,5.7228e-18
+"LightGCN, 4 layers",1-2 years,114,0.896398,-0.037949
+"LightGCN, 4 layers",3-4 years,391,0.920009,-0.0139232

@@ -1,0 +1,14 @@
+experiment_id,run_id,model,scenario,k,val_ndcg,test_ndcg,test_ndcg_ci95_low,test_ndcg_ci95_high,test_recall_at_1,test_mrr
+BASE05,R008,HW3 NMF,B: history only (ratings up to FY2023),3,0.93953,0.932108,0.923498,0.94052,0.500859,0.881443
+EXP03,R014,Random walk with restart,B: history only (ratings up to FY2023),3,0.937923,0.928256,0.919682,0.936602,0.473797,0.872852
+EXP03,R015,DeepWalk,B: history only (ratings up to FY2023),3,0.924642,0.919067,0.909985,0.928297,0.448024,0.844502
+BASE05,R007,HW3 SVD,B: history only (ratings up to FY2023),3,0.907634,0.903431,0.893385,0.913962,0.388746,0.80756
+BASE01,R003,MostPopular,B: history only (ratings up to FY2023),3,0.879811,0.882451,0.874325,0.891199,0.271478,0.801976
+BASE02,R004,RecentPopular,B: history only (ratings up to FY2023),3,0.879811,0.882451,0.874325,0.891199,0.271478,0.801976
+BASE03,R005,ItemKNN,B: history only (ratings up to FY2023),3,0.876,0.8773,0.866801,0.887352,0.293814,0.756801
+BASE04,R006,EASE^R,B: history only (ratings up to FY2023),3,0.864749,0.868399,0.857778,0.878869,0.272766,0.737973
+MAIN01,R009,Rule v2 base score,A: same-year ratios (also define the label),3,0.981706,0.98208,0.977931,0.986144,0.620704,0.977663
+EXP02,R012,without loss floor,A: same-year ratios (also define the label),3,0.981706,0.98208,0.977931,0.986144,0.620704,0.977663
+MAIN01,R010,Final V4 engine (priority order),A: same-year ratios (also define the label),3,0.971226,0.969033,0.963831,0.974164,0.563144,0.945805
+EXP02,R013,without peer groups,A: same-year ratios (also define the label),3,0.970615,0.964944,0.959141,0.97071,0.53823,0.927405
+EXP02,R011,without accounting-regime reference,A: same-year ratios (also define the label),3,0.947639,0.945045,0.937927,0.952342,0.476375,0.889175

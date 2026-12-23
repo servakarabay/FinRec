@@ -1,0 +1,11 @@
+group_type,group,n_ratings,MAE_rule_v2_test
+item,S2,628,0.229666
+item,S3,608,0.731357
+item,S4,713,0.896577
+user: peer class,corporate,1784,0.615017
+user: peer class,bank,34,0.509104
+user: peer class,finance,46,1.06425
+user: peer class,insurance,12,0.222222
+user: peer class,spv,73,0.849742
+user: company in training,seen,1632,0.628165
+user: company in training,unseen,317,0.640342

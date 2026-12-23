@@ -1,0 +1,21 @@
+statistic,value
+nodes: companies,682
+nodes: strategies,3
+edges,1107
+bipartite density,0.541056
+connected components,164
+"largest component, nodes",522
+isolated companies,163
+companies with 0 strategies,163
+companies with 1 strategies,150
+companies with 2 strategies,150
+companies with 3 strategies,219
+companies linked to S2,314
+companies linked to S3,357
+companies linked to S4,436
+nodes in the 1-core,522
+nodes in the 2-core,372
+nodes in the 3-core,222
+nodes in the 4-core,0
+"Louvain communities, mean of 3 seeds",3
+"Louvain modularity, mean of 3 seeds",0.180869

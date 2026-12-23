@@ -1,0 +1,4 @@
+sample,n,test_NDCG@3
+complete priority ranking (V4 sample),579,0.975075
+"at least one missing score, set to 50",23,0.816948
+all labelled profiles (MAIN01 sample),602,0.969033

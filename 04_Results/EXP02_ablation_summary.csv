@@ -1,0 +1,5 @@
+variant,run_id,val_NDCG@3,test_NDCG@3,test_MAE,difference_vs_full,ci95_low_vs_full,ci95_high_vs_full,p_sign_flip_vs_full
+full rule v2 (MAIN01),R009,0.981706,0.98208,0.630146,,,,
+without accounting-regime reference,R011,0.947639,0.945045,0.778399,-0.0370356,-0.043569,-0.0302472,9.999e-05
+without loss floor,R012,0.981706,0.98208,0.627603,0,0,0,1
+without peer groups,R013,0.970615,0.964944,0.627179,-0.0171368,-0.021792,-0.0124356,9.999e-05

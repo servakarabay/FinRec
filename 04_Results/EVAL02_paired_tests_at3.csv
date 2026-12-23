@@ -1,0 +1,13 @@
+model,run_id,scenario,best_baseline,baseline_run_id,same_information,metric,n,difference,ci95_low,ci95_high,p_sign_flip
+MostPopular,R003,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.0496569,-0.0607603,-0.0384112,9.999e-05
+RecentPopular,R004,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.0496569,-0.0607603,-0.0384112,9.999e-05
+ItemKNN,R005,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.0548084,-0.0657482,-0.0439727,9.999e-05
+EASE^R,R006,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.0637088,-0.0754318,-0.0519763,9.999e-05
+HW3 SVD,R007,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.0286769,-0.038475,-0.0192002,9.999e-05
+Rule v2 base score,R009,A: same-year ratios (also define the label),HW3 NMF,R008,False,NDCG@3,602,0.0499721,0.0405799,0.0594588,9.999e-05
+Final V4 engine (priority order),R010,A: same-year ratios (also define the label),HW3 NMF,R008,False,NDCG@3,602,0.0369252,0.0271742,0.0464146,9.999e-05
+without accounting-regime reference,R011,A: same-year ratios (also define the label),HW3 NMF,R008,False,NDCG@3,602,0.0129366,0.00202499,0.0247984,0.0290971
+without loss floor,R012,A: same-year ratios (also define the label),HW3 NMF,R008,False,NDCG@3,602,0.0499721,0.0405799,0.0594588,9.999e-05
+without peer groups,R013,A: same-year ratios (also define the label),HW3 NMF,R008,False,NDCG@3,602,0.0328353,0.0223792,0.0436047,9.999e-05
+Random walk with restart,R014,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.00385202,-0.00798327,-0.000239051,0.060394
+DeepWalk,R015,B: history only (ratings up to FY2023),HW3 NMF,R008,True,NDCG@3,602,-0.0130417,-0.0204679,-0.00563752,0.00059994

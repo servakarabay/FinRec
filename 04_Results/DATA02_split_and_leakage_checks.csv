@@ -1,0 +1,13 @@
+check,value
+train years end before validation year,pass
+validation year ends before test year,pass
+split equals the split in the ratings file,pass
+no company-year ID in two splits,pass
+score reference uses training years only,pass
+ratings_train,6151
+ratings_validation,2021
+ratings_test,2124
+valid_ratings_test,1949
+ranked_profiles_validation,578
+ranked_profiles_test,602
+ranked_test_companies_unseen_in_train,97
