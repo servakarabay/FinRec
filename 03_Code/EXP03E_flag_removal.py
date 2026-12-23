@@ -149,9 +149,11 @@ def main():
                 if arm == "reference":
                     ref[name] = (t, tops)
                 same = np.mean([(o[unflagged] == ref[name][1][i % len(ref[name][1])][unflagged]).all(1).mean() for i, o in enumerate(tops)])
-                d = paired((t - ref[name][0])[unflagged]) if arm != "reference" else {}
+                use = unflagged & np.isfinite(t)                    # a firm removed in every random draw has no value
+                diff = t - ref[name][0]
+                d = {**paired(diff[use]), "firms_with_history": diff[use & had].mean(), "firms_without_history": diff[use & ~had].mean()} if arm != "reference" else {}
                 rows.append({"model": name, "run_id": run["run_id"], "arm": arm, "firms_removed_from_training": len(in_train) - len(set(setups[0].company[setups[0].train])) if "merged" not in arm else 0,
-                             "test_NDCG@3_unflagged": t[unflagged].mean(), "test_NDCG@3_all": np.nanmean(t), "same_ranking_as_reference": np.nan if arm.endswith("unflagged firms") else same,
+                             "test_firms": int(use.sum()), "test_NDCG@3_unflagged": t[use].mean(), "test_NDCG@3_all": np.nanmean(t), "same_ranking_as_reference": np.nan if arm.endswith("unflagged firms") else same,
                              **{k + "_vs_reference": v for k, v in d.items()}})
             mine = [r for r in rows if r["model"] == name]
             run["test_ndcg"] = round(float(ref[name][0][unflagged].mean()), 6)

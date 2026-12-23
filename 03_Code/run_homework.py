@@ -11,7 +11,7 @@ from pathlib import Path
 DATA = ["DATA01_preprocessing", "DATA02_temporal_split", "DATA03_expanded_catalog"]
 WEEK12 = ["BASE01_mostpopular", "BASE02_recentpopular", "BASE03_itemknn", "BASE04_easer", "BASE05_matrix_factorization", "EXP03_graph_models",
           "EXP03A_graph_statistics", "EXP03B_p3alpha_rp3beta", "EXP03C_lightgcn", "EXP03D_comparison"]
-NEW = ["BASE05B_mf_tuning", "BASE06_history", "EXP01_two_stage", "EXP02B_main_model_ablations", "EXP03E_flag_removal", "EXP03F_depth_diagnostics", "EXP05_business_rule",
+NEW = ["BASE05B_mf_tuning", "BASE06_history", "EXP01_two_stage", "EXP02B_main_model_ablations", "EXP03E_flag_removal", "EXP03F_depth_diagnostics", "FIG01_layer_depth", "EXP05_business_rule",
        "EVAL04_final_comparison", "EXP04B_flags_and_errors", "EXP06_submission", "LOG01_import_week12_runs"]
 
 if __name__ == "__main__":

@@ -1,0 +1,4 @@
+model,run_ids,seeds,val_NDCG@3,test_NDCG@3,test_sd_over_seeds,ci95_low,ci95_high,test_Recall@1,test_Recall@2,test_MRR@3,parameters,train_seconds_per_seed,main_model
+Two-tower retriever only,R052 R053 R054,3,0.951264,0.941619,0.000811102,0.934039,0.949479,0.539948,0.812285,0.911942,2339,2.03898,False
+"Two-tower + NeuMF, C=3",R055 R056 R057,3,0.951213,0.940541,0.00163776,0.933007,0.94842,0.540808,0.806701,0.912085,4188,6.6506,True
+"Two-tower + NeuMF, C=2",R058 R059 R060,3,0.952772,0.941553,0.00212964,0.933979,0.949223,0.541237,0.812285,0.907216,7236,4.41272,False

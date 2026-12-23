@@ -73,7 +73,7 @@ def evaluate(s, P, mask, guard, cap):
 
 
 def figure(d, cap):
-    ink, main, soft = "#1b1f24", "#2a6fb0", "#c9601a"
+    ink, main, soft = "#191919", "#257de0", "#f47230"
     plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 8, "axes.spines.top": False, "axes.spines.right": False})
     fig, ax = plt.subplots(figsize=(3.4, 2.5), dpi=300)
     for split, c, m in (("validation", soft, "s"), ("test", main, "o")):

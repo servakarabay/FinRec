@@ -1,0 +1,12 @@
+sub_strategy_id,2020,2021,2022,2023,2024,2025,indicated_FY2025,name,train_firm_years
+S2.1,388,442,488,545,578,603,209,Debt maturity restructuring,1863
+S2.2,0,0,1,76,568,577,181,Refinancing,77
+S2.3,388,442,488,545,578,603,119,Capital structure optimization,1863
+S2.4,388,442,488,545,578,603,217,Equity strengthening,1863
+S3.1,376,429,473,536,575,595,275,Operating cost optimization,1814
+S3.2,376,428,473,535,568,591,242,Revenue growth,1812
+S3.3,0,0,0,78,568,595,212,Financing cost reduction,78
+S4.1,0,0,0,66,536,553,239,Working capital optimization,66
+S4.2,0,0,0,66,536,557,293,Receivables management,66
+S4.3,0,0,0,69,537,556,279,Inventory management,69
+S4.4,376,428,473,535,568,591,242,Asset utilization,1812
