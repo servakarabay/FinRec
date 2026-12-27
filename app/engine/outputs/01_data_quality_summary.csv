@@ -1,0 +1,16 @@
+﻿check,count
+Company-year profiles in source workbook,3612
+Profiles in original ratings file,3606
+Revenue cell contains a footnote number,276
+  of which banks / finance / insurance,247
+Net income cell also a footnote number (NPM exactly 1),5
+"Immaterial, zero or negative revenue: NPM not interpretable",49
+Bank/finance leverage recovered from the accounting identity,229
+Zero or negative equity,41
+Thin equity (< 1% of assets),96
+Sukuk issuance vehicles (structural leverage),111
+Original ratings computed from an invalid ratio,496
+  S2 ratings affected,226
+  S3 ratings affected,265
+  S4 ratings affected,5
+Total original ratings,10296

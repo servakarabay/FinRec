@@ -1,0 +1,8 @@
+﻿model_a,model_b,metric,split,mean_difference,ci95_low,ci95_high
+Rule v2 (continuous),Feature-kNN,NDCG@3,test,0.00439444,0.00147345,0.00737163
+Rule v2 (continuous),Feature-FM,NDCG@3,test,-1.46205e-05,-0.000452884,0.000511279
+Rule v2 (continuous),NeuMF hybrid (saved),NDCG@3,test,0.0713666,0.0602288,0.0824325
+Rule v2 (continuous),HW4 FM (saved),NDCG@3,test,0.110441,0.0994124,0.121889
+NeuMF hybrid (saved),Strategy mean,NDCG@3,test,0.00150031,-0.001016,0.00399848
+Lagged ridge,Persistence (last year's rating),NDCG@3,test,0.00196585,-0.00349579,0.00767429
+Lagged ridge,Bayesian MF (saved),NDCG@3,test,0.0209324,0.0118484,0.0306659

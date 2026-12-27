@@ -1,0 +1,12 @@
+check,passed
+High-leverage company ranks S2 first with High priority,True
+Weak-profitability company has High S3 and Low S2,True
+Low-vulnerability company receives no High or Medium priority,True
+"New company is ranked without ID, ratings or history",True
+"Negative equity gives High leverage, never Low",True
+Missing margin is reported as insufficient and capped at Medium,True
+Improved ratios lower every priority score,True
+Insufficient data yields no ranking and no composite,True
+Modes A and B give identical vulnerability for 579 companies,True
+Inference code never reads target_rating,True
+Artifacts contain training years only,True

@@ -1,0 +1,164 @@
+{
+  "S2": {
+    "name": "Reduce Debt",
+    "primary_indicator": "Debt-to-Equity = total liabilities / total equity (year-end)",
+    "supporting_indicators": [
+      "equity sign and equity-to-assets",
+      "net result (loss erodes equity)",
+      "short-term share of liabilities (new-company input only)",
+      "interest-bearing debt (optional new-company input)"
+    ],
+    "high_suitability_when": "D/E lies in the worst 20% of the reference peers (V >= 80), or equity is zero or negative",
+    "low_priority_when": "D/E is better than the reference median (V < 50)",
+    "financial_reasoning": "A high ratio of liabilities to equity leaves a thin loss-absorbing buffer; losses raise it further because they reduce equity.",
+    "urgency_rule": "Immediate review: equity <= 0, or High leverage together with a net loss. Near-term: High. Planned: Medium. Monitor: Low.",
+    "limitations": "Total liabilities include trade payables, provisions, advances and deposits, so D/E is not interest-bearing leverage. Liquidity, maturity and debt-service capacity are not measured. For banks and finance companies, liabilities are operating funding and priority is capped at Medium.",
+    "actions": [
+      {
+        "id": "capital_restoration",
+        "title": "Equity restoration assessment",
+        "detail": "Quantify the equity shortfall and obtain a legal assessment of the capital-loss provisions (Turkish Commercial Code, Art. 376)."
+      },
+      {
+        "id": "maturity",
+        "title": "Debt maturity review",
+        "detail": "Short-term items are {st_share:.0%} of total liabilities; map the maturity profile against expected cash inflows."
+      },
+      {
+        "id": "maturity_data",
+        "title": "Obtain the liability breakdown",
+        "detail": "Split total liabilities into interest-bearing debt, trade payables and other items, by maturity, before deciding on any deleveraging route."
+      },
+      {
+        "id": "financing_cost",
+        "title": "Financing cost assessment",
+        "detail": "The company is loss-making and highly levered: isolate finance expenses to test how much of the loss they explain."
+      },
+      {
+        "id": "refinancing",
+        "title": "Refinancing options review",
+        "detail": "The company is profitable: compare refinancing terms and the scope for deleveraging from retained earnings."
+      },
+      {
+        "id": "fin_debt",
+        "title": "Interest-bearing debt check",
+        "detail": "Interest-bearing debt is {fin_share:.0%} of total liabilities; direct the review to {fin_focus}."
+      },
+      {
+        "id": "bank_capital",
+        "title": "Regulatory capital review",
+        "detail": "Assess leverage with capital-adequacy and funding-mix data; D/E alone is not decision-useful for financial institutions."
+      },
+      {
+        "id": "structure",
+        "title": "Capital structure analysis",
+        "detail": "Leverage is above the peer median but not extreme: set a target range before adding new liabilities."
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor leverage",
+        "detail": "No deleveraging action is indicated by D/E; track it annually."
+      }
+    ]
+  },
+  "S3": {
+    "name": "Improve Profitability",
+    "primary_indicator": "Net Profit Margin = net profit / revenue",
+    "supporting_indicators": [
+      "consecutive loss years",
+      "asset turnover",
+      "leverage band"
+    ],
+    "high_suitability_when": "The company reports a net loss, or its margin is in the worst 20% of the reference peers (V >= 80)",
+    "low_priority_when": "Margin is better than the reference median (V < 50)",
+    "financial_reasoning": "A weak or negative margin means revenue does not cover total costs, including finance, tax and monetary items.",
+    "urgency_rule": "Immediate review: loss in two or more consecutive years, or loss with High leverage. Near-term: High. Planned: Medium. Monitor: Low.",
+    "limitations": "Net margin includes one-off, financing, tax and IAS 29 monetary gains or losses, so it is not an operating margin. It is not interpretable when revenue is near zero (investment entities) or for banks and insurers in this dataset.",
+    "actions": [
+      {
+        "id": "loss_decomposition",
+        "title": "Loss decomposition",
+        "detail": "Separate operating, financing, tax and monetary-position items to locate the source of the loss."
+      },
+      {
+        "id": "persistent_loss",
+        "title": "Persistent-loss turnaround review",
+        "detail": "Losses in {loss_streak} consecutive reported years: review the viability of loss-making lines."
+      },
+      {
+        "id": "cost",
+        "title": "Operating cost analysis",
+        "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+      },
+      {
+        "id": "pricing",
+        "title": "Revenue and pricing assessment",
+        "detail": "Assets generate sales at or above the peer median but little is retained: test pricing, product mix and discounts."
+      },
+      {
+        "id": "volume",
+        "title": "Revenue base assessment",
+        "detail": "Asset turnover is also weak: check whether fixed costs are spread over too little revenue."
+      },
+      {
+        "id": "margin",
+        "title": "Profit margin improvement opportunities",
+        "detail": "The company is profitable but below the peer median: prioritise the largest margin gaps by segment."
+      },
+      {
+        "id": "estimated",
+        "title": "Provide interpretable revenue data",
+        "detail": "The margin could not be computed; this rating is estimated from similar companies and must be confirmed."
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor margin",
+        "detail": "No profitability intervention is indicated by the net margin; track it annually."
+      }
+    ]
+  },
+  "S4": {
+    "name": "Improve Asset Efficiency",
+    "primary_indicator": "ROA = net profit / year-end total assets",
+    "supporting_indicators": [
+      "asset turnover = revenue / total assets (DuPont: ROA = margin x turnover)"
+    ],
+    "high_suitability_when": "ROA is negative or in the worst 20% of the reference peers (V >= 80); reinforced when asset turnover is also weak",
+    "low_priority_when": "ROA is better than the reference median (V < 50); weakened when low ROA is explained by margin rather than turnover",
+    "financial_reasoning": "A low return on assets shows that the asset base earns little profit. Asset turnover separates under-used assets from thin margins.",
+    "urgency_rule": "Immediate review: High with weak asset turnover and a net loss. Near-term: High. Planned: Medium. Monitor: Low.",
+    "limitations": "ROA is a return measure, not a turnover measure, and shares its numerator with net margin. IAS 29 restatement raises non-monetary assets. Year-end rather than average assets are used.",
+    "actions": [
+      {
+        "id": "asset_review",
+        "title": "Low-return asset review",
+        "detail": "Rank asset groups by return and flag idle or non-core items."
+      },
+      {
+        "id": "utilization",
+        "title": "Asset utilization assessment",
+        "detail": "Turnover is {turnover:.2f} against a peer median of {turnover_median:.2f}: check capacity use, receivables and inventory days."
+      },
+      {
+        "id": "margin_first",
+        "title": "Address margin before assets",
+        "detail": "Turnover ({turnover:.2f}) is not the weak link (peer median {turnover_median:.2f}); low ROA is margin-driven, so treat this together with S3."
+      },
+      {
+        "id": "capital_allocation",
+        "title": "Capital allocation review",
+        "detail": "Compare planned investments with the current return on assets before committing capital."
+      },
+      {
+        "id": "estimated",
+        "title": "Provide net profit and total assets",
+        "detail": "ROA could not be computed; this rating is estimated from similar companies and must be confirmed."
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor asset returns",
+        "detail": "No asset-efficiency action is indicated by ROA; track it annually."
+      }
+    ]
+  }
+}
