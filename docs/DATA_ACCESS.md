@@ -25,7 +25,7 @@ content without written permission from MKK. The worked examples and API samples
 ## Data preparation
 
 - 276 company-years had a footnote number in the revenue cell. We corrected 13 from the filings. The other 263 have no usable margin.
-- 496 of the 10,296 ratings rest on an invalid ratio. They stay in the raw file and are excluded from evaluation.
+- 496 of the 10,296 ratings rest on an invalid ratio. They stay in the raw file and are excluded from training and testing in the final experiments.
 - Original values are never overwritten. Missing values stay missing.
 
 Details: `app/engine/docs/AUDIT.md`, `app/engine/docs/DATA_V4.md` and `experiments/docs/DATA_CARD.md`.
