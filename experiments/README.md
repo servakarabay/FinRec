@@ -17,10 +17,12 @@ and no CP1 constraint. Everything here is an adaptation on our own data. `docs/R
 
 ## Set up
     pip install -r 03_Code/requirements.txt
-    python 03_Code/setup_data.py path/to/FinRec_Engine_v4.zip     # the data is not in the repository, see 03_Code/DATASET.txt
+    python ../setup_data.py path/to/FinRec_Data_Package.zip       # the data is not in the repository, see ../docs/DATA_ACCESS.md
+
+Run every command from this folder (`experiments/`).
 
 ## Run
-    ./make_smoke.sh path/to/FinRec_Engine_v4.zip     # whole pipeline, reduced settings, about 4 minutes on 4 CPU cores
+    ./make_smoke.sh                                    # whole pipeline, reduced settings, about 4 minutes on 4 CPU cores
     python 03_Code/run_homework.py                    # steps added after Week 12, full settings, about 11 minutes
     mlflow ui --backend-store-uri sqlite:///05_Run_Registry/mlflow.db
 
