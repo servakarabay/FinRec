@@ -4,4 +4,4 @@ from .recommendation_engine import (FinRecEngine, recommend_existing_company,
                                     recommend_new_company)
 
 __all__ = ["FinRecAdvisor", "FinRecEngine", "recommend_existing_company", "recommend_new_company"]
-__version__ = "3.0.0"
+__version__ = "4.0.0"

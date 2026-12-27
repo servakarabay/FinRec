@@ -1,0 +1,132 @@
+{
+  "non_financial_companies": [
+    {
+      "fiscal_year": 2020,
+      "companies": 388,
+      "with_statement_lines": 0,
+      "by_item": {
+        "current_assets": 0,
+        "cash": 0,
+        "trade_receivables": 0,
+        "inventories": 0,
+        "trade_payables": 0,
+        "short_term_borrowings": 0,
+        "long_term_borrowings": 0,
+        "cost_of_sales": 0,
+        "gross_profit": 0,
+        "operating_profit": 0,
+        "finance_expense": 0,
+        "interest_expense": 0,
+        "operating_cash_flow": 0
+      }
+    },
+    {
+      "fiscal_year": 2021,
+      "companies": 443,
+      "with_statement_lines": 0,
+      "by_item": {
+        "current_assets": 0,
+        "cash": 0,
+        "trade_receivables": 0,
+        "inventories": 0,
+        "trade_payables": 0,
+        "short_term_borrowings": 0,
+        "long_term_borrowings": 0,
+        "cost_of_sales": 0,
+        "gross_profit": 0,
+        "operating_profit": 0,
+        "finance_expense": 0,
+        "interest_expense": 0,
+        "operating_cash_flow": 0
+      }
+    },
+    {
+      "fiscal_year": 2022,
+      "companies": 488,
+      "with_statement_lines": 1,
+      "by_item": {
+        "current_assets": 1,
+        "cash": 1,
+        "trade_receivables": 1,
+        "inventories": 1,
+        "trade_payables": 1,
+        "short_term_borrowings": 1,
+        "long_term_borrowings": 1,
+        "cost_of_sales": 1,
+        "gross_profit": 1,
+        "operating_profit": 1,
+        "finance_expense": 1,
+        "interest_expense": 1,
+        "operating_cash_flow": 1
+      }
+    },
+    {
+      "fiscal_year": 2023,
+      "companies": 545,
+      "with_statement_lines": 78,
+      "by_item": {
+        "current_assets": 78,
+        "cash": 78,
+        "trade_receivables": 78,
+        "inventories": 78,
+        "trade_payables": 78,
+        "short_term_borrowings": 77,
+        "long_term_borrowings": 77,
+        "cost_of_sales": 70,
+        "gross_profit": 78,
+        "operating_profit": 78,
+        "finance_expense": 78,
+        "interest_expense": 48,
+        "operating_cash_flow": 78
+      }
+    },
+    {
+      "fiscal_year": 2024,
+      "companies": 578,
+      "with_statement_lines": 578,
+      "by_item": {
+        "current_assets": 578,
+        "cash": 578,
+        "trade_receivables": 578,
+        "inventories": 577,
+        "trade_payables": 578,
+        "short_term_borrowings": 572,
+        "long_term_borrowings": 574,
+        "cost_of_sales": 560,
+        "gross_profit": 576,
+        "operating_profit": 578,
+        "finance_expense": 568,
+        "interest_expense": 374,
+        "operating_cash_flow": 578
+      }
+    },
+    {
+      "fiscal_year": 2025,
+      "companies": 603,
+      "with_statement_lines": 603,
+      "by_item": {
+        "current_assets": 603,
+        "cash": 603,
+        "trade_receivables": 599,
+        "inventories": 595,
+        "trade_payables": 602,
+        "short_term_borrowings": 587,
+        "long_term_borrowings": 591,
+        "cost_of_sales": 581,
+        "gross_profit": 603,
+        "operating_profit": 603,
+        "finance_expense": 595,
+        "interest_expense": 396,
+        "operating_cash_flow": 603
+      }
+    }
+  ],
+  "sector_source_latest_year": {
+    "kap_official": 560,
+    "kap_business_description": 33,
+    "kap_official_via_member_id": 5,
+    "inferred_from_company_name": 3,
+    "unknown": 2
+  },
+  "note": "Items that are not counted are unknown, not zero."
+}

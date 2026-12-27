@@ -31,6 +31,23 @@ def peer_class(statement_type: pd.Series, name: pd.Series) -> pd.Series:
     return out.mask(name.str.contains("VARLIK KİRALAMA", regex=False), "spv")
 
 
+def load_line_items(fields, path=C.EXTERNAL / "kap_line_items.csv") -> dict:
+    """Collected KAP statement lines per user_id, converted from TL to thousand TL. Filings that failed
+    the reconciliation with the dataset are skipped, so their companies stay "data needed"."""
+    if not path.exists():
+        return {}
+    t = pd.read_csv(path)
+    t = t[t.usable]
+    prior = [c for c in t.columns if c.startswith("prior_")]
+    out = {}
+    for r in t.to_dict("records"):
+        num = lambda ks, cut=0: {k[cut:]: r[k] / 1000 for k in ks if k in r and np.isfinite(r[k])}
+        out[r["user_id"]] = {"items": num(fields), "prior": num(prior, 6), "url": r["source_url"],
+                             "flags": r["flags"].split("; ") if isinstance(r["flags"], str) and r["flags"] else [], "basis": r["basis"],
+                             "mixed_finance_sector": bool(r["mixed_finance_sector"])}
+    return out
+
+
 def load_verified_filings() -> pd.DataFrame:
     """Line items read from original KAP filings (TL), one row per checked company-year."""
     return pd.read_csv(C.EXTERNAL / "kap_verified_filings.csv").set_index("user_id")

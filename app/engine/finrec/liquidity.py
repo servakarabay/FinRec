@@ -1,7 +1,7 @@
 """Liquidity assessment. Reported next to the ranking, never mixed into it.
 
-The bulk dataset has short- and long-term liabilities but no current assets, so a liquidity
-ratio exists only for companies with statement lines (verified filings or user input)."""
+Liquidity ratios need current assets, which come from collected KAP filings or user input.
+Companies without a usable filing stay "Not assessed"; nothing is estimated for them."""
 from __future__ import annotations
 
 import numpy as np
@@ -9,7 +9,7 @@ import numpy as np
 from . import config as C
 
 NAN = float("nan")
-MISSING = ("Current assets are not in the bulk KAP dataset, so current, quick and cash ratios cannot be computed. "
+MISSING = ("Current assets are not available for this company and year, so current, quick and cash ratios cannot be computed. "
            "Only the maturity mix of liabilities is shown, which is not a liquidity measure.")
 
 

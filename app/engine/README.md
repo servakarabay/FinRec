@@ -1,4 +1,4 @@
-# FinRec: Explainable Financial Strategy Recommender (v3.0)
+# FinRec: Explainable Financial Strategy Recommender (v4.0)
 
 Ranks three financial improvement strategies (S2 Reduce Debt, S3 Improve Profitability, S4 Improve Asset
 Efficiency) for companies in Türkiye, for both existing dataset companies and completely new ones.
@@ -6,8 +6,8 @@ Efficiency) for companies in Türkiye, for both existing dataset companies and c
 Outputs are **relative vulnerability indicators and analytical suggestions**. They are not credit ratings,
 bankruptcy probabilities or investment advice, and no financial benefit has been validated.
 
-Version 3 keeps the v2 scoring engine and adds verified KAP corrections, sector peers, liquidity where possible, 11 sub-strategies,
-what-if simulation, a trade-off search and a web-ready backend.
+Version 4 keeps the ranking of v2/v3 unchanged and adds statement lines collected from KAP filings, official sectors, renamed-company links,
+explicit what-if assumptions and an extended API. It is the backend for the web application.
 
 ## Run
 
@@ -15,14 +15,16 @@ what-if simulation, a trade-off search and a web-ready backend.
 pip install -r requirements.txt
 python example_usage.py            # quick recommendations and one what-if
 python run_verification.py         # 11 checks
-python -m pytest -q tests          # 27 tests (the HTTP test needs requirements-api.txt)
+python -m pytest -q tests          # 41 tests (the HTTP tests need requirements-api.txt)
 
 # Rebuild everything, in this order
 python run_pipeline.py             # scores, models, artifacts (about 15 s)
 python run_benchmarks.py           # HW3 and graph models (about 40 s, needs requirements-benchmarks.txt)
-python run_company_reports.py      # full analysis of all 2025 companies (about 30 s)
+python run_company_reports.py      # full analysis of all 2025 companies (about 40 s)
+python run_coverage.py             # v3 against v4: coverage, status changes, ranking check
 python run_verification_v3.py      # worked cases and API examples
 python run_charts.py               # charts (needs matplotlib)
+python run_results_v4.py           # example recommendations, feature check, results workbook (about 1 min)
 ```
 
 ## Use
@@ -40,6 +42,7 @@ a.optimize(company_id="C0063", fiscal_year=2024)
 ```
 
 HTTP: `pip install -r requirements-api.txt && uvicorn api:app`. See `docs/API.md` for fields and interface rules.
+Start the server for a web app on another origin with `FINREC_CORS_ORIGINS=http://localhost:3000`.
 The v2 functions `recommend_existing_company` and `recommend_new_company` still work.
 
 ## The four scores
@@ -63,13 +66,17 @@ Bankruptcy probability is **not** estimated: there are no verified labels.
 | `finrec/benchmarks.py`, `experiments.py`, `models.py`, `evaluation.py` | Model comparison |
 | `api.py` | Optional HTTP layer |
 | `data/raw/` | Unmodified original files |
-| `data/external/` | Verified filing lines, sectors, liability split, each with its source |
+| `data/external/` | `kap_line_items.csv` (collected lines), sectors, renamed companies, liability split, each with its source |
+| `data/previous_results/engine_v3/` | Frozen v3 results used for the before/after comparison |
 | `data/processed/company_year_profiles.csv` | Original and corrected values side by side |
 | `outputs/16_all_models_common_protocol.csv`, `17_base_model_vs_final_engine.csv` | Main evaluation tables |
+| `outputs/FinRec_V4_Results.xlsx` | Start here: coverage, model results, example companies, all recommendations |
+| `outputs/21_coverage_before_after.csv` | Data coverage v3 against v4 |
 | `outputs/recommendations_2025.csv`, `sub_strategies_2025.csv` | 2025 results; `full_analysis_2025.json` has everything |
 | `outputs/*_hypothetical.csv` | Scenario and trade-off calculations, not outcomes |
-| `outputs/verification/` | Worked cases: start with `v3_cases.md` |
+| `outputs/verification/` | Worked cases: start with `v4_example_recommendations.md` |
 | `outputs/charts/`, `outputs/api_examples/` | Charts and sample JSON |
-| `docs/` | `METHODOLOGY.md`, `AUDIT.md`, `API.md`, `CHECKLIST.md` |
+| `docs/` | `API.md`, `DATA_V4.md`, `METHODOLOGY.md`, `AUDIT.md`, `CHECKLIST.md` |
 
-`tools/build_external_data.py` documents how `data/external/` was assembled; its inputs are not needed again.
+`tools/collect_kap_line_items.py` and `tools/collect_kap_members.py` collect more data from KAP; read `docs/DATA_V4.md` first.
+`tools/build_external_data.py` documents how the v3 tables were assembled; its inputs are not needed again.

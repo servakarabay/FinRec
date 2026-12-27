@@ -1,0 +1,83 @@
+﻿sub_strategy_id,status_v3,status_v4,companies
+S2.1,Conditional,Conditional,6
+S2.1,Consider,Consider,1
+S2.1,Not indicated,Consider,33
+S2.1,Not indicated,Not indicated,388
+S2.1,Not indicated,Recommended,5
+S2.1,Recommended,Consider,107
+S2.1,Recommended,Recommended,63
+S2.2,Data needed,Conditional,80
+S2.2,Data needed,Consider,74
+S2.2,Data needed,Data needed,26
+S2.2,Data needed,Not indicated,314
+S2.2,Data needed,Recommended,105
+S2.2,Not indicated,Not indicated,2
+S2.2,Recommended,Recommended,2
+S2.3,Conditional,Conditional,144
+S2.3,Consider,Consider,2
+S2.3,Not indicated,Not indicated,339
+S2.3,Recommended,Not indicated,1
+S2.3,Recommended,Recommended,117
+S2.4,Consider,Consider,52
+S2.4,Not indicated,Not indicated,386
+S2.4,Recommended,Recommended,165
+S3.1,Consider,Consider,17
+S3.1,Consider,Not indicated,41
+S3.1,Consider,Recommended,62
+S3.1,Data needed,Data needed,8
+S3.1,Not assessed,Conditional,2
+S3.1,Not assessed,Not indicated,2
+S3.1,Not indicated,Conditional,2
+S3.1,Not indicated,Consider,31
+S3.1,Not indicated,Not indicated,272
+S3.1,Not indicated,Recommended,2
+S3.1,Recommended,Consider,32
+S3.1,Recommended,Not indicated,1
+S3.1,Recommended,Recommended,131
+S3.2,Consider,Conditional,13
+S3.2,Consider,Consider,140
+S3.2,Data needed,Data needed,8
+S3.2,Not assessed,Not assessed,4
+S3.2,Not indicated,Not indicated,323
+S3.2,Not indicated,Recommended,1
+S3.2,Recommended,Conditional,13
+S3.2,Recommended,Consider,1
+S3.2,Recommended,Recommended,100
+S3.3,Conditional,Conditional,6
+S3.3,Consider,Consider,1
+S3.3,Data needed,Conditional,145
+S3.3,Data needed,Consider,115
+S3.3,Data needed,Data needed,8
+S3.3,Data needed,Not indicated,229
+S3.3,Data needed,Recommended,95
+S3.3,Not indicated,Not indicated,3
+S3.3,Recommended,Recommended,1
+S4.1,Data needed,Consider,129
+S4.1,Data needed,Data needed,11
+S4.1,Data needed,Not applicable,39
+S4.1,Data needed,Not indicated,314
+S4.1,Data needed,Recommended,109
+S4.1,Recommended,Recommended,1
+S4.2,Data needed,Consider,144
+S4.2,Data needed,Data needed,7
+S4.2,Data needed,Not applicable,38
+S4.2,Data needed,Not indicated,264
+S4.2,Data needed,Recommended,147
+S4.2,Recommended,Consider,1
+S4.2,Recommended,Not applicable,1
+S4.2,Recommended,Recommended,1
+S4.3,Data needed,Consider,142
+S4.3,Data needed,Data needed,8
+S4.3,Data needed,Not applicable,39
+S4.3,Data needed,Not indicated,277
+S4.3,Data needed,Recommended,136
+S4.3,Recommended,Recommended,1
+S4.4,Consider,Consider,79
+S4.4,Consider,Not indicated,1
+S4.4,Consider,Recommended,1
+S4.4,Data needed,Data needed,8
+S4.4,Not assessed,Not assessed,4
+S4.4,Not indicated,Consider,1
+S4.4,Not indicated,Not indicated,348
+S4.4,Recommended,Consider,1
+S4.4,Recommended,Recommended,160

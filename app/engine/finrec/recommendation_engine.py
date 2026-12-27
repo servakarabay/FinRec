@@ -17,7 +17,7 @@ import pandas as pd
 
 from . import config as C
 from . import explain
-from .data_preprocessing import load_verified_filings
+from .data_preprocessing import load_line_items, load_verified_filings
 from .financial_scoring import ReferenceScorer, suitability
 from .models import FeatureKNN, LaggedRidge, S
 from .risk_assessment import band, composite
@@ -35,7 +35,7 @@ OPTIONAL = ("interest_bearing_debt",)
 # Optional statement lines: used by the liquidity and sub-strategy layers, never by the ranking.
 DETAIL = ("current_assets", "cash", "trade_receivables", "inventories", "trade_payables",
           "short_term_borrowings", "long_term_borrowings", "cost_of_sales", "gross_profit",
-          "operating_profit", "finance_expense", "operating_cash_flow")
+          "operating_profit", "finance_expense", "interest_expense", "operating_cash_flow")
 DIRECT = ("debt_to_equity", "net_profit_margin", "roa")
 
 
@@ -75,6 +75,7 @@ class FinRecEngine:
         i = self._by_key[(company_id, int(fiscal_year))]
         row = self.profiles.iloc[i].to_dict()
         row["items"] = self._filed_items(row["user_id"])
+        row.update(self._filed_source(row["user_id"]))
         prev = self._by_key.get((company_id, int(fiscal_year) - 1))
         if prev is not None:
             prev = self.profiles.iloc[prev].to_dict()
@@ -87,10 +88,30 @@ class FinRecEngine:
         return {"row": row, "prev": prev, "streak": streak, **self._liability_mix(row)}
 
     def _filed_items(self, user_id) -> dict:
+        """Statement lines in thousand TL. The collected KAP table comes first; the hand-verified filings fill in."""
+        if user_id in self.line_items:
+            return dict(self.line_items[user_id]["items"])
         if user_id not in self.filings.index:
             return {}
         f = self.filings.loc[user_id]
-        return {k: float(f[k]) / 1000 for k in DETAIL if np.isfinite(f[k])}
+        return {k: float(f[k]) / 1000 for k in DETAIL if k in f.index and np.isfinite(f[k])}
+
+    @property
+    def line_items(self) -> dict:
+        if not hasattr(self, "_line_items"):
+            self._line_items = load_line_items(DETAIL)
+        return self._line_items
+
+    def _filed_source(self, user_id) -> dict:
+        """Provenance of the statement lines, and the prior-year column of the same filing."""
+        x = self.line_items.get(user_id)
+        if x:
+            return {"items_source": "kap_filing_collected" if x["basis"] == "own_filing" else "kap_next_filing_comparatives", "items_url": x["url"], "items_flags": x["flags"],
+                    "mixed_finance_sector": x["mixed_finance_sector"], "prior_items": x["prior"]}
+        if user_id in self.filings.index:
+            return {"items_source": "kap_filing_hand_verified", "items_url": self.filings.source_url[user_id], "items_flags": [],
+                    "mixed_finance_sector": False, "prior_items": {}}
+        return {"items_source": None, "items_url": None, "items_flags": [], "mixed_finance_sector": False, "prior_items": {}}
 
     @staticmethod
     def _liability_mix(row) -> dict:
@@ -207,6 +228,8 @@ class FinRecEngine:
         parts = sum(v for v in (it["cash"], it["trade_receivables"], it["inventories"]) if np.isfinite(v))
         if parts > it["current_assets"] * (1 + C.BALANCE_TOLERANCE):
             warnings.append("Cash, receivables and inventories exceed current assets; check the entered amounts.")
+        if it["interest_expense"] > it["finance_expense"] * (1 + C.BALANCE_TOLERANCE):
+            warnings.append("Interest expense exceeds finance expense; check whether part of the interest is shown elsewhere.")
         if it["current_assets"] > self._num(d, "total_assets") * (1 + C.BALANCE_TOLERANCE):
             raise ValueError("current_assets cannot exceed total_assets")
         return {k: v for k, v in it.items() if np.isfinite(v)}

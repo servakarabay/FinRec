@@ -15,7 +15,7 @@ CATALOG = {
         "low_priority_when": "D/E is better than the reference median (V < 50)",
         "financial_reasoning": "A high ratio of liabilities to equity leaves a thin loss-absorbing buffer; losses raise it further because they reduce equity.",
         "urgency_rule": "Immediate review: equity <= 0, or High leverage together with a net loss. Near-term: High. Planned: Medium. Monitor: Low.",
-        "limitations": "Total liabilities include trade payables, provisions, advances and deposits, so D/E is not interest-bearing leverage. Liquidity, maturity and debt-service capacity are not measured. For banks and finance companies, liabilities are operating funding and priority is capped at Medium.",
+        "limitations": "Total liabilities include trade payables, provisions, advances and deposits, so D/E is not interest-bearing leverage. Liquidity, maturity and debt-service capacity are reported separately and do not enter the score. For banks and finance companies, liabilities are operating funding and priority is capped at Medium.",
         "actions": [
             ("capital_restoration", "Equity restoration assessment", "Quantify the equity shortfall and obtain a legal assessment of the capital-loss provisions (Turkish Commercial Code, Art. 376)."),
             ("maturity", "Debt maturity review", "Short-term items are {st_share:.0%} of total liabilities; map the maturity profile against expected cash inflows."),

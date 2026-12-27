@@ -204,73 +204,102 @@ corrected margin (Ünlü S3, Vakıf MKYO S3). Tiryaki 2025 is now fully assessed
 
 ## 10. Sector peers and trends (context, not score)
 
-- *Source.* 596 of 801 companies match a public directory that lists KAP sectors, by exact legal name. 108 are classified from their legal name,
-  6 are unknown, and the rest follow from the statement type. The directory is a secondary source and says it may contain errors. `sector_source`
-  is shown with every comparison.
+- *Source (v4).* KAP's own sector table (kap.org.tr/tr/Sektorler) replaces the public directory used in v3. `sector_source` says how each company was classified:
+
+| `sector_source` | Meaning | Companies | FY2025 non-financial |
+|---|---|---|---|
+| `kap_official` | KAP's sector table, company listed there | 602 | 560 |
+| `kap_official_via_member_id` | Former or respelled name, linked to a listed company by KAP member ID | 44 | 5 |
+| `kap_business_description` | Not in the sector table; line of business stated on the company's KAP page | 34 | 33 |
+| `statement_type` | Bank, insurer or finance company, known from the statement format | 65 | 0 |
+| `company_name_rule` | Lease-certificate (sukuk) vehicles, named as such | 26 | 0 |
+| `inferred_from_company_name` | **Guess from the name**; shown as such by the API | 25 | 3 |
+| `unknown` | No evidence; compared with all companies | 5 | 2 |
+
+- *Renamed companies* keep their KAP member ID. The page of an old filing links to the member's current record, which connects 138 dataset entities
+  into 66 companies with two or more legal names (`data/external/company_links.csv`). The current sector is used for a former name only when it agrees with that name, because some companies
+  changed business with their name (Metemtur tourism became Blume Metal). Links are context: `other_names` and an optional combined history. **They do not feed
+  the trend points of the ranking**, so the ranking stays identical to v3.
+- *Time.* KAP publishes today's sector. For older years it is the best available label, not a historical record.
 - *Groups.* KAP detail sectors, merged only where too small. Comparison uses the same sector and the same year, excludes the company, and falls back
-  to all non-financial companies below 8 peers. In 2025, 17 groups have their own benchmark.
+  to all non-financial companies below 8 peers.
+- *New ratios (v4).* Current and quick ratio, operating margin, borrowings / assets, collection and inventory days, cash cycle, and operating cash flow / assets are compared in the
+  same way. Only companies with collected lines count as peers, so check `n_peers`.
 - *Why it does not enter the score.* Sector sizes in the 2023 reference are small (many below 30), and the original labels are not
-  sector-based, so the gain could not be tested. Sector and general readings agree closely (Spearman 0.84 for D/E, 0.92 for margin, 0.95 for ROA).
-  In 2025, 7 of 129 High-leverage companies are better than their own sector median, a case to read with care.
+  sector-based, so the gain could not be tested. Sector and general readings agree closely (`outputs/20_sector_vs_general_reading.csv`).
 - *Trend* is the change of the vulnerability score within one accounting regime; 15 points is the threshold.
 
-## 11. Liquidity
+## 11. Statement lines and liquidity
 
-Current assets are absent from the bulk data, so **liquidity is not assessed for the dataset as a whole**. The workbook supplies
-short- and long-term liabilities for 3,191 profiles; their mix is shown as maturity structure, not as liquidity. When current
-assets are known (29 verified filings, or a new company that enters them), the engine reports current, quick and cash ratios and operating cash
-flow to short-term liabilities. Cut-offs of 1.0 and 1.5 are conventional, not calibrated. Liquidity never changes the ranking, because it
-can be computed for so few companies.
+Lines come from the filings named by the KAP notification IDs in the workbook. Collection, checks and coverage are in `docs/DATA_V4.md`. They feed liquidity, peers and
+sub-strategies. **They do not enter the score, the ranking or the model comparison**, because 2020-2023 lines are not available for training.
+
+Liquidity needs current assets: current, quick and cash ratio, and operating cash flow / short-term liabilities. The level is a *vulnerability*
+level: High means weak liquidity (current ratio below 1.0; Moderate below 1.5). These cut-offs are conventional, not calibrated.
 
 ## 12. Sub-strategies
 
 A second layer below the three rated strategies. `relevance = min(parent priority, 100) x share of observable signals met`.
-Recommended >= 50, Consider >= 25, Conditional when a feasibility condition fails, Data needed when inputs are missing.
+Recommended >= 50, Consider >= 25, Conditional when a feasibility condition fails, Data needed when inputs are missing, Not applicable when sector accounting differs.
 
-| Sub-strategy | Main rule | Works with bulk data? |
+| Sub-strategy | Signals | Needs collected lines? |
 |---|---|---|
-| S2.1 Debt maturity restructuring | short-term share above peer median, or current ratio < 1 | Yes |
-| S2.2 Refinancing | borrowings >= 30% of liabilities and interest cover < 1.5 | No: borrowings, finance expense, operating profit |
-| S2.3 Capital structure optimization | D/E above, or equity ratio below, the peer median; needs a profit | Yes |
-| S2.4 Equity strengthening | equity <= 0 or < 1% of assets; or High leverage, weak equity ratio and a loss | Yes |
-| S3.1 Operating cost optimization | margin below the peer median while turnover is not; or operating loss | Yes, sharper with operating profit |
-| S3.2 Revenue growth | turnover below the peer median, or down 10% | Yes |
-| S3.3 Financing cost reduction | interest cover < 1.5; loss despite operating profit | No: finance expense, operating profit |
-| S4.1 Working capital optimization | longer cash cycle, negative operating cash flow, or trade capital >= 20% of assets | No: receivables, inventory, payables, cost of sales |
-| S4.2 Receivables management | receivables >= 20% of assets, or longer collection | No: receivables |
-| S4.3 Inventory management | inventory >= 20% of assets, or longer holding | No: inventory, cost of sales |
-| S4.4 Asset utilization | turnover below the peer median and in the weakest third | Yes |
+| S2.1 Debt maturity restructuring | short-term share above peer median; current ratio < 1 | No, sharper with them |
+| S2.2 Refinancing | borrowings >= 30% of liabilities; operating profit / interest < 1.5 (finance expense is used, and named, when interest is not reported) | Yes |
+| S2.3 Capital structure optimization | D/E above, equity ratio below, peer median; needs a profit | No |
+| S2.4 Equity strengthening | equity <= 0 or < 1% of assets; or High leverage, weak equity ratio and a loss | No |
+| S3.1 Operating cost optimization | net margin below peers while turnover is not; operating loss; operating margin below peers | No, sharper with them |
+| S3.2 Revenue growth | turnover below peer median, or down 10% | No |
+| S3.3 Financing cost reduction | operating profit / finance expense < 1.5; loss despite operating profit | Yes |
+| S4.1 Working capital optimization | trade capital >= 20% of assets; negative operating cash flow; cash cycle longer than last year; above peers | Yes |
+| S4.2 Receivables management | receivables >= 20% of assets; collection longer than last year; above peers | Yes |
+| S4.3 Inventory management | inventory >= 20% of assets; holding longer than last year; above peers | Yes |
+| S4.4 Asset utilization | turnover below peer median and in the weakest third | No |
 
-Each result carries formula, observed value, benchmark, conditions, alternatives, amount of the gap, evidence confidence and the information that
-KAP statements cannot supply. The gap is arithmetic: closing it may be impossible or undesirable. Material cut-offs (20%, 30%, 1.5) are expert
-judgement. **There are no labels for this layer, so its accuracy has not been measured and none is claimed.** The original
-three-strategy rating data and model comparison are unchanged.
+- Year-on-year days use the two columns of the *same* filing, which share one purchasing power and one classification.
+- Brokerage houses and investment trusts get no S4.1-S4.3 advice: their receivables and payables are client and settlement balances.
+- Holdings with a finance arm: only commercial receivables, payables and cost of sales are used; `mixed_finance_sector` marks them in the data.
+- The gap amounts are arithmetic: closing them may be impossible or undesirable. Material cut-offs (20%, 30%, 1.5) are expert judgement. **There are no labels for
+  this layer, so its accuracy has not been measured and none is claimed.**
 
-## 13. What-if simulation
+## 13. What-if simulation: assumptions
 
-Nine levers change the statements while assets = liabilities + equity holds, then the same engine re-scores them. Profit
-changes are retained in equity and held as cash. Savings are taxed at 25% once the result is positive (standard rate, PwC Tax Summaries,
-September 2026; a 12.5% rate for pure manufacturers and farmers starts in 2027, so the rate is adjustable). Extra costs get no tax relief. Six presets
-include two stress cases. The result ignores market reaction, transaction cost and lost income, and is marked `hypothetical`.
+Nine levers change the statements while assets = liabilities + equity holds, then the same engine re-scores them. Every response repeats these assumptions
+(`standing_assumptions`), shows what the user changed, and lists the money flows (`cash_effects`).
+
+| Topic | Assumption | User can change |
+|---|---|---|
+| Interest | **Finance expense is not interest**: it also holds exchange losses, bank charges and discounts. Repayment saves nothing unless a rate is stated, and then only on the part that repays borrowings, for a full year. The IAS 29 monetary gain that disappears with the debt is ignored | `interest_rate` |
+| Tax | 25% on extra profit once the result is positive. No loss carry-forward, incentive or minimum tax. Extra costs and losses bring no relief | `tax_rate` |
+| Debt repayment | Book value, no early-repayment charge. Borrowings first (short, then long), then other liabilities; without borrowing data, short-term liabilities first | amounts |
+| Asset sale | Non-current assets at book value; all proceeds repay liabilities; lost income is not deducted. A gain is taxed, a loss is not relieved | `asset_sale_gain_pct` |
+| Equity injection | Paid in cash without issue cost; repays liabilities; is not income | `keep_as_cash` |
+| Cash | Extra after-tax profit is collected in the year, retained and held as cash; working capital does not grow with sales | `incremental_margin` |
+
+The 25% rate is the standard rate (PwC Tax Summaries, reviewed 9 September 2026). Banks and other financial institutions pay 30%, but simulation excludes them. A 12.5% rate for
+pure manufacturers and farmers starts in 2027 and a 10% domestic minimum tax exists; set `tax_rate` when they apply. In v3, repayment order was "short-term items first" and
+no lever mentioned interest; D/E, margin and ROA of v3 scenarios are unchanged, and only the short/long split can differ when borrowings are known.
 
 ## 14. Multi-objective trade-off search
 
 Minimise (1) composite vulnerability, (2) capital effort = (new equity + 0.5 x assets sold) / assets, (3) net margin improvement needed. A grid of
-at most 224 plans is enumerated completely, so the Pareto front is exact for the grid and no evolutionary algorithm is needed. New equity is limited to 40% of
+at most 224 plans is enumerated completely, so the Pareto front is exact for the grid. New equity is limited to 40% of
 liabilities, asset sales to 10% of assets, and margin improvement to the sector's upper quartile (at most 10 points). The *balanced plan* is the
-efficient plan closest to the ideal point after scaling. In 2025, 197 of 213 High-composite companies could arithmetically reach Moderate within
-these limits. That describes the scoring geometry; it does not say that such plans are realistic. The weight 0.5 and equal scaling are preferences.
+efficient plan closest to the ideal point after scaling. No interest saving or tax rate is applied: the margin improvement is an after-tax target.
+`repayment_exceeds_borrowings` marks plans that would also have to repay suppliers. Reaching a lower level describes the scoring geometry; it does not say that a plan
+is realistic. The weight 0.5 and equal scaling are preferences.
 
 ## 15. Limitations
 
 - Labels derive from the same ratios as the inputs. No data show that following a recommendation improves a company.
+- Statement lines cover all non-financial companies in FY2025 and FY2024. Earlier years stay unknown until the collector is run for them.
+- Reported interest exists for 396 of 603 of the FY2025 companies with lines. Others show finance expense only.
+- Interest / year-end borrowings is a rough rate, because borrowings change during the year and IAS 29 restates flows and balances differently.
+- Days on year-end balances are sensitive to season and to large orders near the year-end.
 - Negative equity is always High. This is conservative: Luo et al. (2021) find that many such (US) firms are healthy, so review each case.
-- Liquidity, debt service and five sub-strategies need statement lines that exist here for 29 profiles only.
 - Total liabilities are not financial debt. "Liabilities to repay" may include payables and advances.
 - Sector groups are broad: an IT distributor such as Arena is compared with software companies, which overstates its feasible margin.
-- Finance expense in Turkish statements includes exchange losses, so finance expense / borrowings is not an interest rate.
 - Bank D/E has a small reference (28 profiles) and bank and insurer margins are unavailable.
-- Company IDs follow legal names. A renamed company has two IDs, which cuts its history.
 - The reference is frozen at FY2023 for a clean test. In production it should be refreshed yearly.
 - Some workbook rows mix TL and thousand TL (for example C0240 in 2024). Ratios are unaffected; absolute amounts may be.
 
@@ -285,7 +314,8 @@ these limits. That describes the scoring geometry; it does not say that such pla
 - IFRS Foundation. *Jurisdiction profile: Türkiye* (IAS 29 application and deferral for financial institutions and insurers).
 - Akbank T.A.Ş. Unconsolidated financial statements at 31 December 2023, KAP notification 1246216.
 - Arena Bilgisayar 2023 and 2024 filings: KAP notifications 1248965 and 1392338. All 29 filings are linked in `data/external/kap_verified_filings.csv`.
-- Sector directory: marketvisuals.net, "BIST Şirketleri Rehberi" (accessed 22 December 2026).
+- KAP sector table: kap.org.tr/tr/Sektorler, KAP member pages and filings (accessed 22 December 2026).
+- Sector directory used in v3: marketvisuals.net, "BIST Şirketleri Rehberi" (accessed 22 December 2026).
 - Koren, Y., Bell, R. and Volinsky, C. (2009). Matrix Factorization Techniques for Recommender Systems. *Computer* 42(8), 30-37.
 - Perozzi, B., Al-Rfou, R. and Skiena, S. (2014). DeepWalk: Online Learning of Social Representations. *KDD 2014*.
 - PwC Worldwide Tax Summaries. *Türkiye: Taxes on corporate income* (reviewed 9 September 2026).

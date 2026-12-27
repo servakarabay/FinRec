@@ -13,18 +13,24 @@
 - [x] What-if simulation, six scenarios, exact multi-objective trade-off search
 - [x] Base scoring model and final engine reported separately
 - [x] Backend: `FinRecAdvisor` and an HTTP API with example requests and responses
-- [x] 27 tests, 11 verification checks, worked cases
+- [x] v4: statement lines collected from KAP filings for FY2025 and FY2024, reconciled with the workbook
+- [x] v4: sectors checked against KAP's own table; name-inferred sectors marked; renamed companies linked by KAP member ID
+- [x] v4: what-if and trade-off assumptions explicit; finance expense no longer read as interest
+- [x] v4: ranking of all 2025 companies identical to v3; before/after coverage tables
+- [x] v4: every feature run for all 715 companies of 2025 and for the same figures entered as new companies
+- [x] 41 tests, 11 verification checks, worked cases
 
 ## Not completed, and why
 - [ ] True margins of 247 bank, finance and insurance profiles: no revenue line comparable with sales
-- [ ] Liquidity and five sub-strategies for all companies: statement lines are not in the bulk data
+- [ ] Statement lines for FY2020-2023: collector is ready, about 70 minutes a year at the pace KAP accepts
+- [ ] Statement lines in the ranking model: training years 2020-2023 have none, so the gain cannot be tested
+- [ ] Interest expense for companies that do not report it in the cash flow statement
 - [ ] Rerun of Bayesian MF, GMF and NeuMF: code was not uploaded; saved predictions were used
 - [ ] Popularity, EASE, ItemKNN, BPR-MF and iALS on the common protocol: no code or predictions
 - [ ] Accuracy of sub-strategies: no labels exist
 - [ ] Bankruptcy probability: no verified labels exist
 - [ ] Evidence that strategies improve finances: needs intervention and outcome data
 
-## Next steps (not implemented)
-- Extract current assets, inventory, receivables, borrowings and finance expense in bulk from KAP. This would add most value.
-- Expert review of priority points and sub-strategy cut-offs
-- Web application on top of `api.py`; report and presentation
+## Next step
+- Web application on top of `api.py`
+- Before public hosting: permission from MKK for KAP figures, login or rate limit

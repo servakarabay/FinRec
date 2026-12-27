@@ -19,6 +19,7 @@ Cases 1-3, 5, 6, 10 and 11 are real KAP companies. Cases marked hypothetical use
 - Gap: Debt-to-Equity of 1.50 is the edge of the Moderate band; at constant equity this equals 20,760,303 less total liabilities.
 - Refinancing options review: The company is profitable: compare refinancing terms and the scope for deleveraging from retained earnings.
 - Debt maturity review: Short-term items are 55% of total liabilities; map the maturity profile against expected cash inflows.
+- Interest-bearing debt check: Interest-bearing debt is 30% of total liabilities; direct the review to payables and other operating liabilities.
 
 **S4 Improve Asset Efficiency**: ROA is 6.6% against a reference median of 6.1%; it is lower (more adverse) than about 48% of 545 non-financial peers. Previous year: 8.6%, so the ratio is worse this year.
 - Monitor asset returns: No asset-efficiency action is indicated by ROA; track it annually.
@@ -144,6 +145,7 @@ Warnings:
 - Equity restoration assessment: Quantify the equity shortfall and obtain a legal assessment of the capital-loss provisions (Turkish Commercial Code, Art. 376).
 - Financing cost assessment: The company is loss-making and highly levered: isolate finance expenses to test how much of the loss they explain.
 - Debt maturity review: Short-term items are 99% of total liabilities; map the maturity profile against expected cash inflows.
+- Interest-bearing debt check: Interest-bearing debt is 2% of total liabilities; direct the review to payables and other operating liabilities.
 
 **S3 Improve Profitability**: Net Profit Margin is -17.4% against a reference median of 7.8%; it is lower (more adverse) than about 92% of 534 non-financial peers. The value is negative because the company reported a net loss, which places it in the High band by rule. Previous year: -11.7%, so the ratio is worse this year. Net losses were reported in 6 consecutive available years.
 - Gap: Net Profit Margin of 0.0% is the edge of the Moderate band; at constant revenue this equals 34,884 more net profit.

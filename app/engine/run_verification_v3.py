@@ -1,4 +1,4 @@
-"""Worked examples of the full advisor. Writes outputs/verification/v3_cases.md and API examples."""
+"""Worked examples of the full advisor, same cases as in v3. Writes outputs/verification/v3_cases.md and API examples."""
 import json
 
 from finrec import FinRecAdvisor
@@ -11,13 +11,13 @@ NEW = {"company_name": "Hypothetical Retail Co. (invented figures)", "sector_gro
        "short_term_liabilities": 420_000, "long_term_liabilities": 180_000, "equity": 250_000, "revenue": 700_000, "net_profit": -35_000,
        "total_assets": 850_000, "current_assets": 380_000, "cash": 30_000, "trade_receivables": 190_000, "inventories": 150_000,
        "trade_payables": 120_000, "short_term_borrowings": 240_000, "long_term_borrowings": 140_000, "cost_of_sales": 560_000,
-       "operating_profit": 45_000, "finance_expense": 90_000, "operating_cash_flow": -20_000,
+       "operating_profit": 45_000, "finance_expense": 90_000, "interest_expense": 70_000, "operating_cash_flow": -20_000,
        "previous_year": {"short_term_liabilities": 300_000, "long_term_liabilities": 170_000, "equity": 290_000, "revenue": 690_000,
                          "net_profit": 12_000, "total_assets": 760_000, "trade_receivables": 150_000, "inventories": 140_000,
                          "trade_payables": 125_000, "cost_of_sales": 545_000}}
-cases = [("Arena Bilgisayar 2024 (statement lines verified in the KAP filing)", {"company_id": "C0063", "fiscal_year": 2024}),
-         ("Tiryaki Agro 2025 (statement lines verified in the KAP filing)", {"company_id": "C0684", "fiscal_year": 2025}),
-         ("Arena Bilgisayar 2025 (bulk data only: shows what cannot be assessed)", {"company_id": "C0063", "fiscal_year": 2025}),
+cases = [("Arena Bilgisayar 2024 (statement lines from the KAP filing)", {"company_id": "C0063", "fiscal_year": 2024}),
+         ("Tiryaki Agro 2025 (statement lines from the KAP filing)", {"company_id": "C0684", "fiscal_year": 2025}),
+         ("Arena Bilgisayar 2025 (v3 could not assess liquidity here; v4 can)", {"company_id": "C0063", "fiscal_year": 2025}),
          ("New company with full statement lines (hypothetical)", {"financial_data": NEW})]
 f3 = lambda x: "n/a" if x is None else f"{x:,.3f}"
 pc = lambda x: "n/a" if x is None else f"{x:.1%}"
@@ -58,8 +58,10 @@ dump("metadata.json", a.metadata())
 dump("existing_company_analysis.json", a.analyze_company("C0063", 2024))
 dump("new_company_request.json", NEW)
 dump("new_company_analysis.json", a.analyze_new_company(NEW))
-req = {"company_id": "C0063", "fiscal_year": 2024, "levers": {"equity_injection": 1_000_000, "cost_reduction": 300_000}}
+req = {"company_id": "C0063", "fiscal_year": 2024, "levers": {"equity_injection": 1_000_000, "cost_reduction": 300_000, "interest_rate": 0.35}}
 dump("simulate_request.json", req)
 dump("simulate_response.json", a.simulate(req["levers"], company_id="C0063", fiscal_year=2024))
 dump("optimize_response.json", a.optimize(company_id="C0063", fiscal_year=2024))
+dump("coverage.json", a.coverage())
+dump("history_with_former_name.json", a.history("C0388", include_other_names=True))
 print("v3 cases and API examples written")

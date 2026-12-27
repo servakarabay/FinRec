@@ -1,10 +1,12 @@
 """Optional HTTP layer for the web application:  uvicorn api:app --port 8000   (docs at /docs)
 
 It only translates HTTP to FinRecAdvisor calls. No input is stored."""
+import os
 from functools import lru_cache
 from typing import Any
 
 from fastapi import FastAPI, Query, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -13,6 +15,11 @@ from finrec.advisor import FinRecAdvisor
 
 app = FastAPI(title="FinRec API", version=C.ENGINE_VERSION,
               description="Relative vulnerability indicators and analytical suggestions. Not investment advice.")
+
+
+# Comma-separated origins of the web app, e.g. FINREC_CORS_ORIGINS=http://localhost:3000. Unset: no cross-origin access.
+if origins := [o.strip() for o in os.environ.get("FINREC_CORS_ORIGINS", "").split(",") if o.strip()]:
+    app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"], allow_headers=["Content-Type"])
 
 
 @lru_cache
@@ -44,6 +51,7 @@ class Statement(BaseModel):
     gross_profit: float | None = None
     operating_profit: float | None = None
     finance_expense: float | None = None
+    interest_expense: float | None = Field(None, description="Interest part of finance expense, if known. Finance expense is never read as interest.")
     operating_cash_flow: float | None = None
 
 
@@ -100,6 +108,11 @@ def metadata():
     return advisor().metadata()
 
 
+@app.get("/coverage")
+def coverage():
+    return advisor().coverage()
+
+
 @app.get("/companies")
 def companies(q: str = Query("", max_length=100), sector: str | None = None, year: int | None = None, limit: int = Query(20, ge=1, le=1000)):
     return advisor().search_companies(q, sector, year, limit)
@@ -111,8 +124,8 @@ def company_analysis(company_id: str, fiscal_year: int | None = None):
 
 
 @app.get("/companies/{company_id}/history")
-def company_history(company_id: str):
-    return advisor().history(company_id)
+def company_history(company_id: str, include_other_names: bool = False):
+    return advisor().history(company_id, include_other_names)
 
 
 @app.post("/analysis")

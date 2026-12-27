@@ -1,5 +1,5 @@
 {
-  "engine_version": "v3.0",
+  "engine_version": "v4.0",
   "scoring_version": "v2.0",
   "definitions": {
     "vulnerability_score": "0-100. Share of 2020-2023 reference peers with a better ratio. Relative position, not a probability.",
@@ -12,7 +12,7 @@
       "name": "Reduce Debt",
       "primary_indicator": "Debt-to-Equity = total liabilities / total equity (year-end)",
       "high_suitability_when": "D/E lies in the worst 20% of the reference peers (V >= 80), or equity is zero or negative",
-      "limitations": "Total liabilities include trade payables, provisions, advances and deposits, so D/E is not interest-bearing leverage. Liquidity, maturity and debt-service capacity are not measured. For banks and finance companies, liabilities are operating funding and priority is capped at Medium."
+      "limitations": "Total liabilities include trade payables, provisions, advances and deposits, so D/E is not interest-bearing leverage. Liquidity, maturity and debt-service capacity are reported separately and do not enter the score. For banks and finance companies, liabilities are operating funding and priority is capped at Medium."
     },
     "S3": {
       "name": "Improve Profitability",
@@ -53,7 +53,7 @@
       "sub_strategy_id": "S2.2",
       "name": "Refinancing",
       "parent": "S2",
-      "data_support": "KAP statement lines (verified filings or user input)",
+      "data_support": "KAP statement lines (collected filings or user input)",
       "required": [
         "short_term_borrowings",
         "long_term_borrowings",
@@ -62,10 +62,10 @@
       ],
       "indicators": [
         "borrowings / total liabilities",
-        "operating profit / finance expense",
-        "finance expense / borrowings"
+        "operating profit / interest expense (or / finance expense when interest is not reported)",
+        "interest expense / borrowings"
       ],
-      "rule": "borrowings >= 30% of liabilities, and interest cover < 1.5",
+      "rule": "borrowings >= 30% of liabilities, and cover < 1.5",
       "quantity": "one percentage point lower cost = 1% x total borrowings per year",
       "rationale": "Replacing expensive borrowings lowers the annual charge without changing the amount owed.",
       "outside_data": [
@@ -127,10 +127,11 @@
       ],
       "indicators": [
         "net profit margin",
+        "operating margin",
         "asset turnover",
         "operating profit"
       ],
-      "rule": "margin below the peer median while turnover is at or above it, or an operating loss",
+      "rule": "net or operating margin below the peer median while turnover is at or above it, or an operating loss",
       "quantity": "cost reduction = (peer median margin - margin) x revenue, before tax effects",
       "rationale": "Sales volume is adequate but too little is retained, which points to costs rather than demand.",
       "outside_data": [
@@ -163,40 +164,39 @@
       "sub_strategy_id": "S3.3",
       "name": "Financing cost reduction",
       "parent": "S3",
-      "data_support": "KAP statement lines (verified filings or user input)",
+      "data_support": "KAP statement lines (collected filings or user input)",
       "required": [
         "finance_expense",
         "operating_profit"
       ],
       "indicators": [
         "operating profit / finance expense",
-        "finance expense / revenue"
+        "interest part of finance expense"
       ],
-      "rule": "interest cover < 1.5, or a net loss despite an operating profit",
-      "quantity": "finance expense must fall to operating profit / 1.5 to reach a cover of 1.5",
+      "rule": "operating profit below 1.5 x finance expense, or a net loss despite an operating profit",
+      "quantity": "finance expense must fall to operating profit / 1.5 to be covered 1.5 times",
       "rationale": "The operating business earns a profit that finance expense absorbs.",
       "outside_data": [
-        "split of finance expense into interest and exchange losses"
+        "note disclosure of exchange losses, bank charges and discounts inside finance expense"
       ]
     },
     "S4.1": {
       "sub_strategy_id": "S4.1",
       "name": "Working capital optimization",
       "parent": "S4",
-      "data_support": "KAP statement lines (verified filings or user input)",
+      "data_support": "KAP statement lines (collected filings or user input)",
       "required": [
         "trade_receivables",
         "inventories",
         "trade_payables",
-        "revenue",
-        "cost_of_sales"
+        "revenue"
       ],
       "indicators": [
         "cash conversion cycle = DSO + DIO - DPO",
         "operating cash flow",
         "net trade working capital / revenue"
       ],
-      "rule": "cash conversion cycle longer than last year, negative operating cash flow, or trade working capital >= 20% of assets",
+      "rule": "cash conversion cycle above the peer median or longer than last year, negative operating cash flow, or trade working capital >= 20% of assets",
       "quantity": "one day of the cycle = revenue / 365",
       "rationale": "Cash tied up between paying suppliers and collecting from customers must be financed.",
       "outside_data": [
@@ -207,7 +207,7 @@
       "sub_strategy_id": "S4.2",
       "name": "Receivables management",
       "parent": "S4",
-      "data_support": "KAP statement lines (verified filings or user input)",
+      "data_support": "KAP statement lines (collected filings or user input)",
       "required": [
         "trade_receivables",
         "revenue"
@@ -216,8 +216,8 @@
         "DSO = trade receivables / revenue x 365",
         "receivables / assets"
       ],
-      "rule": "receivables >= 20% of assets, or DSO longer than last year",
-      "quantity": "cash released by 10 days = revenue / 365 x 10",
+      "rule": "DSO above the peer median or longer than last year, or receivables >= 20% of assets",
+      "quantity": "cash released = (DSO - peer median DSO) x revenue / 365",
       "rationale": "Faster collection releases cash without new borrowing.",
       "outside_data": [
         "ageing of receivables",
@@ -228,7 +228,7 @@
       "sub_strategy_id": "S4.3",
       "name": "Inventory management",
       "parent": "S4",
-      "data_support": "KAP statement lines (verified filings or user input)",
+      "data_support": "KAP statement lines (collected filings or user input)",
       "required": [
         "inventories",
         "cost_of_sales"
@@ -237,8 +237,8 @@
         "DIO = inventories / cost of sales x 365",
         "inventories / assets"
       ],
-      "rule": "inventories >= 20% of assets, or DIO longer than last year",
-      "quantity": "cash released by 10 days = cost of sales / 365 x 10",
+      "rule": "DIO above the peer median or longer than last year, or inventories >= 20% of assets",
+      "quantity": "cash released = (DIO - peer median DIO) x cost of sales / 365",
       "rationale": "Slow-moving stock ties up assets and carries storage and write-down cost.",
       "outside_data": [
         "stock ageing",
@@ -332,24 +332,35 @@
       "gross_profit",
       "operating_profit",
       "finance_expense",
+      "interest_expense",
       "operating_cash_flow"
     ]
   },
   "levers": {
     "equity_injection": "New equity in money units, used to repay liabilities (or kept as cash with keep_as_cash=true)",
     "debt_to_equity_conversion": "Liabilities converted into equity, money units",
-    "asset_sale_repayment": "Assets sold at book value or cash on hand, used to repay liabilities, money units",
+    "asset_sale_repayment": "Cash from selling assets (or cash on hand), all used to repay liabilities, money units",
     "maturity_extension": "Short-term liabilities moved to long term, money units",
     "revenue_growth_pct": "Revenue change in percent; extra profit = extra revenue x incremental_margin",
     "cost_reduction": "Operating cost reduction per year before tax, money units",
-    "finance_cost_reduction": "Finance expense reduction per year before tax, money units",
+    "finance_cost_reduction": "Reduction of finance expense per year before tax, e.g. from refinancing, money units",
     "receivable_days_reduction": "Days taken off collection; released cash repays liabilities",
     "inventory_days_reduction": "Days taken off stock holding; released cash repays liabilities"
   },
   "lever_options": {
     "incremental_margin": "Net profit per unit of extra revenue (default: current net margin, not below 0)",
     "tax_rate": "Tax on extra profit (default 25%); not applied while the company stays in loss",
-    "keep_as_cash": "Keep an equity injection as cash instead of repaying liabilities (default false)"
+    "keep_as_cash": "Keep an equity injection as cash instead of repaying liabilities (default false)",
+    "interest_rate": "Yearly interest rate of the repaid borrowings, decimal. Not given: no interest saving is counted",
+    "asset_sale_gain_pct": "Sale price above (+) or below (-) book value, percent of book value (default 0)"
+  },
+  "simulation_assumptions": {
+    "tax": "Extra profit is taxed at the standard Turkish corporate rate of 25% once the result is positive. Tax-loss carry-forwards, incentives, reduced rates and the minimum corporate tax are not modelled. Extra costs and losses bring no tax relief.",
+    "debt_repayment": "Repayment is at book value without early-repayment charges. Borrowings are repaid first (short-term, then long-term), then other liabilities. When borrowings are unknown, short-term liabilities are repaid first.",
+    "interest": "Finance expense is not treated as interest, because it also contains exchange losses and charges. No interest saving is counted unless interest_rate is given; a given rate counts for a full year. The IAS 29 monetary gain lost with repaid debt is ignored.",
+    "asset_sale": "Assets are non-current, are sold at book value unless asset_sale_gain_pct is given, and all proceeds repay liabilities. Income earned by the sold assets is not deducted. A gain is taxed; a loss brings no tax relief.",
+    "equity_injection": "New equity is paid in cash, without issue costs, and repays liabilities unless keep_as_cash is true. It is not income.",
+    "cash": "Extra after-tax profit is fully collected in the year, retained (no dividend) and held as cash. Receivables and inventories do not grow with revenue."
   },
   "scenario_presets": {
     "equity_strengthening": "New equity worth 10% of liabilities, used for repayment",

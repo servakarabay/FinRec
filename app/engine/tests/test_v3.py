@@ -87,7 +87,9 @@ def test_liquidity_needs_current_assets(adv):
     r = adv.analyze_new_company(NEW)["liquidity"]
     assert r["level"] == "High" and r["ratios"]["current_ratio"] == pytest.approx(380 / 420, abs=1e-5)
     assert r["ratios"]["quick_ratio"] == pytest.approx(230 / 420, abs=1e-5)
-    assert adv.analyze_company("C0063", 2025)["liquidity"]["status"] == "insufficient_data"
+    # v3 used Arena 2025 here; v4 collected that filing, so the case is now a company without current assets
+    bare = adv.analyze_new_company({k: v for k, v in NEW.items() if k != "current_assets"})
+    assert bare["liquidity"]["status"] == "insufficient_data" and bare["liquidity"]["ratios"] == {}
     assert adv.analyze_company("C0063", 2024)["liquidity"]["ratios"]["current_ratio"] == pytest.approx(1.0196, abs=1e-4)
     assert adv.analyze_company("C0022", 2025)["liquidity"]["status"] == "not_applicable"
 

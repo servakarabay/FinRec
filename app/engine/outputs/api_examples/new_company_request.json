@@ -18,6 +18,7 @@
   "cost_of_sales": 560000,
   "operating_profit": 45000,
   "finance_expense": 90000,
+  "interest_expense": 70000,
   "operating_cash_flow": -20000,
   "previous_year": {
     "short_term_liabilities": 300000,

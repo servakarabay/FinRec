@@ -6,6 +6,7 @@ from __future__ import annotations
 import math
 
 import numpy as np
+import pandas as pd
 
 from . import config as C
 from . import liquidity, optimization, simulation, substrategies
@@ -45,10 +46,18 @@ def _fold(s):
 class FinRecAdvisor:
     def __init__(self, engine: FinRecEngine | None = None):
         self.engine = engine or FinRecEngine.load()
-        self.peers = PeerBenchmark(self.engine.profiles, self.engine.scorer.transform(self.engine.profiles))
+        self.peers = PeerBenchmark(self.engine.profiles, self.engine.scorer.transform(self.engine.profiles),
+                                   {u: self.engine._filed_items(u) for u in self.engine.profiles.user_id})
+        f = C.EXTERNAL / "company_links.csv"
+        self._links = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["kap_member_id", "company_id", "years_do_not_overlap"])
+        self._links = self._links[self._links.years_do_not_overlap.astype(bool)]
         p = self.engine.profiles.sort_values("fiscal_year")
         g = p.groupby("company_id")
         self._companies = g[["company_name", "ticker", "sector_group", "peer_class"]].last().assign(years=g.fiscal_year.apply(list)).reset_index()
+        lines = {}
+        for u in self.engine.profiles.user_id[self.engine.profiles.user_id.isin(set(self.engine.line_items) | set(self.engine.filings.index))]:
+            lines.setdefault(u.rsplit("_", 1)[0], []).append(int(u.rsplit("_", 1)[1]))
+        self._companies["statement_line_years"] = [sorted(lines.get(c, [])) for c in self._companies.company_id]
         self._key = [_fold(f"{n} {t if isinstance(t, str) else ''} {c}") for n, t, c in
                      zip(self._companies.company_name, self._companies.ticker, self._companies.company_id)]
 
@@ -59,7 +68,7 @@ class FinRecAdvisor:
                       "sub_strategies": {k: {"sub_strategy_id": k, **v} for k, v in substrategies.SUBCATALOG.items()},
                       "sector_groups": self.peers.sectors, "entity_types": C.PEER_CLASSES, "fiscal_years": self.peers.years,
                       "input_fields": {"amounts": AMOUNTS, "ratios_instead_of_amounts": DIRECT, "optional_statement_lines": OPTIONAL + DETAIL},
-                      "levers": simulation.LEVERS, "lever_options": simulation.OPTIONS,
+                      "levers": simulation.LEVERS, "lever_options": simulation.OPTIONS, "simulation_assumptions": simulation.DEFAULTS,
                       "scenario_presets": {k: v["label"] for k, v in simulation.PRESETS.items()}})
 
     def search_companies(self, text="", sector=None, year=None, limit=20) -> list[dict]:
@@ -70,6 +79,25 @@ class FinRecAdvisor:
                 if len(out) >= limit:
                     break
         return clean(out)
+
+    def coverage(self) -> dict:
+        """How much of the dataset has statement lines, per year, for non-financial companies."""
+        p = self.engine.profiles
+        p = p[p.peer_class == "corporate"]
+        out = []
+        for y, q in p.groupby("fiscal_year"):
+            it = [self.engine._filed_items(u) for u in q.user_id]
+            out.append({"fiscal_year": int(y), "companies": len(q), "with_statement_lines": sum(bool(x) for x in it),
+                        "by_item": {k: sum(k in x for x in it) for k in DETAIL}})
+        src = p[p.fiscal_year == C.TEST_YEAR].sector_source.value_counts()
+        return clean({"non_financial_companies": out, "sector_source_latest_year": {k: int(v) for k, v in src.items()},
+                      "note": "Items that are not counted are unknown, not zero."})
+
+    def other_names(self, company_id) -> list[dict]:
+        """Records of the same KAP member under another legal name. Shown as context; the ranking never uses them."""
+        k = self._links[self._links.company_id == company_id].kap_member_id
+        q = self._links[self._links.kap_member_id.isin(k) & (self._links.company_id != company_id)]
+        return clean(q[["company_id", "company_name", "first_year", "last_year", "evidence_url"]].replace({np.nan: None}).to_dict("records")) if len(q) else []
 
     # ------------------------------------------------------------ analyses
     def analyze_company(self, company_id: str, fiscal_year: int | None = None) -> dict:
@@ -96,6 +124,8 @@ class FinRecAdvisor:
         cmp = self.peers.compare(row, company_id)
         v = self.engine.scorer.vulnerability(row)
         res = {"engine_version": C.ENGINE_VERSION, **res, "bankruptcy_probability": BANKRUPTCY,
+               "other_names": self.other_names(company_id) if company_id else [],
+               "statement_lines": self._statement_lines(row, company_id is not None), "financing": self._financing(row),
                "liquidity": liquidity.assess(row, cmp), "peer_comparison": cmp,
                "closest_sector_peers": self.peers.closest(row, v, company_id),
                "trends": self.peers.trends(company_id, row["fiscal_year"]) if company_id else
@@ -103,6 +133,32 @@ class FinRecAdvisor:
                "sub_strategies": substrategies.evaluate(row, x["prev"], self.peers, res, company_id),
                "data_reliability": self._reliability(row, res, cmp, company_id is not None), "definitions": DEFINITIONS}
         return clean(res)
+
+    @staticmethod
+    def _statement_lines(row, existing) -> dict:
+        it = row.get("items") or {}
+        src = row.get("items_source") if existing else ("user_input" if it else None)
+        return {"source": src, "source_url": row.get("items_url") if existing else None, "items": it,
+                "missing": [k for k in DETAIL if k not in it], "filing_flags": row.get("items_flags") or [],
+                "note": "Missing items are unknown, not zero." + {
+                    "kap_filing_collected": " The filing's total assets and equity equal the dataset.",
+                    "kap_next_filing_comparatives": " Taken from the prior-year column of the next filing and scaled back to this year's purchasing power; "
+                                                    "accepted because all totals show one common factor."}.get(src, "")}
+
+    @staticmethod
+    def _financing(row) -> dict:
+        """Interest is reported separately from finance expense and never inferred from it."""
+        it = row.get("items") or {}
+        fe, ie, op = (it.get(k, math.nan) for k in ("finance_expense", "interest_expense", "operating_profit"))
+        debt = it.get("short_term_borrowings", math.nan) + it.get("long_term_borrowings", math.nan)
+        div = lambda a, b: a / b if b > 0 else math.nan
+        return {"borrowings": debt, "finance_expense": fe, "interest_expense": ie,
+                "interest_share_of_finance_expense": div(ie, fe) if ie <= fe else math.nan,
+                "operating_profit_to_finance_expense": div(op, fe), "operating_profit_to_interest_expense": div(op, ie),
+                "interest_to_year_end_borrowings": div(ie, debt) if debt >= C.MIN_BORROWINGS_TO_ASSETS * row.get("total_assets", math.nan) and ie <= 2 * debt else math.nan,
+                "note": "Finance expense also contains exchange losses, bank charges and discounts, so it is not interest. Interest expense is the amount "
+                        "in the cash flow statement adjustments (or entered by the user) and stays empty when not reported. Interest to year-end "
+                        "borrowings is a rough rate, because borrowings change during the year; it is left empty when borrowings are negligible."}
 
     @staticmethod
     def _reliability(row, res, cmp, existing) -> dict:
@@ -166,7 +222,7 @@ class FinRecAdvisor:
             levers = {**simulation.preset_levers(preset, row), **(levers or {})}
         if not levers:
             raise ValueError("Give at least one lever or a preset")
-        new, notes = simulation.apply_levers(row, levers)
+        new, notes, cash = simulation.run_levers(row, levers)
         before, after = self._score(x, row, company_id), self._score(x, new, company_id)
         delta = {k: after["ratios"][k] - before["ratios"][k] for k in after["ratios"]}
         moves = [f"{k.replace('_', ' ')}: {before['vulnerability'][k]['level']} to {after['vulnerability'][k]['level']}"
@@ -174,6 +230,7 @@ class FinRecAdvisor:
         return clean({"hypothetical": True, "company_id": company_id, "company_name": row["company_name"], "fiscal_year": row["fiscal_year"],
                       "preset": preset, "levers": levers, "before": before, "after": after, "ratio_change": delta,
                       "level_changes": moves or ["no vulnerability level changes"], "assumptions": notes,
+                      "standing_assumptions": simulation.assumptions(levers), "cash_effects": cash,
                       "disclaimer": "Static what-if calculation. It shows arithmetic consequences, not an expected or verified outcome."})
 
     def compare_scenarios(self, company_id=None, fiscal_year=None, financial_data=None) -> dict:
@@ -189,7 +246,7 @@ class FinRecAdvisor:
                 rows.append({"scenario": name, "label": p["label"], "error": str(e)})
         if all("error" in r for r in rows):
             raise ValueError(rows[0]["error"])
-        return clean({"hypothetical": True, "before": base, "scenarios": rows})
+        return clean({"hypothetical": True, "before": base, "scenarios": rows, "standing_assumptions": simulation.assumptions({})})
 
     def optimize(self, company_id=None, fiscal_year=None, financial_data=None, **constraints) -> dict:
         x = self._inputs(company_id, fiscal_year, financial_data)
@@ -199,8 +256,13 @@ class FinRecAdvisor:
         return clean({"hypothetical": True, "company_id": company_id, "company_name": x["row"]["company_name"],
                       "fiscal_year": x["row"]["fiscal_year"], "constraints": constraints, **r})
 
-    def history(self, company_id) -> list[dict]:
+    def history(self, company_id, include_other_names=False) -> list[dict]:
         h = self.peers.history(company_id)
+        if include_other_names and h:
+            h = [{**x, "company_id": company_id} for x in h]
+            for o in self.other_names(company_id):
+                h += [{**x, "company_id": o["company_id"]} for x in self.peers.history(o["company_id"])]
+            h.sort(key=lambda x: x["fiscal_year"])
         if not h:
             raise KeyError(f"Unknown company_id {company_id!r}")
         return clean(h)

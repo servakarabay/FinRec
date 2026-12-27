@@ -1,5 +1,5 @@
 {
-  "engine_version": "v3.0",
+  "engine_version": "v4.0",
   "mode": "existing_company",
   "scoring_version": "v2.0",
   "company_id": "C0063",
@@ -257,6 +257,39 @@
     "status": "not_estimated",
     "reason": "The dataset has no verified bankruptcy or default labels."
   },
+  "other_names": [],
+  "statement_lines": {
+    "source": "kap_filing_collected",
+    "source_url": "https://kap.org.tr/tr/Bildirim/1392338",
+    "items": {
+      "current_assets": 10257276.871,
+      "cash": 902537.623,
+      "trade_receivables": 6858946.97,
+      "inventories": 1984569.63,
+      "trade_payables": 4929078.053,
+      "short_term_borrowings": 4634737.898,
+      "long_term_borrowings": 33226.72,
+      "cost_of_sales": 31252119.687,
+      "gross_profit": 1932861.653,
+      "operating_profit": 738744.349,
+      "finance_expense": 1596992.539,
+      "interest_expense": 1567708.959,
+      "operating_cash_flow": 1808349.629
+    },
+    "missing": [],
+    "filing_flags": [],
+    "note": "Missing items are unknown, not zero. The filing's total assets and equity equal the dataset."
+  },
+  "financing": {
+    "borrowings": 4667964.618,
+    "finance_expense": 1596992.539,
+    "interest_expense": 1567708.959,
+    "interest_share_of_finance_expense": 0.981663,
+    "operating_profit_to_finance_expense": 0.462585,
+    "operating_profit_to_interest_expense": 0.471225,
+    "interest_to_year_end_borrowings": 0.335844,
+    "note": "Finance expense also contains exchange losses, bank charges and discounts, so it is not interest. Interest expense is the amount in the cash flow statement adjustments (or entered by the user) and stays empty when not reported. Interest to year-end borrowings is a rough rate, because borrowings change during the year; it is left empty when borrowings are negligible."
+  },
   "liquidity": {
     "status": "assessed",
     "level": "Moderate",
@@ -302,7 +335,7 @@
   },
   "peer_comparison": {
     "sector_group": "Technology and defence",
-    "sector_source": "kap_sector_via_public_directory",
+    "sector_source": "kap_official",
     "indicators": [
       {
         "indicator": "debt_to_equity",
@@ -397,6 +430,118 @@
         "peer_q3": 0.740537,
         "adverse_percentile": 97.5,
         "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "current_ratio",
+        "label": "Current ratio",
+        "company": 1.019622,
+        "peer_median": 1.408117,
+        "peer_q1": 1.129541,
+        "peer_q3": 2.208151,
+        "adverse_percentile": 85.0,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "quick_ratio",
+        "label": "Quick ratio",
+        "company": 0.822346,
+        "peer_median": 1.188578,
+        "peer_q1": 0.922586,
+        "peer_q3": 1.957272,
+        "adverse_percentile": 80.0,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "operating_margin",
+        "label": "Operating margin",
+        "company": 0.022261,
+        "peer_median": 0.132118,
+        "peer_q1": 0.048394,
+        "peer_q3": 0.23682,
+        "adverse_percentile": 87.5,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "borrowings_to_assets",
+        "label": "Borrowings / assets",
+        "company": 0.415207,
+        "peer_median": 0.073075,
+        "peer_q1": 0.012978,
+        "peer_q3": 0.121774,
+        "adverse_percentile": 97.5,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "dso",
+        "label": "Collection period (days)",
+        "company": 75.441225,
+        "peer_median": 104.880996,
+        "peer_q1": 70.470924,
+        "peer_q3": 143.425021,
+        "adverse_percentile": 27.5,
+        "position": "typical",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "dio",
+        "label": "Inventory period (days)",
+        "company": 23.178201,
+        "peer_median": 26.157758,
+        "peer_q1": 13.524924,
+        "peer_q3": 76.662992,
+        "adverse_percentile": 43.589744,
+        "position": "typical",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 39,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "cash_conversion_cycle",
+        "label": "Cash conversion cycle (days)",
+        "company": 41.051699,
+        "peer_median": 39.563297,
+        "peer_q1": 10.574461,
+        "peer_q3": 127.672671,
+        "adverse_percentile": 51.282051,
+        "position": "typical",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 39,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "operating_cash_flow_to_assets",
+        "label": "Operating cash flow / assets",
+        "company": 0.160849,
+        "peer_median": 0.078868,
+        "peer_q1": -0.010495,
+        "peer_q3": 0.17626,
+        "adverse_percentile": 27.5,
+        "position": "typical",
         "scope": "sector",
         "peer_group": "Technology and defence",
         "n_peers": 40,
@@ -513,8 +658,8 @@
             "met": true
           },
           {
-            "description": "Interest cover is below 1.5",
-            "company": 0.462585,
+            "description": "Operating profit / interest expense is below 1.5",
+            "company": 0.471225,
             "benchmark": 1.5,
             "met": true
           }
@@ -530,10 +675,11 @@
           }
         ],
         "blocked_by": [],
-        "quantified_gap": "Each percentage point of lower cost saves about 46,680 a year before tax; finance expense equals 34% of year-end borrowings.",
+        "quantified_gap": "Each percentage point of lower interest saves about 46,680 a year before tax. Reported interest equals 34% of year-end borrowings.",
         "rationale": "Replacing expensive borrowings lowers the annual charge without changing the amount owed.",
-        "rule": "borrowings >= 30% of liabilities, and interest cover < 1.5",
-        "data_support": "KAP statement lines (verified filings or user input)",
+        "rule": "borrowings >= 30% of liabilities, and cover < 1.5",
+        "data_support": "KAP statement lines (collected filings or user input)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "current market offers",
@@ -594,6 +740,7 @@
         "rationale": "New capital raises equity and, if used for repayment, lowers liabilities by the same amount.",
         "rule": "equity <= 0 or < 1% of assets; otherwise High leverage, equity ratio below the peer median, and a net loss",
         "data_support": "bulk dataset (six statement amounts)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "shareholder capacity",
@@ -630,7 +777,7 @@
         "signals_total": 2,
         "signals": [
           {
-            "description": "Interest cover is below 1.5",
+            "description": "Operating profit / finance expense is below 1.5",
             "company": 0.462585,
             "benchmark": 1.5,
             "met": true
@@ -649,13 +796,14 @@
           }
         ],
         "blocked_by": [],
-        "quantified_gap": "Finance expense would have to fall by 1,104,496 (69%) for operating profit to cover it 1.5 times.",
+        "quantified_gap": "Finance expense would have to fall by 1,104,496 (69%) for operating profit to cover it 1.5 times. Reported interest is 1,567,709 (98% of finance expense); the rest is exchange losses, charges and other items.",
         "rationale": "The operating business earns a profit that finance expense absorbs.",
-        "rule": "interest cover < 1.5, or a net loss despite an operating profit",
-        "data_support": "KAP statement lines (verified filings or user input)",
+        "rule": "operating profit below 1.5 x finance expense, or a net loss despite an operating profit",
+        "data_support": "KAP statement lines (collected filings or user input)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
-          "split of finance expense into interest and exchange losses"
+          "note disclosure of exchange losses, bank charges and discounts inside finance expense"
         ],
         "alternatives": [
           {
@@ -671,11 +819,11 @@
         "parent_strategy": "S3",
         "parent_priority": "High",
         "status": "Recommended",
-        "relevance": 56.666667,
+        "relevance": 63.75,
         "evidence_confidence": "High",
-        "signals_met": 2,
-        "signals_observed": 3,
-        "signals_total": 3,
+        "signals_met": 3,
+        "signals_observed": 4,
+        "signals_total": 4,
         "signals": [
           {
             "description": "Net margin is below the peer median",
@@ -694,6 +842,12 @@
             "company": 738744.349,
             "benchmark": 0.0,
             "met": false
+          },
+          {
+            "description": "Operating margin is below the peer median",
+            "company": 0.022261,
+            "benchmark": 0.132118,
+            "met": true
           }
         ],
         "feasibility_conditions": [
@@ -705,8 +859,9 @@
         "blocked_by": [],
         "quantified_gap": "Closing the margin gap to the peer median of 1.5% equals 777,188, or 2.3% of total net costs.",
         "rationale": "Sales volume is adequate but too little is retained, which points to costs rather than demand.",
-        "rule": "margin below the peer median while turnover is at or above it, or an operating loss",
+        "rule": "net or operating margin below the peer median while turnover is at or above it, or an operating loss",
         "data_support": "bulk dataset (six statement amounts); sharper with gross and operating profit",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "cost breakdown by function"
@@ -716,55 +871,6 @@
             "sub_strategy_id": "S3.3",
             "name": "Financing cost reduction",
             "status": "Recommended"
-          }
-        ]
-      },
-      {
-        "sub_strategy_id": "S4.1",
-        "name": "Working capital optimization",
-        "parent_strategy": "S4",
-        "parent_priority": "Medium",
-        "status": "Recommended",
-        "relevance": 52.333333,
-        "evidence_confidence": "High",
-        "signals_met": 2,
-        "signals_observed": 3,
-        "signals_total": 3,
-        "signals": [
-          {
-            "description": "Trade working capital is at least 20% of assets",
-            "company": 0.348182,
-            "benchmark": 0.2,
-            "met": true
-          },
-          {
-            "description": "Operating cash flow is negative",
-            "company": 1808349.629,
-            "benchmark": 0.0,
-            "met": false
-          },
-          {
-            "description": "Cash conversion cycle is longer than last year",
-            "company": 41.051699,
-            "benchmark": 40.965253,
-            "met": true
-          }
-        ],
-        "feasibility_conditions": [],
-        "blocked_by": [],
-        "quantified_gap": "The cycle is 41 days; each day ties up about 90,918.",
-        "rationale": "Cash tied up between paying suppliers and collecting from customers must be financed.",
-        "rule": "cash conversion cycle longer than last year, negative operating cash flow, or trade working capital >= 20% of assets",
-        "data_support": "KAP statement lines (verified filings or user input)",
-        "missing_fields": [],
-        "needs_outside_kap": [
-          "sector payment terms"
-        ],
-        "alternatives": [
-          {
-            "sub_strategy_id": "S4.2",
-            "name": "Receivables management",
-            "status": "Consider"
           }
         ]
       },
@@ -804,6 +910,7 @@
         "rationale": "Moving repayments to later years lowers near-term cash pressure. Total liabilities and D/E do not change.",
         "rule": "short-term share above the peer median, or current ratio < 1",
         "data_support": "bulk dataset (six statement amounts)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "contractual repayment schedule",
@@ -828,16 +935,72 @@
         ]
       },
       {
-        "sub_strategy_id": "S4.2",
-        "name": "Receivables management",
+        "sub_strategy_id": "S4.1",
+        "name": "Working capital optimization",
         "parent_strategy": "S4",
         "parent_priority": "Medium",
         "status": "Consider",
         "relevance": 39.25,
         "evidence_confidence": "High",
+        "signals_met": 2,
+        "signals_observed": 4,
+        "signals_total": 4,
+        "signals": [
+          {
+            "description": "Trade working capital is at least 20% of assets",
+            "company": 0.348182,
+            "benchmark": 0.2,
+            "met": true
+          },
+          {
+            "description": "Operating cash flow is negative",
+            "company": 1808349.629,
+            "benchmark": 0.0,
+            "met": false
+          },
+          {
+            "description": "Cash conversion cycle is longer than last year",
+            "company": 41.051699,
+            "benchmark": 42.804785,
+            "met": false
+          },
+          {
+            "description": "Cash conversion cycle is above the peer median",
+            "company": 41.051699,
+            "benchmark": 39.563297,
+            "met": true
+          }
+        ],
+        "feasibility_conditions": [],
+        "blocked_by": [],
+        "quantified_gap": "The cycle is 41 days; each day ties up about 90,918.",
+        "rationale": "Cash tied up between paying suppliers and collecting from customers must be financed.",
+        "rule": "cash conversion cycle above the peer median or longer than last year, negative operating cash flow, or trade working capital >= 20% of assets",
+        "data_support": "KAP statement lines (collected filings or user input)",
+        "not_applicable_reason": null,
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "sector payment terms"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S4.2",
+            "name": "Receivables management",
+            "status": "Consider"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S4.2",
+        "name": "Receivables management",
+        "parent_strategy": "S4",
+        "parent_priority": "Medium",
+        "status": "Consider",
+        "relevance": 26.166667,
+        "evidence_confidence": "High",
         "signals_met": 1,
-        "signals_observed": 2,
-        "signals_total": 2,
+        "signals_observed": 3,
+        "signals_total": 3,
         "signals": [
           {
             "description": "Receivables are at least 20% of assets",
@@ -848,7 +1011,13 @@
           {
             "description": "Collection period is longer than last year",
             "company": 75.441225,
-            "benchmark": 75.751097,
+            "benchmark": 78.881788,
+            "met": false
+          },
+          {
+            "description": "Collection period is above the peer median",
+            "company": 75.441225,
+            "benchmark": 104.880996,
             "met": false
           }
         ],
@@ -856,8 +1025,9 @@
         "blocked_by": [],
         "quantified_gap": "Customers pay after 75 days on average; collecting 10 days earlier releases about 909,178.",
         "rationale": "Faster collection releases cash without new borrowing.",
-        "rule": "receivables >= 20% of assets, or DSO longer than last year",
-        "data_support": "KAP statement lines (verified filings or user input)",
+        "rule": "DSO above the peer median or longer than last year, or receivables >= 20% of assets",
+        "data_support": "KAP statement lines (collected filings or user input)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "ageing of receivables",
@@ -867,7 +1037,7 @@
           {
             "sub_strategy_id": "S4.1",
             "name": "Working capital optimization",
-            "status": "Recommended"
+            "status": "Consider"
           }
         ]
       },
@@ -913,6 +1083,7 @@
         "rationale": "Setting a target D/E and repaying from earnings or asset sales restores the loss-absorbing buffer.",
         "rule": "D/E above the peer median, or equity / assets below it",
         "data_support": "bulk dataset (six statement amounts)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "interest-bearing part of liabilities",
@@ -972,6 +1143,7 @@
         "rationale": "The asset base produces less revenue than at peers, so fixed costs are spread over too few sales.",
         "rule": "turnover below the peer median, or falling by 10% or more in a comparable year",
         "data_support": "bulk dataset (six statement amounts)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "market demand",
@@ -989,8 +1161,8 @@
         "relevance": 0.0,
         "evidence_confidence": "High",
         "signals_met": 0,
-        "signals_observed": 2,
-        "signals_total": 2,
+        "signals_observed": 3,
+        "signals_total": 3,
         "signals": [
           {
             "description": "Inventories are at least 20% of assets",
@@ -1001,7 +1173,13 @@
           {
             "description": "Holding period is longer than last year",
             "company": 23.178201,
-            "benchmark": 44.47386,
+            "benchmark": 46.124613,
+            "met": false
+          },
+          {
+            "description": "Holding period is above the peer median",
+            "company": 23.178201,
+            "benchmark": 26.157758,
             "met": false
           }
         ],
@@ -1014,8 +1192,9 @@
         "blocked_by": [],
         "quantified_gap": null,
         "rationale": "Slow-moving stock ties up assets and carries storage and write-down cost.",
-        "rule": "inventories >= 20% of assets, or DIO longer than last year",
-        "data_support": "KAP statement lines (verified filings or user input)",
+        "rule": "DIO above the peer median or longer than last year, or inventories >= 20% of assets",
+        "data_support": "KAP statement lines (collected filings or user input)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "stock ageing",
@@ -1059,6 +1238,7 @@
         "rationale": "Low return comes from idle or oversized assets rather than from the margin (DuPont split).",
         "rule": "turnover below the peer median, and in the weakest third of peers",
         "data_support": "bulk dataset (six statement amounts)",
+        "not_applicable_reason": null,
         "missing_fields": [],
         "needs_outside_kap": [
           "capacity use",

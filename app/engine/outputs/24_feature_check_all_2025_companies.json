@@ -1,0 +1,28 @@
+{
+ "analysis": {
+  "ok": 715,
+  "not_applicable": 0,
+  "failed": 0
+ },
+ "simulation": {
+  "ok": 603,
+  "not_applicable": 112,
+  "failed": 0
+ },
+ "scenarios": {
+  "ok": 603,
+  "not_applicable": 112,
+  "failed": 0
+ },
+ "trade_off": {
+  "ok": 591,
+  "not_applicable": 124,
+  "failed": 0
+ },
+ "new_company_with_same_figures": {
+  "ok": 603,
+  "not_applicable": 0,
+  "failed": 0,
+  "same_vulnerability_as_existing_company": 603
+ }
+}

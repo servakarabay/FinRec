@@ -1,4 +1,4 @@
-"""Run the full advisor for every 2025 company and write the v3 outputs:  python run_company_reports.py"""
+"""Run the full advisor for every 2025 company and write the output tables:  python run_company_reports.py"""
 import json
 
 import numpy as np

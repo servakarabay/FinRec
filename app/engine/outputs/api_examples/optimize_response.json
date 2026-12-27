@@ -17,7 +17,8 @@
     "net_profit_margin": -0.008763,
     "roa": -0.025866,
     "capital_effort": 0.0,
-    "operating_effort_points": 0.0
+    "operating_effort_points": 0.0,
+    "repayment_exceeds_borrowings": false
   },
   "target_levels": {
     "moderate": "reachable",
@@ -44,7 +45,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.0,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -59,7 +61,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02653,
       "capital_effort": 0.0125,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -74,7 +77,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.045015,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -89,7 +93,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.09003,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -104,7 +109,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02653,
       "capital_effort": 0.10253,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -119,7 +125,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.027228,
       "capital_effort": 0.11503,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -134,7 +141,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.135046,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -149,7 +157,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02653,
       "capital_effort": 0.147546,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -164,7 +173,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.027228,
       "capital_effort": 0.160046,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -179,7 +189,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.180061,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -194,7 +205,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02653,
       "capital_effort": 0.192561,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -209,7 +221,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.027228,
       "capital_effort": 0.205061,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -224,7 +237,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02874,
       "capital_effort": 0.230061,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -239,7 +253,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.0,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -254,7 +269,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.022508,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -269,7 +285,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.035008,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -284,7 +301,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.045015,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -299,7 +317,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.057515,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -314,7 +333,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.023348,
       "capital_effort": 0.070015,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -329,7 +349,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.024578,
       "capital_effort": 0.072508,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -344,7 +365,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.09003,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -359,7 +381,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.10253,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -374,7 +397,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.270091,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -389,7 +413,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02653,
       "capital_effort": 0.282591,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -404,7 +429,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.023348,
       "capital_effort": 0.11503,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -419,7 +445,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.027228,
       "capital_effort": 0.295091,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -434,7 +461,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.135046,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -449,7 +477,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.024578,
       "capital_effort": 0.14003,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -464,7 +493,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.147546,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -479,7 +509,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.023348,
       "capital_effort": 0.160046,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -494,7 +525,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02874,
       "capital_effort": 0.320091,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -509,7 +541,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.180061,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -524,7 +557,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.192561,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -539,7 +573,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.023348,
       "capital_effort": 0.205061,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -554,7 +589,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.0,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -569,7 +605,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.024578,
       "capital_effort": 0.230061,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -584,7 +621,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.0125,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -599,7 +637,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.022508,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -614,7 +653,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.025866,
       "capital_effort": 0.360122,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -629,7 +669,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.025,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -644,7 +685,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.035008,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -659,7 +701,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.045015,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -674,7 +717,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02653,
       "capital_effort": 0.372622,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -689,7 +733,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.047508,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -704,7 +749,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.270091,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -719,7 +765,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.05,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -734,7 +781,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.027228,
       "capital_effort": 0.385122,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -749,7 +797,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.057515,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -764,7 +813,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.070015,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -779,7 +829,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.282591,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -794,7 +845,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.072508,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -809,7 +861,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.09003,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -824,7 +877,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.023348,
       "capital_effort": 0.295091,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -839,7 +893,8 @@
       "net_profit_margin": -0.008763,
       "roa": -0.02874,
       "capital_effort": 0.410122,
-      "operating_effort_points": 0.0
+      "operating_effort_points": 0.0,
+      "repayment_exceeds_borrowings": true
     },
     {
       "equity_injection": 506083.97695,
@@ -854,7 +909,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.095015,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -869,7 +925,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.11503,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -884,7 +941,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.135046,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -899,7 +957,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.14003,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -914,7 +973,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.147546,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -929,7 +989,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.024578,
       "capital_effort": 0.320091,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -944,7 +1005,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.160046,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -959,7 +1021,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.180061,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -974,7 +1037,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.185046,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -989,7 +1053,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.192561,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1004,7 +1069,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022235,
       "capital_effort": 0.360122,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1019,7 +1085,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.0,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1034,7 +1101,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.205061,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1049,7 +1117,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.108429,
       "capital_effort": 0.0125,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1064,7 +1133,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.022508,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1079,7 +1149,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.022778,
       "capital_effort": 0.372622,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1094,7 +1165,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.025,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1109,7 +1181,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.230061,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1124,7 +1197,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.108429,
       "capital_effort": 0.035008,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1139,7 +1213,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.045015,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1154,7 +1229,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.023348,
       "capital_effort": 0.385122,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1169,7 +1245,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.047508,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1184,7 +1261,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.05,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1199,7 +1277,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.070015,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1214,7 +1293,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.072508,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -1229,7 +1309,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.270091,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1244,7 +1325,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.095015,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -1259,7 +1341,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.108429,
       "capital_effort": 0.10253,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1274,7 +1357,8 @@
       "net_profit_margin": 0.007904,
       "roa": 0.024578,
       "capital_effort": 0.410122,
-      "operating_effort_points": 1.666667
+      "operating_effort_points": 1.666667,
+      "repayment_exceeds_borrowings": true
     },
     {
       "equity_injection": 1012167.9539,
@@ -1289,7 +1373,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.11503,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -1304,7 +1389,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.135046,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -1319,7 +1405,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.282591,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -1334,7 +1421,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.14003,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -1349,7 +1437,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.108429,
       "capital_effort": 0.147546,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1364,7 +1453,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.0,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1379,7 +1469,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14586,
       "capital_effort": 0.0125,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -1394,7 +1485,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.295091,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1409,7 +1501,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.022508,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -1424,7 +1517,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.160046,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1439,7 +1533,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.180061,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1454,7 +1549,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.025,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1469,7 +1565,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14586,
       "capital_effort": 0.035008,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1484,7 +1581,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.045015,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1499,7 +1597,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.047508,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1514,7 +1613,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.05,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -1529,7 +1629,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.320091,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -1544,7 +1645,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.185046,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1559,7 +1661,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.205061,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1574,7 +1677,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.070015,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1589,7 +1693,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.072508,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -1604,7 +1709,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.09003,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1619,7 +1725,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.066028,
       "capital_effort": 0.360122,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1634,7 +1741,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.095015,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -1649,7 +1757,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.11503,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1664,7 +1773,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.230061,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1679,7 +1789,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.067566,
       "capital_effort": 0.372622,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1694,7 +1805,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.0,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1709,7 +1821,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.0125,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -1724,7 +1837,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.135046,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1739,7 +1853,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.022508,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1754,7 +1869,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.035008,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -1769,7 +1885,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.14003,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1784,7 +1901,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.069177,
       "capital_effort": 0.385122,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1799,7 +1917,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.045015,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1814,7 +1933,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.047508,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -1829,7 +1949,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.270091,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -1844,7 +1965,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.05,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1859,7 +1981,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.180061,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1874,7 +1997,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.057515,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -1889,7 +2013,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.070015,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -1904,7 +2029,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.072508,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -1919,7 +2045,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.108429,
       "capital_effort": 0.282591,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -1934,7 +2061,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.185046,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1949,7 +2077,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14586,
       "capital_effort": 0.192561,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -1964,7 +2093,8 @@
       "net_profit_margin": 0.02457,
       "roa": 0.072642,
       "capital_effort": 0.410122,
-      "operating_effort_points": 3.333333
+      "operating_effort_points": 3.333333,
+      "repayment_exceeds_borrowings": true
     },
     {
       "equity_injection": 0.0,
@@ -1979,7 +2109,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.0,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -1994,7 +2125,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.205061,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2009,7 +2141,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.295091,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2024,7 +2157,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.09003,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -2039,7 +2173,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.095015,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2054,7 +2189,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.10253,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -2069,7 +2205,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.0125,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2084,7 +2221,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.11503,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -2099,7 +2237,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.022508,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 0.0,
@@ -2114,7 +2253,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.025,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2129,7 +2269,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.135046,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -2144,7 +2285,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.035008,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2159,7 +2301,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.14003,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2174,7 +2317,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.147546,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -2189,7 +2333,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.045015,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2204,7 +2349,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.320091,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2219,7 +2365,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.160046,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2234,7 +2381,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.230061,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -2249,7 +2397,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.057515,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2264,7 +2413,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.106067,
       "capital_effort": 0.360122,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -2279,7 +2429,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.070015,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 253041.988475,
@@ -2294,7 +2445,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.072508,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2309,7 +2461,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.09003,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2324,7 +2477,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.180061,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 506083.97695,
@@ -2339,7 +2493,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.095015,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2354,7 +2509,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.10253,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2369,7 +2525,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.270091,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2384,7 +2541,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.185046,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2399,7 +2557,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.108429,
       "capital_effort": 0.372622,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2414,7 +2573,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.11503,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2429,7 +2589,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.192561,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2444,7 +2605,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14586,
       "capital_effort": 0.282591,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2459,7 +2621,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.110898,
       "capital_effort": 0.385122,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2474,7 +2637,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.135046,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2489,7 +2653,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.295091,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2504,7 +2669,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.205061,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1012167.9539,
@@ -2519,7 +2685,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.14003,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2534,7 +2701,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.147546,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 1518251.93085,
@@ -2549,7 +2717,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.160046,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2564,7 +2733,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.230061,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2579,7 +2749,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.320091,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2594,7 +2765,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.180061,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2609,7 +2781,8 @@
       "net_profit_margin": 0.041237,
       "roa": 0.116192,
       "capital_effort": 0.410122,
-      "operating_effort_points": 5.0
+      "operating_effort_points": 5.0,
+      "repayment_exceeds_borrowings": true
     },
     {
       "equity_injection": 1518251.93085,
@@ -2624,7 +2797,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.185046,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2639,7 +2813,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.270091,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2654,7 +2829,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.142813,
       "capital_effort": 0.360122,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2669,7 +2845,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.192561,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2684,7 +2861,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.282591,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2699,7 +2877,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.205061,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2714,7 +2893,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14586,
       "capital_effort": 0.372622,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2729,7 +2909,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.295091,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2744,7 +2925,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.14904,
       "capital_effort": 0.385122,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 2024335.9078,
@@ -2759,7 +2941,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.230061,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2774,7 +2957,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.270091,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2789,7 +2973,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.320091,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2804,7 +2989,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.282591,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2819,7 +3005,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.176658,
       "capital_effort": 0.360122,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2834,7 +3021,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.295091,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2849,7 +3037,8 @@
       "net_profit_margin": 0.057904,
       "roa": 0.155834,
       "capital_effort": 0.410122,
-      "operating_effort_points": 6.666667
+      "operating_effort_points": 6.666667,
+      "repayment_exceeds_borrowings": true
     },
     {
       "equity_injection": 4048671.8156,
@@ -2864,7 +3053,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.180275,
       "capital_effort": 0.372622,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2879,7 +3069,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.184044,
       "capital_effort": 0.385122,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 3036503.8617,
@@ -2894,7 +3085,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.320091,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2909,7 +3101,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.207932,
       "capital_effort": 0.360122,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2924,7 +3117,8 @@
       "net_profit_margin": 0.07457,
       "roa": 0.192074,
       "capital_effort": 0.410122,
-      "operating_effort_points": 8.333333
+      "operating_effort_points": 8.333333,
+      "repayment_exceeds_borrowings": true
     },
     {
       "equity_injection": 4048671.8156,
@@ -2939,7 +3133,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.212024,
       "capital_effort": 0.372622,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2954,7 +3149,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.216281,
       "capital_effort": 0.385122,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": false
     },
     {
       "equity_injection": 4048671.8156,
@@ -2969,7 +3165,8 @@
       "net_profit_margin": 0.091237,
       "roa": 0.225329,
       "capital_effort": 0.410122,
-      "operating_effort_points": 10.0
+      "operating_effort_points": 10.0,
+      "repayment_exceeds_borrowings": true
     }
   ],
   "balanced_plan": {
@@ -2986,6 +3183,7 @@
     "roa": 0.116192,
     "capital_effort": 0.05,
     "operating_effort_points": 5.0,
+    "repayment_exceeds_borrowings": false,
     "pareto_efficient": true
   },
   "least_effort_to_moderate": {
@@ -3002,6 +3200,7 @@
     "roa": 0.108429,
     "capital_effort": 0.0125,
     "operating_effort_points": 5.0,
+    "repayment_exceeds_borrowings": false,
     "pareto_efficient": true
   },
   "least_effort_to_low": {
@@ -3018,12 +3217,16 @@
     "roa": 0.225329,
     "capital_effort": 0.185046,
     "operating_effort_points": 10.0,
+    "repayment_exceeds_borrowings": false,
     "pareto_efficient": true
   },
   "assumptions": [
     "Asset sales count 0.5 as much as new equity in the capital effort (adjustable preference).",
     "Capital and operating effort are scaled to the front and weighted equally when a single plan is picked.",
-    "New equity and asset sales repay liabilities at book value; extra profit is after tax and retained.",
+    "New equity and asset sales repay liabilities at book value, without fees, gains or losses; extra profit is after tax, retained and held as cash.",
+    "The margin improvement is an after-tax target, so no tax rate is applied to it.",
+    "No interest saving is added for repaid debt: finance expense is not a measure of interest, and the rate is not in the data.",
+    "repayment_exceeds_borrowings marks plans that would also repay trade payables or other liabilities.",
     "Feasibility of each amount is not assessed. This is a trade-off map, not a forecast."
   ]
 }

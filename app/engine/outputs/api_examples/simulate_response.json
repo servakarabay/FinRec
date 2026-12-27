@@ -6,7 +6,8 @@
   "preset": null,
   "levers": {
     "equity_injection": 1000000,
-    "cost_reduction": 300000
+    "cost_reduction": 300000,
+    "interest_rate": 0.35
   },
   "before": {
     "ratios": {
@@ -17,6 +18,14 @@
       "short_term_share": 0.993895,
       "short_term_liabilities_to_assets": 0.894808,
       "equity_ratio": 0.099696,
+      "current_ratio": 1.019622,
+      "quick_ratio": 0.822346,
+      "operating_margin": 0.022261,
+      "borrowings_to_assets": 0.415207,
+      "dso": 75.441225,
+      "dio": 23.178201,
+      "cash_conversion_cycle": 41.051699,
+      "operating_cash_flow_to_assets": 0.160849,
       "net_income": -290802.189,
       "equity": 1120830.896,
       "total_liabilities": 10121679.539,
@@ -64,79 +73,140 @@
   },
   "after": {
     "ratios": {
-      "debt_to_equity": 3.771578,
-      "net_profit_margin": 0.000208,
-      "roa": 0.000598,
-      "asset_turnover": 2.875596,
+      "debt_to_equity": 3.402302,
+      "net_profit_margin": 0.008118,
+      "roa": 0.022825,
+      "asset_turnover": 2.811641,
       "short_term_share": 0.993226,
-      "short_term_liabilities_to_assets": 0.785071,
-      "equity_ratio": 0.209574,
-      "net_income": 6898.35825,
-      "equity": 2418531.44325,
+      "short_term_liabilities_to_assets": 0.767611,
+      "equity_ratio": 0.227154,
+      "current_ratio": 1.193997,
+      "quick_ratio": 0.974947,
+      "operating_margin": 0.031302,
+      "borrowings_to_assets": 0.310773,
+      "dso": 75.441225,
+      "dio": 23.178201,
+      "cash_conversion_cycle": 41.051699,
+      "operating_cash_flow_to_assets": 0.153215,
+      "net_income": 269398.35825,
+      "equity": 2681031.44325,
       "total_liabilities": 9121679.539,
-      "total_assets": 11540210.98225
+      "total_assets": 11802710.98225
     },
     "vulnerability": {
       "leverage": {
-        "score": 95.0,
+        "score": 93.4,
         "level": "High"
       },
       "profitability": {
-        "score": 78.1,
+        "score": 74.7,
         "level": "Moderate"
       },
       "asset_return": {
-        "score": 77.4,
+        "score": 67.7,
         "level": "Moderate"
       },
       "composite": {
-        "score": 86.4,
+        "score": 82.3,
         "level": "High"
       }
     },
     "priorities": {
       "S2": {
         "level": "High",
-        "score": 95.0,
+        "score": 93.4,
         "rank": 1
       },
       "S3": {
         "level": "Medium",
-        "score": 79.9,
+        "score": 79.7,
         "rank": 2
       },
       "S4": {
         "level": "Medium",
-        "score": 72.4,
+        "score": 62.7,
         "rank": 3
       }
     },
     "liquidity": {
       "level": "Moderate",
-      "current_ratio": 1.165023
+      "current_ratio": 1.193997
     }
   },
   "ratio_change": {
-    "debt_to_equity": -5.258937,
-    "net_profit_margin": 0.008971,
-    "roa": 0.026464,
-    "asset_turnover": -0.076145,
+    "debt_to_equity": -5.628212,
+    "net_profit_margin": 0.016881,
+    "roa": 0.048691,
+    "asset_turnover": -0.140101,
     "short_term_share": -0.000669,
-    "short_term_liabilities_to_assets": -0.109737,
-    "equity_ratio": 0.109878,
-    "net_income": 297700.54725,
-    "equity": 1297700.54725,
+    "short_term_liabilities_to_assets": -0.127197,
+    "equity_ratio": 0.127458,
+    "current_ratio": 0.174375,
+    "quick_ratio": 0.152601,
+    "operating_margin": 0.00904,
+    "borrowings_to_assets": -0.104434,
+    "dso": 0.0,
+    "dio": 0.0,
+    "cash_conversion_cycle": 0.0,
+    "operating_cash_flow_to_assets": -0.007635,
+    "net_income": 560200.54725,
+    "equity": 1560200.54725,
     "total_liabilities": -1000000.0,
-    "total_assets": 297700.54725
+    "total_assets": 560200.54725
   },
   "level_changes": [
     "profitability: High to Moderate",
     "asset return: High to Moderate"
   ],
   "assumptions": [
-    "New equity repays liabilities, short-term items first.",
+    "New equity repays liabilities.",
+    "Interest of 350,000 is saved on 1,000,000 of repaid borrowings for a full year at the stated rate of 35.0%.",
     "Savings are taxed at 25% once the result is positive.",
     "The change in profit is retained in equity and held as cash at year-end."
   ],
+  "standing_assumptions": [
+    {
+      "topic": "tax",
+      "assumption": "Extra profit is taxed at the standard Turkish corporate rate of 25% once the result is positive. Tax-loss carry-forwards, incentives, reduced rates and the minimum corporate tax are not modelled. Extra costs and losses bring no tax relief.",
+      "set_by_user": {}
+    },
+    {
+      "topic": "debt_repayment",
+      "assumption": "Repayment is at book value without early-repayment charges. Borrowings are repaid first (short-term, then long-term), then other liabilities. When borrowings are unknown, short-term liabilities are repaid first.",
+      "set_by_user": {}
+    },
+    {
+      "topic": "interest",
+      "assumption": "Finance expense is not treated as interest, because it also contains exchange losses and charges. No interest saving is counted unless interest_rate is given; a given rate counts for a full year. The IAS 29 monetary gain lost with repaid debt is ignored.",
+      "set_by_user": {
+        "interest_rate": 0.35
+      }
+    },
+    {
+      "topic": "asset_sale",
+      "assumption": "Assets are non-current, are sold at book value unless asset_sale_gain_pct is given, and all proceeds repay liabilities. Income earned by the sold assets is not deducted. A gain is taxed; a loss brings no tax relief.",
+      "set_by_user": {}
+    },
+    {
+      "topic": "equity_injection",
+      "assumption": "New equity is paid in cash, without issue costs, and repays liabilities unless keep_as_cash is true. It is not income.",
+      "set_by_user": {}
+    },
+    {
+      "topic": "cash",
+      "assumption": "Extra after-tax profit is fully collected in the year, retained (no dividend) and held as cash. Receivables and inventories do not grow with revenue.",
+      "set_by_user": {}
+    }
+  ],
+  "cash_effects": {
+    "new_equity_received": 1000000.0,
+    "asset_sale_proceeds": 0.0,
+    "working_capital_released": 0.0,
+    "liabilities_repaid": 1000000.0,
+    "of_which_borrowings": 1000000.0,
+    "liabilities_converted_without_cash": 0.0,
+    "tax_on_extra_result": 89799.45275,
+    "after_tax_profit_kept_as_cash": 560200.54725
+  },
   "disclaimer": "Static what-if calculation. It shows arithmetic consequences, not an expected or verified outcome."
 }

@@ -1,12 +1,12 @@
-﻿sub_strategy_id,name,Conditional,Consider,Data needed,Not assessed,Not indicated,Recommended
-S2.1,Debt maturity restructuring,6,1,0,0,426,170
-S2.2,Refinancing,0,0,599,0,2,2
-S2.3,Capital structure optimization,144,2,0,0,339,118
-S2.4,Equity strengthening,0,52,0,0,386,165
-S3.1,Operating cost optimization,0,120,8,4,307,164
-S3.2,Revenue growth,0,153,8,4,324,114
-S3.3,Financing cost reduction,6,1,592,0,3,1
-S4.1,Working capital optimization,0,0,602,0,0,1
-S4.2,Receivables management,0,0,600,0,0,3
-S4.3,Inventory management,0,0,602,0,0,1
-S4.4,Asset utilization,0,81,8,4,349,161
+﻿sub_strategy_id,name,Conditional,Consider,Data needed,Not applicable,Not assessed,Not indicated,Recommended
+S2.1,Debt maturity restructuring,6,141,0,0,0,388,68
+S2.2,Refinancing,80,74,26,0,0,316,107
+S2.3,Capital structure optimization,144,2,0,0,0,340,117
+S2.4,Equity strengthening,0,52,0,0,0,386,165
+S3.1,Operating cost optimization,4,80,8,0,0,316,195
+S3.2,Revenue growth,26,141,8,0,4,323,101
+S3.3,Financing cost reduction,151,116,8,0,0,232,96
+S4.1,Working capital optimization,0,129,11,39,0,314,110
+S4.2,Receivables management,0,145,7,39,0,264,148
+S4.3,Inventory management,0,142,8,39,0,277,137
+S4.4,Asset utilization,0,81,8,0,4,349,161

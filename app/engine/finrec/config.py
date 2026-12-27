@@ -10,7 +10,7 @@ ARTIFACTS = ROOT / "artifacts"
 OUTPUTS = ROOT / "outputs"
 
 SCORING_VERSION = "v2.0"         # scoring rule; unchanged since engine v2
-ENGINE_VERSION = "v3.0"
+ENGINE_VERSION = "v4.0"
 TRAIN_YEARS = (2020, 2021, 2022, 2023)
 VALIDATION_YEAR = 2024
 TEST_YEAR = 2025
@@ -47,10 +47,14 @@ MIN_REFERENCE_N = 30
 # --- context, sub-strategy and simulation layers (none of these affect the ranking) ---
 MIN_SECTOR_PEERS = 8        # smaller sector groups fall back to all non-financial companies
 CURRENT_RATIO_CUTS = (1.0, 1.5)
-INTEREST_COVER_MIN = 1.5    # operating profit / finance expense
+INTEREST_COVER_MIN = 1.5    # operating profit / interest expense, or / finance expense when interest is unknown
 BORROWING_SHARE_MIN = 0.30  # borrowings / total liabilities that make refinancing material
 ITEM_SHARE_MIN = 0.20       # receivables or inventories / total assets that make them material
+MAX_DAYS = 1095             # longer periods mean the balance does not come from this year's sales; not interpreted
+MIN_BORROWINGS_TO_ASSETS = 0.01     # below this, interest / year-end borrowings is not a rate
 RELEVANT_CUT, CONSIDER_CUT = 50.0, 25.0
+# Trade receivables of these companies are client and settlement balances, so working-capital rules do not apply.
+CLIENT_MONEY_SECTORS = ("Brokerage houses", "Investment trusts")
 TAX_RATE = 0.25             # standard Turkish corporate rate; user-adjustable assumption
 
 PEER_CLASSES = ("corporate", "bank", "finance", "insurance", "spv")

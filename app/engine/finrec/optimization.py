@@ -71,6 +71,10 @@ def optimise(row, scorer, release_weight=0.5, max_equity=None, max_asset_share=0
              else "not reachable within the limits" for k, r in (("moderate", 1), ("low", 0))}
     def out(i):
         return None if i is None else {**plans[i], "pareto_efficient": bool(i in set(front.tolist()))}
+    it = row.get("items") or {}
+    debt = it.get("short_term_borrowings", np.nan) + it.get("long_term_borrowings", np.nan)
+    for p in plans:                          # repaying more than the borrowings means paying off suppliers and others
+        p["repayment_exceeds_borrowings"] = bool(p["equity_injection"] + p["asset_sale_repayment"] > debt * (1 + 1e-9)) if np.isfinite(debt) else None
     return {"baseline": base, "target_levels": reach,
             "limits": {"new_equity": "at most 40% of liabilities" + ("" if max_equity is None else f" and {max_equity:,.0f}"),
                        "asset_sales": f"at most {max_asset_share:.0%} of assets",
@@ -79,5 +83,8 @@ def optimise(row, scorer, release_weight=0.5, max_equity=None, max_asset_share=0
             "least_effort_to_low": out(pick["low"]) if base["composite_level"] != "Low" else None,
             "assumptions": [f"Asset sales count {release_weight:g} as much as new equity in the capital effort (adjustable preference).",
                             "Capital and operating effort are scaled to the front and weighted equally when a single plan is picked.",
-                            "New equity and asset sales repay liabilities at book value; extra profit is after tax and retained.",
+                            "New equity and asset sales repay liabilities at book value, without fees, gains or losses; extra profit is after tax, retained and held as cash.",
+                            "The margin improvement is an after-tax target, so no tax rate is applied to it.",
+                            "No interest saving is added for repaid debt: finance expense is not a measure of interest, and the rate is not in the data.",
+                            "repayment_exceeds_borrowings marks plans that would also repay trade payables or other liabilities.",
                             "Feasibility of each amount is not assessed. This is a trade-off map, not a forecast."]}

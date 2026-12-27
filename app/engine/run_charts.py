@@ -73,7 +73,7 @@ for y, v in enumerate(d.Recommended):
     ax.text(v + 2, y, f"{v}", va="center")
 ax.xaxis.set_visible(False)
 ax.spines["bottom"].set_visible(False)
-titles(fig, "Sub-strategies recommended to 2025 companies", "Number of 603 non-financial companies. Five other sub-strategies need statement lines missing from the bulk data.")
+titles(fig, "Sub-strategies recommended to 2025 companies", "Number of 603 non-financial companies with status Recommended. Rule-based, accuracy not measured.")
 finish(fig, "03_sub_strategies.png", 0.84)
 
 o = FinRecAdvisor().optimize(company_id="C0063", fiscal_year=2024)

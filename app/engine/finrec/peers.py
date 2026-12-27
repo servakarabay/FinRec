@@ -12,11 +12,17 @@ from . import config as C
 NAN = float("nan")
 # indicator -> +1 when a higher value is more adverse
 SIGN = {"debt_to_equity": 1, "net_profit_margin": -1, "roa": -1, "asset_turnover": -1,
-        "short_term_share": 1, "short_term_liabilities_to_assets": 1, "equity_ratio": -1}
+        "short_term_share": 1, "short_term_liabilities_to_assets": 1, "equity_ratio": -1,
+        "current_ratio": -1, "quick_ratio": -1, "operating_margin": -1, "borrowings_to_assets": 1, "dso": 1, "dio": 1,
+        "cash_conversion_cycle": 1, "operating_cash_flow_to_assets": -1}
 LABEL = {"debt_to_equity": "Debt-to-Equity", "net_profit_margin": "Net profit margin", "roa": "Return on assets",
          "asset_turnover": "Asset turnover", "short_term_share": "Short-term share of liabilities",
-         "short_term_liabilities_to_assets": "Short-term liabilities / assets", "equity_ratio": "Equity / assets"}
-PERCENT = {"net_profit_margin", "roa", "short_term_share", "short_term_liabilities_to_assets", "equity_ratio"}
+         "short_term_liabilities_to_assets": "Short-term liabilities / assets", "equity_ratio": "Equity / assets",
+         "current_ratio": "Current ratio", "quick_ratio": "Quick ratio", "operating_margin": "Operating margin",
+         "borrowings_to_assets": "Borrowings / assets", "dso": "Collection period (days)", "dio": "Inventory period (days)",
+         "cash_conversion_cycle": "Cash conversion cycle (days)", "operating_cash_flow_to_assets": "Operating cash flow / assets"}
+PERCENT = {"net_profit_margin", "roa", "short_term_share", "short_term_liabilities_to_assets", "equity_ratio", "operating_margin",
+           "borrowings_to_assets", "operating_cash_flow_to_assets"}
 
 
 def indicators(row) -> dict:
@@ -26,14 +32,39 @@ def indicators(row) -> dict:
     out["short_term_share"] = st / (st + lt) if st + lt > 0 else NAN
     out["short_term_liabilities_to_assets"] = st / ta if ta > 0 else NAN
     out["equity_ratio"] = g("equity") / ta if ta > 0 else NAN
+    it, rev = row.get("items") or {}, g("revenue")
+    i = lambda k: it.get(k, NAN)
+    div = lambda a, b: a / b if b > 0 else NAN
+    usable = rev > 0 and not rev < C.MIN_REVENUE_TO_ASSETS * ta       # days on near-zero revenue mean nothing
+    out["current_ratio"], out["quick_ratio"] = div(i("current_assets"), st), div(i("current_assets") - i("inventories"), st)
+    out["operating_margin"] = i("operating_profit") / rev if usable else NAN
+    out["borrowings_to_assets"] = div(i("short_term_borrowings") + i("long_term_borrowings"), ta)
+    d = working_capital_days(row) if usable else {}
+    out.update({k: d.get(k, NAN) for k in ("dso", "dio", "cash_conversion_cycle")})
+    out["operating_cash_flow_to_assets"] = div(i("operating_cash_flow"), ta)
     return out
+
+
+def working_capital_days(row) -> dict:
+    """Year-end balances over the year's flow. DPO uses cost of sales because purchases are not reported.
+    Periods above MAX_DAYS (projects, near-zero sales) are left out instead of being shown as days."""
+    it, rev = row.get("items") or {}, row.get("revenue", NAN)
+    g = lambda k: it.get(k, NAN)
+    div = lambda a, b: a / b * 365 if b > 0 else NAN
+    d = {"dso": div(g("trade_receivables"), rev), "dio": div(g("inventories"), g("cost_of_sales")),
+         "dpo": div(g("trade_payables"), g("cost_of_sales"))}
+    d = {k: x if x <= C.MAX_DAYS else NAN for k, x in d.items()}
+    d["cash_conversion_cycle"] = d["dso"] + d["dio"] - d["dpo"]
+    return d
 
 
 class PeerBenchmark:
     """Same sector group and same fiscal year; all non-financial companies when the group is small."""
 
-    def __init__(self, profiles: pd.DataFrame, V: pd.DataFrame):
-        d = pd.DataFrame([indicators(r) for r in profiles.to_dict("records")], index=profiles.index)
+    def __init__(self, profiles: pd.DataFrame, V: pd.DataFrame, items=None):
+        """items: user_id -> statement lines in the unit of the profiles; companies without lines simply do not count."""
+        items = items or {}
+        d = pd.DataFrame([indicators({**r, "items": items.get(r["user_id"])}) for r in profiles.to_dict("records")], index=profiles.index)
         self.p = pd.concat([profiles[["company_id", "company_name", "ticker", "fiscal_year", "peer_class",
                                       "sector_group", "negative_equity"]], d,
                             V[["S2", "S3", "S4"]].add_prefix("V_")], axis=1)
