@@ -1,0 +1,81 @@
+{
+  "source_rows": 10296,
+  "companies": 800,
+  "company_year_profiles": 3606,
+  "strategy_count": 3,
+  "full_rating_density": 0.9517470881863561,
+  "full_high_rating_count": 4131,
+  "binary_threshold": 4,
+  "train_years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "sample_graph": {
+    "profile_count": 3,
+    "strategy_count": 3,
+    "node_count": 6,
+    "known_ratings": 9,
+    "missing_ratings": 0,
+    "weighted": {
+      "edges": 9,
+      "adjacency_shape": [
+        6,
+        6
+      ],
+      "bipartite_density": 1.0,
+      "isolated_profiles": 0,
+      "nonzero_entries": 18
+    },
+    "binary": {
+      "edges": 5,
+      "adjacency_shape": [
+        6,
+        6
+      ],
+      "bipartite_density": 0.5555555555555556,
+      "isolated_profiles": 0,
+      "nonzero_entries": 10
+    }
+  },
+  "train_graph": {
+    "profile_count": 2213,
+    "strategy_count": 3,
+    "node_count": 2216,
+    "known_ratings": 6151,
+    "missing_ratings": 488,
+    "weighted": {
+      "edges": 6151,
+      "adjacency_shape": [
+        2216,
+        2216
+      ],
+      "bipartite_density": 0.9264949540593462,
+      "isolated_profiles": 0,
+      "nonzero_entries": 12302
+    },
+    "binary": {
+      "edges": 2458,
+      "adjacency_shape": [
+        2216,
+        2216
+      ],
+      "bipartite_density": 0.37023648139780085,
+      "isolated_profiles": 923,
+      "nonzero_entries": 4916
+    }
+  },
+  "validation": {
+    "profiles": 679,
+    "ratings": 2021,
+    "profiles_with_company_seen_in_train": 613,
+    "profiles_with_new_company": 66
+  },
+  "test": {
+    "profiles": 714,
+    "ratings": 2124,
+    "profiles_with_company_seen_in_train": 596,
+    "profiles_with_new_company": 118
+  }
+}

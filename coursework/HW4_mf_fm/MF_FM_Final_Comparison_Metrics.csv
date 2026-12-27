@@ -1,0 +1,9 @@
+split,model,MAE,RMSE,note
+Validation,Global Mean Baseline,1.206232,1.418593,Reference
+Validation,Standard MF,1.013551,1.250622,"Raw MF output (already within [1,5])"
+Validation,FM (bounded),1.010634699455715,1.2144700516495308,FM output clipped to known 1–5 rating scale
+Validation,FM (raw diagnostic),1.0157091312716477,1.231249799801437,Unconstrained FM output; diagnostic only
+Test,Global Mean Baseline,1.207079,1.419045,Reference
+Test,Standard MF,1.068454,1.301071,"Raw MF output (already within [1,5])"
+Test,FM (bounded),1.052335802589454,1.268817836337998,FM output clipped to known 1–5 rating scale
+Test,FM (raw diagnostic),1.0957464444774012,1.4720676136054216,Unconstrained FM output; diagnostic only

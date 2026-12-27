@@ -1,0 +1,4 @@
+Model,Companies_with_any_prediction,Companies_with_all_3_strategies,Companies_missing_at_least_one_strategy,S2_top_including_ties,S3_top_including_ties,S4_top_including_ties,Unique_S2_top,Unique_S3_top,Unique_S4_top,Companies_with_tied_top,Top_pattern_counts
+BMF,714,696,18,361,29,306,361,29,306,0,S2: 361; S3: 29; S4: 306
+GMF,714,696,18,410,171,349,292,53,233,118,"S2: 292; S2, S3: 2; S2, S3, S4: 116; S3: 53; S4: 233"
+NeuMF,714,696,18,696,16,16,680,0,0,16,"S2: 680; S2, S3, S4: 16"
