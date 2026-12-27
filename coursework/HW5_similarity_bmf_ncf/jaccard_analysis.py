@@ -3,14 +3,14 @@ import pandas as pd
 
 df = pd.read_csv("FinRec_HW4_FM_Model_Data.csv")
 
-# 2025 şirket profilleri
+# Company profiles of 2025
 data = (
     df[df["fiscal_year"] == 2025]
     .drop_duplicates("user_id")
     .copy()
 )
 
-# Finansal durumları binary göstergelere dönüştür
+# Convert financial conditions to binary indicators
 data["high_debt"] = data["debt_to_equity"] > 1
 data["very_high_debt"] = data["debt_to_equity"] > 2
 data["loss_margin"] = data["net_profit_margin"] < 0
@@ -24,7 +24,7 @@ features = [
     "negative_roa", "low_roa"
 ]
 
-# Eksik oranlar yanlışlıkla False kabul edilmesin
+# Missing ratios must not be read as False
 data = data.dropna(
     subset=["debt_to_equity", "net_profit_margin", "roa"]
 ).copy()
@@ -32,7 +32,7 @@ data = data.dropna(
 reference = data[data["company_id"] == "C0002"]
 
 if len(reference) != 1:
-    raise ValueError("C0002 için tekil 2025 kaydı bulunamadı.")
+    raise ValueError("No unique 2025 record found for C0002.")
 
 ref = reference[features].iloc[0].to_numpy(dtype=bool)
 matrix = data[features].to_numpy(dtype=bool)

@@ -52,12 +52,12 @@ print(ratings.columns.tolist())
 
 print("\n===== ATEKS STRATEGY RATINGS =====")
 
-# ATEKS'in finansal dosyadaki şirket ID'sini bul
+# Find the company ID of ATEKS in the financial file
 ateks_id = ateks["Company_ID"].iloc[0]
 
 print("ATEKS Company ID:", ateks_id)
 
-# Model dosyasındaki aynı şirketi seç
+# Select the same company in the model file
 ateks_ratings = ratings[
     (ratings["company_id"] == ateks_id) &
     (ratings["fiscal_year"].isin([2023, 2024]))
@@ -92,7 +92,7 @@ for year in [2023, 2024]:
         ratings["fiscal_year"] == year
     ].drop_duplicates("user_id").copy()
 
-    # Finansal oranların tamamı eşleşmeli
+    # All financial ratios must match
     mask = np.ones(len(candidates), dtype=bool)
 
     for source_col, rating_col in features.items():

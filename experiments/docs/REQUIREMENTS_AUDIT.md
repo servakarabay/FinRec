@@ -39,12 +39,16 @@ Status: **Done** (on FinRec data) · **Adapted** (done in a form that differs fr
 ## Deliverables
 | Deliverable | Status | Evidence or gap |
 |---|---|---|
-| Private Git repository with history | Open | Local repository with history from 23 December 2026. It still has to be pushed to a private remote. |
+| Private Git repository with history | Done | History from 23 December 2026, continued in the project repository |
 | W&B or MLflow, every number cites a run ID | Done | `05_Run_Registry/mlflow.db`, `mlflow_run_map.csv`, `run_registry.csv` |
 | make_smoke.sh under 10 minutes on CPU | Done | See README |
 | Report within the page limit | Done | `07_Report/`, two columns, at most 5 pages |
 | submission.csv | Adapted | See task 6 |
 | CP0 to CP3 | Open | The project files hold no record of what was handed in. Each missed checkpoint costs 5 points. |
 
-## Not reproducible
-FM, NeuMF hybrid, GMF and Bayesian MF exist as saved predictions only. They are marked `archived` in the registry and are not in the comparison table.
+## Archived coursework models
+FM, NeuMF hybrid, GMF and Bayesian MF are marked `archived` in the registry: their saved predictions were scored, and they are not in the comparison table.
+
+*Correction, 27 December 2026.* The first version of this file and the report call these models not reproducible. Their code is in the HW4 and HW5
+packages and is now in `../coursework/`. Bayesian MF, GMF and NeuMF were re-run on that date and gave the reported errors again; see `../coursework/README.md`.
+The registry named `neural_network.py` as the source of GMF and NeuMF. The right file is `FinRec_NCF_Adapted.ipynb`.

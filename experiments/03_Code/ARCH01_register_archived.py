@@ -5,8 +5,8 @@ from common import PREVIOUS, SPLIT, append_row, dataset_version
 
 # Coursework models whose predictions were saved, with the file that produced them.
 SAVED = {"HW4 FM (saved)": "HW5 MF_FM/02_Factorization_Machines.ipynb", "HW MF (saved)": "HW5 MF_FM/01_Standard_Matrix_Factorization.ipynb",
-         "Bayesian MF (saved)": "HW5 Bay_Jac_NN/bayesian_mf.py", "GMF (saved)": "HW5 Bay_Jac_NN/neural_network.py",
-         "NeuMF hybrid (saved)": "HW5 Bay_Jac_NN/neural_network.py"}
+         "Bayesian MF (saved)": "HW5 Bay_Jac_NN/bayesian_mf.py", "GMF (saved)": "HW5 Bay_Jac_NN/FinRec_NCF_Adapted.ipynb",
+         "NeuMF hybrid (saved)": "HW5 Bay_Jac_NN/FinRec_NCF_Adapted.ipynb"}
 
 
 def main():

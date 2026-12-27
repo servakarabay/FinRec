@@ -116,12 +116,12 @@ for company, year in cases:
 
     print("\n===== FINANCIAL RELIABILITY CHECK =====")
 
-# Her şirket-yıl kaydını yalnızca bir kez say
+# Count each company-year record only once
 data = financial.drop_duplicates(
     subset=["Company_Name", "Fiscal_Year"]
 ).copy()
 
-# Finansal oranları kontrol et
+# Check the financial ratios
 data["tiny_revenue"] = (
     data["Revenue_1000_TL"].abs()
     < 0.001 * data["Total_Assets_1000_TL"].abs()
@@ -165,13 +165,13 @@ for strategy, (feature, higher_is_worse) in strategies.items():
         (df[feature].notna())
     ].copy()
 
-    # Finansal oranları yüzdelik sıralamaya dönüştür
+    # Convert the financial ratios to percentile ranks
     subset["percentile"] = subset[feature].rank(
     pct=True,
     ascending=higher_is_worse
 )
 
-    # Yüzdeliklerden 1–5 ihtiyaç puanı oluştur
+    # Turn the percentiles into 1-5 need scores
     subset["calculated_rating"] = np.ceil(
         subset["percentile"] * 5
     ).clip(1, 5).astype(int)
