@@ -5,7 +5,7 @@ Course project, VBA343E Recommender Systems. Serva Karabay and Dila Ergül.
 FinRec reads a company's annual statement and ranks what to fix first: **reduce debt (S2)**, **improve profitability (S3)** or **improve asset efficiency (S4)**.
 It explains each rank, suggests from 11 technical sub-strategies, compares the company with its sector, and works for companies it has never seen.
 
-![Model comparison from the engine benchmarks](app/engine/outputs/charts/01_model_comparison.png)
+![Health and Recommendations screen of the web application](docs/web_app.png)
 
 ## Run the demo
 
@@ -60,7 +60,7 @@ With three items, Recall@3 is always 1 and a metric at 10 has no meaning, so we 
 
 ```bash
 python -m pip install pytest httpx openpyxl
-python -m pytest -q app/webapp/tests
-cd app/engine && python -m pytest -q tests
-cd ../../experiments && pip install -r 03_Code/requirements.txt && ./make_smoke.sh    # whole experiment pipeline, about 4 minutes
+cd app && python -m pytest -q webapp/tests
+cd engine && python -m pytest -q tests
+cd ../../experiments && python -m pip install -r 03_Code/requirements.txt && ./make_smoke.sh    # whole experiment pipeline, about 4 minutes
 ```
