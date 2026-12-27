@@ -1,0 +1,9 @@
+﻿split,group,output,n_ranked_profiles,NDCG@1,NDCG@2,NDCG@3,Precision@1,Top1_accuracy,MAE_of_suitability_1_5,top1_share_S2,top1_share_S3,top1_share_S4,top1_entropy,distinct_rankings,ranking_entropy,share_with_ties,between_company_sd
+validation,companies the engine ranks completely,Base scoring model (rule v2),558,0.937198,0.96484,0.98105,0.947522,0.890681,0.515464,0.309438,0.313023,0.377539,0.996069,6,0.917234,0.166667,1.28738
+validation,companies the engine ranks completely,Final engine (priority order),558,0.918067,0.955915,0.975508,0.934402,0.855735,0.515356,0.307348,0.339606,0.353047,0.998479,6,0.92147,0.0286738,28.3946
+validation,"same, unseen companies only",Base scoring model (rule v2),56,0.909491,0.94585,0.97201,0.90625,0.839286,0.540852,0.3125,0.321429,0.366071,0.997781,6,0.933533,0.125,1.31204
+validation,"same, unseen companies only",Final engine (priority order),56,0.891058,0.937072,0.966769,0.90625,0.803571,0.540714,0.321429,0.392857,0.285714,0.991976,6,0.903324,0,27.867
+test,companies the engine ranks completely,Base scoring model (rule v2),579,0.939514,0.964631,0.981368,0.961644,0.895797,0.615017,0.308578,0.331031,0.360391,0.998161,6,0.902655,0.198618,1.28268
+test,companies the engine ranks completely,Final engine (priority order),579,0.918846,0.95379,0.975075,0.941096,0.857513,0.614899,0.321244,0.339378,0.339378,0.999699,6,0.917844,0.0103627,28.2631
+test,"same, unseen companies only",Base scoring model (rule v2),92,0.946677,0.969364,0.983518,0.942308,0.907609,0.61188,0.300725,0.333333,0.365942,0.997092,6,0.93862,0.184783,1.35832
+test,"same, unseen companies only",Final engine (priority order),92,0.932652,0.958655,0.978886,0.942308,0.880435,0.611667,0.315217,0.380435,0.304348,0.995466,6,0.931103,0,29.7063

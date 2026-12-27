@@ -1,0 +1,1096 @@
+{
+  "engine_version": "v3.0",
+  "mode": "existing_company",
+  "scoring_version": "v2.0",
+  "company_id": "C0063",
+  "company_name": "ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.",
+  "fiscal_year": 2024,
+  "peer_class": "corporate",
+  "headline": "ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.: Reduce Debt (High); Improve Profitability (High); Improve Asset Efficiency (Medium).",
+  "financial_profile": {
+    "debt_to_equity": 9.030514,
+    "net_profit_margin": -0.008763,
+    "roa": -0.025866,
+    "asset_turnover": 2.951741,
+    "equity": 1120830.896,
+    "total_liabilities": 10121679.539,
+    "total_assets": 11242510.435,
+    "revenue": 33184981.34,
+    "net_income": -290802.189,
+    "negative_equity": false,
+    "monetary_units": "thousand TL"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 98.7,
+      "level": "High"
+    },
+    "profitability": {
+      "score": 80.0,
+      "level": "High"
+    },
+    "asset_return": {
+      "score": 83.5,
+      "level": "High"
+    },
+    "composite": {
+      "score": 90.2,
+      "level": "High"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 1,
+      "priority_level": "High",
+      "priority_score": 103.7,
+      "urgency": "Immediate review",
+      "vulnerability_score": 98.7,
+      "vulnerability_level": "High",
+      "suitability_rating": 5.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 5.0,
+      "priority_adjustments": [
+        {
+          "reason": "net loss erodes equity",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "Debt-to-Equity is 9.03 against a reference median of 0.62; it is higher (more adverse) than about 99% of 543 non-financial peers.",
+        "Previous year: 6.68, so the ratio is worse this year.",
+        "A net loss in the same year reduces equity and pushes leverage up further."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 1.4957,
+        "message": "Debt-to-Equity of 1.50 is the edge of the Moderate band; at constant equity this equals 8,445,224 less total liabilities."
+      },
+      "actions": [
+        {
+          "action_id": "S2.financing_cost",
+          "title": "Financing cost assessment",
+          "detail": "The company is loss-making and highly levered: isolate finance expenses to test how much of the loss they explain."
+        },
+        {
+          "action_id": "S2.maturity",
+          "title": "Debt maturity review",
+          "detail": "Short-term items are 99% of total liabilities; map the maturity profile against expected cash inflows."
+        },
+        {
+          "action_id": "S2.fin_debt",
+          "title": "Interest-bearing debt check",
+          "detail": "Interest-bearing debt is 46% of total liabilities; direct the review to payables and other operating liabilities."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 2,
+      "priority_level": "High",
+      "priority_score": 85.0,
+      "urgency": "Immediate review",
+      "vulnerability_score": 80.0,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.5,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.18,
+      "priority_adjustments": [
+        {
+          "reason": "high leverage limits loss absorption",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "Net Profit Margin is -0.9% against a reference median of 7.8%; it is lower (more adverse) than about 80% of 534 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: 0.8%, so the ratio is worse this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "Net Profit Margin of 0.0% is the edge of the Moderate band; at constant revenue this equals 290,802 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S3.loss_decomposition",
+          "title": "Loss decomposition",
+          "detail": "Separate operating, financing, tax and monetary-position items to locate the source of the loss."
+        },
+        {
+          "action_id": "S3.pricing",
+          "title": "Revenue and pricing assessment",
+          "detail": "Assets generate sales at or above the peer median but little is retained: test pricing, product mix and discounts."
+        },
+        {
+          "action_id": "S3.cost",
+          "title": "Operating cost analysis",
+          "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 3,
+      "priority_level": "Medium",
+      "priority_score": 78.5,
+      "urgency": "Planned review",
+      "vulnerability_score": 83.5,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.67,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.18,
+      "priority_adjustments": [
+        {
+          "reason": "low return is margin-driven, see S3",
+          "points": -5.0
+        }
+      ],
+      "reasoning": [
+        "ROA is -2.6% against a reference median of 6.1%; it is lower (more adverse) than about 83% of 545 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: 2.0%, so the ratio is worse this year.",
+        "DuPont check: asset turnover is 2.95 (peer median 0.67), so the low return is mainly margin-driven."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "ROA of 0.0% is the edge of the Moderate band; at constant total assets this equals 290,802 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S4.margin_first",
+          "title": "Address margin before assets",
+          "detail": "Turnover (2.95) is not the weak link (peer median 0.67); low ROA is margin-driven, so treat this together with S3."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0778",
+      "company_name": "İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 0.36,
+      "debt_to_equity": 12.3854,
+      "net_profit_margin": 0.0173,
+      "roa": 0.0075,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0198",
+      "company_name": "DOĞAN BURDA DERGİ YAYINCILIK VE PAZARLAMA A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 1.68,
+      "debt_to_equity": 6.1739,
+      "net_profit_margin": -0.0183,
+      "roa": -0.0365,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0201",
+      "company_name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 1.9,
+      "debt_to_equity": 7.9683,
+      "net_profit_margin": 0.0148,
+      "roa": 0.0148,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0746",
+      "company_name": "ÇELİK HALAT VE TEL SANAYİİ A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 1.91,
+      "debt_to_equity": 10.2261,
+      "net_profit_margin": 0.011,
+      "roa": 0.0131,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0349",
+      "company_name": "INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 2.1,
+      "debt_to_equity": 5.0785,
+      "net_profit_margin": -0.0014,
+      "roa": -0.0028,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "The source revenue cell held a footnote number; revenue was replaced by the amount in the original KAP filing.",
+    "Net income was also replaced by the amount in the original KAP filing.",
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated.",
+  "bankruptcy_probability": {
+    "value": null,
+    "status": "not_estimated",
+    "reason": "The dataset has no verified bankruptcy or default labels."
+  },
+  "liquidity": {
+    "status": "assessed",
+    "level": "Moderate",
+    "ratios": {
+      "current_ratio": 1.019622,
+      "quick_ratio": 0.822346,
+      "cash_ratio": 0.089716,
+      "working_capital": 197390.085,
+      "operating_cash_flow_to_short_term_liabilities": 0.179758
+    },
+    "maturity_mix": [
+      {
+        "indicator": "short_term_share",
+        "label": "Short-term share of liabilities",
+        "company": 0.993895,
+        "peer_median": 0.87256,
+        "peer_q1": 0.771173,
+        "peer_q3": 0.947148,
+        "adverse_percentile": 95.0,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "short_term_liabilities_to_assets",
+        "label": "Short-term liabilities / assets",
+        "company": 0.894808,
+        "peer_median": 0.306507,
+        "peer_q1": 0.204705,
+        "peer_q3": 0.516189,
+        "adverse_percentile": 97.5,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      }
+    ],
+    "message": "Current assets cover short-term liabilities with a limited margin. Coverage depends on selling inventory.",
+    "basis": "Conventional cut-offs (current ratio below 1 / below 1.5); not calibrated on sector or outcome data."
+  },
+  "peer_comparison": {
+    "sector_group": "Technology and defence",
+    "sector_source": "kap_sector_via_public_directory",
+    "indicators": [
+      {
+        "indicator": "debt_to_equity",
+        "label": "Debt-to-Equity",
+        "company": 9.030514,
+        "peer_median": 0.693866,
+        "peer_q1": 0.350643,
+        "peer_q3": 1.496712,
+        "adverse_percentile": 97.5,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "net_profit_margin",
+        "label": "Net profit margin",
+        "company": -0.008763,
+        "peer_median": 0.014657,
+        "peer_q1": -0.047804,
+        "peer_q3": 0.128575,
+        "adverse_percentile": 67.5,
+        "position": "typical",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "roa",
+        "label": "Return on assets",
+        "company": -0.025866,
+        "peer_median": 0.021798,
+        "peer_q1": -0.042546,
+        "peer_q3": 0.097298,
+        "adverse_percentile": 70.0,
+        "position": "typical",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "asset_turnover",
+        "label": "Asset turnover",
+        "company": 2.951741,
+        "peer_median": 0.599494,
+        "peer_q1": 0.40416,
+        "peer_q3": 1.281835,
+        "adverse_percentile": 5.0,
+        "position": "stronger",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "short_term_share",
+        "label": "Short-term share of liabilities",
+        "company": 0.993895,
+        "peer_median": 0.87256,
+        "peer_q1": 0.771173,
+        "peer_q3": 0.947148,
+        "adverse_percentile": 95.0,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "short_term_liabilities_to_assets",
+        "label": "Short-term liabilities / assets",
+        "company": 0.894808,
+        "peer_median": 0.306507,
+        "peer_q1": 0.204705,
+        "peer_q3": 0.516189,
+        "adverse_percentile": 97.5,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      },
+      {
+        "indicator": "equity_ratio",
+        "label": "Equity / assets",
+        "company": 0.099696,
+        "peer_median": 0.590382,
+        "peer_q1": 0.400528,
+        "peer_q3": 0.740537,
+        "adverse_percentile": 97.5,
+        "position": "weaker",
+        "scope": "sector",
+        "peer_group": "Technology and defence",
+        "n_peers": 40,
+        "fiscal_year": 2024
+      }
+    ],
+    "note": "Context only: percentiles use companies of the same fiscal year and do not change the ranking."
+  },
+  "closest_sector_peers": [
+    {
+      "company_id": "C0176",
+      "company_name": "DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.",
+      "ticker": "DGATE",
+      "fiscal_year": 2024,
+      "distance": 1.381264,
+      "debt_to_equity": 7.292991,
+      "net_profit_margin": -0.006481,
+      "roa": -0.016689
+    },
+    {
+      "company_id": "C0491",
+      "company_name": "NETAŞ TELEKOMÜNİKASYON A.Ş.",
+      "ticker": "NETAS",
+      "fiscal_year": 2024,
+      "distance": 2.197734,
+      "debt_to_equity": 446.662505,
+      "net_profit_margin": -0.029644,
+      "roa": -0.035397
+    },
+    {
+      "company_id": "C0189",
+      "company_name": "DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.",
+      "ticker": "DESPC",
+      "fiscal_year": 2024,
+      "distance": 4.921356,
+      "debt_to_equity": 6.93454,
+      "net_profit_margin": 0.002074,
+      "roa": 0.005605
+    },
+    {
+      "company_id": "C0775",
+      "company_name": "İNDEKS BİLGİSAYAR SİSTEMLERİ MÜHENDİSLİK SANAYİ VE TİCARET A.Ş.",
+      "ticker": "INDES",
+      "fiscal_year": 2024,
+      "distance": 7.082674,
+      "debt_to_equity": 3.633187,
+      "net_profit_margin": 0.00464,
+      "roa": 0.013146
+    },
+    {
+      "company_id": "C0367",
+      "company_name": "KAREL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+      "ticker": "KAREL",
+      "fiscal_year": 2024,
+      "distance": 7.699957,
+      "debt_to_equity": 4.486072,
+      "net_profit_margin": -0.107705,
+      "roa": -0.129412
+    }
+  ],
+  "trends": {
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "comparable_from": 2023,
+    "dimensions": {
+      "leverage": {
+        "direction": "stable",
+        "change_points": 0.276243,
+        "from_year": 2023,
+        "to_year": 2024,
+        "years": 2
+      },
+      "profitability": {
+        "direction": "stable",
+        "change_points": 4.906367,
+        "from_year": 2023,
+        "to_year": 2024,
+        "years": 2
+      },
+      "asset_return": {
+        "direction": "stable",
+        "change_points": 14.862385,
+        "from_year": 2023,
+        "to_year": 2024,
+        "years": 2
+      }
+    },
+    "note": "Change of the 0-100 vulnerability score; positive is worse. Years before and after IAS 29 are not mixed."
+  },
+  "sub_strategies": {
+    "status": "assessed",
+    "items": [
+      {
+        "sub_strategy_id": "S2.2",
+        "name": "Refinancing",
+        "parent_strategy": "S2",
+        "parent_priority": "High",
+        "status": "Recommended",
+        "relevance": 100.0,
+        "evidence_confidence": "High",
+        "signals_met": 2,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Borrowings are at least 30% of liabilities",
+            "company": 0.461185,
+            "benchmark": 0.3,
+            "met": true
+          },
+          {
+            "description": "Interest cover is below 1.5",
+            "company": 0.462585,
+            "benchmark": 1.5,
+            "met": true
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Operating profit is positive",
+            "met": true
+          },
+          {
+            "condition": "Equity is positive",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": "Each percentage point of lower cost saves about 46,680 a year before tax; finance expense equals 34% of year-end borrowings.",
+        "rationale": "Replacing expensive borrowings lowers the annual charge without changing the amount owed.",
+        "rule": "borrowings >= 30% of liabilities, and interest cover < 1.5",
+        "data_support": "KAP statement lines (verified filings or user input)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "current market offers",
+          "currency and collateral terms"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S2.4",
+            "name": "Equity strengthening",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.1",
+            "name": "Debt maturity restructuring",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.3",
+            "name": "Capital structure optimization",
+            "status": "Conditional"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S2.4",
+        "name": "Equity strengthening",
+        "parent_strategy": "S2",
+        "parent_priority": "High",
+        "status": "Recommended",
+        "relevance": 100.0,
+        "evidence_confidence": "High",
+        "signals_met": 3,
+        "signals_observed": 3,
+        "signals_total": 3,
+        "signals": [
+          {
+            "description": "Leverage is in the High band",
+            "company": 98.7,
+            "benchmark": 80.0,
+            "met": true
+          },
+          {
+            "description": "Equity / assets is below the peer median",
+            "company": 0.099696,
+            "benchmark": 0.590382,
+            "met": true
+          },
+          {
+            "description": "A net loss is reducing equity",
+            "company": -290802.189,
+            "benchmark": 0.0,
+            "met": true
+          }
+        ],
+        "feasibility_conditions": [],
+        "blocked_by": [],
+        "quantified_gap": "New equity of 5,516,358 used for repayment would bring D/E to the peer median of 0.69.",
+        "rationale": "New capital raises equity and, if used for repayment, lowers liabilities by the same amount.",
+        "rule": "equity <= 0 or < 1% of assets; otherwise High leverage, equity ratio below the peer median, and a net loss",
+        "data_support": "bulk dataset (six statement amounts)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "shareholder capacity",
+          "legal status under Turkish Commercial Code Art. 376"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S2.2",
+            "name": "Refinancing",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.1",
+            "name": "Debt maturity restructuring",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.3",
+            "name": "Capital structure optimization",
+            "status": "Conditional"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S3.3",
+        "name": "Financing cost reduction",
+        "parent_strategy": "S3",
+        "parent_priority": "High",
+        "status": "Recommended",
+        "relevance": 85.0,
+        "evidence_confidence": "High",
+        "signals_met": 2,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Interest cover is below 1.5",
+            "company": 0.462585,
+            "benchmark": 1.5,
+            "met": true
+          },
+          {
+            "description": "Net loss despite an operating profit",
+            "company": -290802.189,
+            "benchmark": 0.0,
+            "met": true
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Operating profit is positive",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": "Finance expense would have to fall by 1,104,496 (69%) for operating profit to cover it 1.5 times.",
+        "rationale": "The operating business earns a profit that finance expense absorbs.",
+        "rule": "interest cover < 1.5, or a net loss despite an operating profit",
+        "data_support": "KAP statement lines (verified filings or user input)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "split of finance expense into interest and exchange losses"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S3.1",
+            "name": "Operating cost optimization",
+            "status": "Recommended"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S3.1",
+        "name": "Operating cost optimization",
+        "parent_strategy": "S3",
+        "parent_priority": "High",
+        "status": "Recommended",
+        "relevance": 56.666667,
+        "evidence_confidence": "High",
+        "signals_met": 2,
+        "signals_observed": 3,
+        "signals_total": 3,
+        "signals": [
+          {
+            "description": "Net margin is below the peer median",
+            "company": -0.008763,
+            "benchmark": 0.014657,
+            "met": true
+          },
+          {
+            "description": "Asset turnover is at or above the peer median, so demand is not the weak link",
+            "company": 2.951741,
+            "benchmark": 0.599494,
+            "met": true
+          },
+          {
+            "description": "The operating result is negative",
+            "company": 738744.349,
+            "benchmark": 0.0,
+            "met": false
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Revenue is large enough to interpret a margin",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": "Closing the margin gap to the peer median of 1.5% equals 777,188, or 2.3% of total net costs.",
+        "rationale": "Sales volume is adequate but too little is retained, which points to costs rather than demand.",
+        "rule": "margin below the peer median while turnover is at or above it, or an operating loss",
+        "data_support": "bulk dataset (six statement amounts); sharper with gross and operating profit",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "cost breakdown by function"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S3.3",
+            "name": "Financing cost reduction",
+            "status": "Recommended"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S4.1",
+        "name": "Working capital optimization",
+        "parent_strategy": "S4",
+        "parent_priority": "Medium",
+        "status": "Recommended",
+        "relevance": 52.333333,
+        "evidence_confidence": "High",
+        "signals_met": 2,
+        "signals_observed": 3,
+        "signals_total": 3,
+        "signals": [
+          {
+            "description": "Trade working capital is at least 20% of assets",
+            "company": 0.348182,
+            "benchmark": 0.2,
+            "met": true
+          },
+          {
+            "description": "Operating cash flow is negative",
+            "company": 1808349.629,
+            "benchmark": 0.0,
+            "met": false
+          },
+          {
+            "description": "Cash conversion cycle is longer than last year",
+            "company": 41.051699,
+            "benchmark": 40.965253,
+            "met": true
+          }
+        ],
+        "feasibility_conditions": [],
+        "blocked_by": [],
+        "quantified_gap": "The cycle is 41 days; each day ties up about 90,918.",
+        "rationale": "Cash tied up between paying suppliers and collecting from customers must be financed.",
+        "rule": "cash conversion cycle longer than last year, negative operating cash flow, or trade working capital >= 20% of assets",
+        "data_support": "KAP statement lines (verified filings or user input)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "sector payment terms"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S4.2",
+            "name": "Receivables management",
+            "status": "Consider"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S2.1",
+        "name": "Debt maturity restructuring",
+        "parent_strategy": "S2",
+        "parent_priority": "High",
+        "status": "Recommended",
+        "relevance": 50.0,
+        "evidence_confidence": "High",
+        "signals_met": 1,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Short-term share of liabilities is above the peer median",
+            "company": 0.993895,
+            "benchmark": 0.87256,
+            "met": true
+          },
+          {
+            "description": "Current ratio is below 1",
+            "company": 1.019622,
+            "benchmark": 1.0,
+            "met": false
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Equity is positive, so lenders have a buffer",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": "Extending 1,228,110 would bring the short-term share to the peer median of 87%.",
+        "rationale": "Moving repayments to later years lowers near-term cash pressure. Total liabilities and D/E do not change.",
+        "rule": "short-term share above the peer median, or current ratio < 1",
+        "data_support": "bulk dataset (six statement amounts)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "contractual repayment schedule",
+          "covenants and lender consent"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S2.2",
+            "name": "Refinancing",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.4",
+            "name": "Equity strengthening",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.3",
+            "name": "Capital structure optimization",
+            "status": "Conditional"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S4.2",
+        "name": "Receivables management",
+        "parent_strategy": "S4",
+        "parent_priority": "Medium",
+        "status": "Consider",
+        "relevance": 39.25,
+        "evidence_confidence": "High",
+        "signals_met": 1,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Receivables are at least 20% of assets",
+            "company": 0.61009,
+            "benchmark": 0.2,
+            "met": true
+          },
+          {
+            "description": "Collection period is longer than last year",
+            "company": 75.441225,
+            "benchmark": 75.751097,
+            "met": false
+          }
+        ],
+        "feasibility_conditions": [],
+        "blocked_by": [],
+        "quantified_gap": "Customers pay after 75 days on average; collecting 10 days earlier releases about 909,178.",
+        "rationale": "Faster collection releases cash without new borrowing.",
+        "rule": "receivables >= 20% of assets, or DSO longer than last year",
+        "data_support": "KAP statement lines (verified filings or user input)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "ageing of receivables",
+          "customer concentration"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S4.1",
+            "name": "Working capital optimization",
+            "status": "Recommended"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S2.3",
+        "name": "Capital structure optimization",
+        "parent_strategy": "S2",
+        "parent_priority": "High",
+        "status": "Conditional",
+        "relevance": 100.0,
+        "evidence_confidence": "High",
+        "signals_met": 2,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Debt-to-Equity is above the peer median",
+            "company": 9.030514,
+            "benchmark": 0.693866,
+            "met": true
+          },
+          {
+            "description": "Equity / assets is below the peer median",
+            "company": 0.099696,
+            "benchmark": 0.590382,
+            "met": true
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Equity is positive",
+            "met": true
+          },
+          {
+            "condition": "The company earns a profit that can fund repayment",
+            "met": false
+          }
+        ],
+        "blocked_by": [
+          "The company earns a profit that can fund repayment"
+        ],
+        "quantified_gap": "Reaching the peer median D/E of 0.69 at constant equity means 9,343,973 less liabilities.",
+        "rationale": "Setting a target D/E and repaying from earnings or asset sales restores the loss-absorbing buffer.",
+        "rule": "D/E above the peer median, or equity / assets below it",
+        "data_support": "bulk dataset (six statement amounts)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "interest-bearing part of liabilities",
+          "assets that can be sold"
+        ],
+        "alternatives": [
+          {
+            "sub_strategy_id": "S2.2",
+            "name": "Refinancing",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.4",
+            "name": "Equity strengthening",
+            "status": "Recommended"
+          },
+          {
+            "sub_strategy_id": "S2.1",
+            "name": "Debt maturity restructuring",
+            "status": "Recommended"
+          }
+        ]
+      },
+      {
+        "sub_strategy_id": "S3.2",
+        "name": "Revenue growth",
+        "parent_strategy": "S3",
+        "parent_priority": "High",
+        "status": "Not indicated",
+        "relevance": 0.0,
+        "evidence_confidence": "High",
+        "signals_met": 0,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Asset turnover is below the peer median",
+            "company": 2.951741,
+            "benchmark": 0.599494,
+            "met": false
+          },
+          {
+            "description": "Asset turnover fell by at least 10% from last year",
+            "company": 2.951741,
+            "benchmark": 2.237669,
+            "met": false
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Added sales would contribute a margin",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": null,
+        "rationale": "The asset base produces less revenue than at peers, so fixed costs are spread over too few sales.",
+        "rule": "turnover below the peer median, or falling by 10% or more in a comparable year",
+        "data_support": "bulk dataset (six statement amounts)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "market demand",
+          "order book",
+          "unit margins"
+        ],
+        "alternatives": []
+      },
+      {
+        "sub_strategy_id": "S4.3",
+        "name": "Inventory management",
+        "parent_strategy": "S4",
+        "parent_priority": "Medium",
+        "status": "Not indicated",
+        "relevance": 0.0,
+        "evidence_confidence": "High",
+        "signals_met": 0,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Inventories are at least 20% of assets",
+            "company": 0.176524,
+            "benchmark": 0.2,
+            "met": false
+          },
+          {
+            "description": "Holding period is longer than last year",
+            "company": 23.178201,
+            "benchmark": 44.47386,
+            "met": false
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "The company carries inventory",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": null,
+        "rationale": "Slow-moving stock ties up assets and carries storage and write-down cost.",
+        "rule": "inventories >= 20% of assets, or DIO longer than last year",
+        "data_support": "KAP statement lines (verified filings or user input)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "stock ageing",
+          "seasonality of purchases"
+        ],
+        "alternatives": []
+      },
+      {
+        "sub_strategy_id": "S4.4",
+        "name": "Asset utilization",
+        "parent_strategy": "S4",
+        "parent_priority": "Medium",
+        "status": "Not indicated",
+        "relevance": 0.0,
+        "evidence_confidence": "High",
+        "signals_met": 0,
+        "signals_observed": 2,
+        "signals_total": 2,
+        "signals": [
+          {
+            "description": "Asset turnover is below the peer median",
+            "company": 2.951741,
+            "benchmark": 0.599494,
+            "met": false
+          },
+          {
+            "description": "Asset turnover is in the weakest third of peers",
+            "company": 5.0,
+            "benchmark": 66.7,
+            "met": false
+          }
+        ],
+        "feasibility_conditions": [
+          {
+            "condition": "Revenue is large enough to interpret turnover",
+            "met": true
+          }
+        ],
+        "blocked_by": [],
+        "quantified_gap": null,
+        "rationale": "Low return comes from idle or oversized assets rather than from the margin (DuPont split).",
+        "rule": "turnover below the peer median, and in the weakest third of peers",
+        "data_support": "bulk dataset (six statement amounts)",
+        "missing_fields": [],
+        "needs_outside_kap": [
+          "capacity use",
+          "list of non-operating assets"
+        ],
+        "alternatives": []
+      }
+    ],
+    "top": [
+      "S2.2",
+      "S2.4",
+      "S3.3"
+    ],
+    "working_capital_days": {
+      "dso": 75.441225,
+      "dio": 23.178201,
+      "dpo": 57.567727,
+      "cash_conversion_cycle": 41.051699
+    },
+    "note": "Rule-based layer without ratings or outcome labels; its accuracy has not been evaluated. Amounts are arithmetic gaps, not forecasts."
+  },
+  "data_reliability": {
+    "level": "High",
+    "issues": [],
+    "notes": [
+      "revenue was corrected from the original KAP filing"
+    ]
+  },
+  "definitions": {
+    "vulnerability_score": "0-100. Share of 2020-2023 reference peers with a better ratio. Relative position, not a probability.",
+    "suitability_rating": "1-5. How strongly a strategy addresses the weak ratio (0.5 + vulnerability / 20). Not proof that it works.",
+    "priority_score": "0-110. Vulnerability plus at most 10 documented points for trend, losses and asset turnover, then caps. Sets the order of action.",
+    "bankruptcy_probability": "Not estimated. No verified default or bankruptcy labels exist in the data, so no score here may be read as one."
+  }
+}

@@ -5,18 +5,20 @@
 | Method | Evidence in the uploads | Protocol | Unseen companies? |
 |---|---|---|---|
 | Rule-based v1 ratings | Ratings only; no generating code | n/a | No: needs the full same-year peer group |
-| KNNBasic cosine / Pearson, SVD, NMF (HW3) | Metrics in the status report only | Random 80/20 on company-year IDs | No |
+| KNNBasic cosine / Pearson, SVD, NMF (HW3) | Notebook, data and report (second upload); reported metrics reproduced exactly | Random 80/20 on company-year IDs | No |
 | Standard MF | Notebook, predictions, metrics | Temporal | Fallback to strategy bias |
 | Factorization Machine (HW4) | Notebook, predictions, metrics | Temporal | Technically yes, weak |
 | Bayesian MF, GMF, hybrid NeuMF | 2025 predictions and metrics; **no code** | Temporal | Not verifiable |
 | Popularity, EASE, ItemKNN, BPR-MF, iALS, Persistence, Explicit-MF, FinRec-FM | Metrics in the project table only | Temporal, binary relevance, 345 test users | Not verifiable |
-| Content-based, Jaccard, graph, random walk, DeepWalk | **Nothing in the uploads** | n/a | n/a |
+| Graph package | Nodes, edges, matrices and preparation script (second upload). Its README states that **random walk and DeepWalk were not run** | Temporal | No node for new companies |
+| Content-based, Jaccard | Nothing in the uploads | n/a | n/a |
 
 No trained weights were saved for any model. The uploaded `financial_scoring.py` cannot run: it needs
 `FinRec_HW4_FM_Model_Data.csv` and `FinRec_HW4_Financial_Features_UNLABELED.csv`, which were not uploaded.
 
-**Comparability.** MF, FM, BMF, GMF and NeuMF share one test set and are comparable. HW3 results (random split)
-and the project table (binary relevance, different users) must not be placed in the same ranking.
+**Comparability.** MF, FM, BMF, GMF and NeuMF share one test set and are comparable. Original HW3 results (random split)
+and the project table (binary relevance, different users) must not be placed in the same ranking. HW3 models, random walk and DeepWalk were
+therefore re-run on the common protocol (METHODOLOGY section 5).
 
 ## Critical finding: footnote numbers were read as financial amounts
 
@@ -26,7 +28,7 @@ note number.
 | Example | Dataset | Reality |
 |---|---|---|
 | Akbank 2023 | revenue 41, D/E 0.0000004, NPM 1,621,438 | note 41; D/E is about 7.5 |
-| Arena Bilgisayar 2023 | revenue 0.043 thousand TL, NPM exactly 100% | revenue of about TL 27.6 billion |
+| Arena Bilgisayar 2023 | revenue 0.043 thousand TL, NPM exactly 100% | revenue of TL 28,762,319,095 and net profit of TL 228,902,979 (KAP filing 1248965) |
 
 - All 247 bank, finance and insurance profiles that show a revenue figure are affected, plus 29 general companies.
 - For banks and finance companies both liability cells are also note numbers, so D/E is void.
@@ -35,8 +37,9 @@ note number.
 
 **Correction.** Net income and assets can be recovered exactly (net income = NPM x revenue; assets = net income / ROA),
 which restores D/E for 229 bank and finance profiles. For Akbank 2023 this returns total assets of 1,789,174,174 and net
-profit of 66,478,940 thousand TL, **identical to the filed KAP statements** (notification 1246216). Margins cannot
-be recovered and are set to missing. Original files and ratings are untouched.
+profit of 66,478,940 thousand TL, **identical to the filed KAP statements** (notification 1246216). Bank, finance and insurance margins cannot
+be recovered and are set to missing. For the 29 general companies the original filings were read: 13 revenues were corrected and 16 filings show no
+current-year revenue (METHODOLOGY section 9). Original files and ratings are untouched.
 
 ## Other inconsistencies
 

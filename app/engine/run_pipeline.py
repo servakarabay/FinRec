@@ -135,14 +135,6 @@ def main():
                         **{f"similar_{k}": v for k, v in x.items() if k != "original_ratings"}})
     rec = pd.DataFrame(rows)
     save(rec, "recommendations_2025.csv")
-    # Effect of the priority adjustments on agreement with the original ratings.
-    pr = (rec.assign(user_id=rec.company_id + "_2025")
-          .pivot(index="user_id", columns="strategy_id", values="priority_score")
-          .reindex(index=p.user_id[s.test], columns=S).to_numpy(float))
-    ok = np.isfinite(pr).all(1)
-    save(pd.DataFrame([E.evaluate(Yt[ok], suitability(s.X[s.test][ok]), "Rule v2 before adjustments"),
-                       E.evaluate(Yt[ok], suitability(pr[ok]), "Final priority after adjustments and caps")]),
-         "13_priority_adjustment_effect.csv")
     save(pd.DataFrame(sim), "similar_companies_2025.csv")
     (C.OUTPUTS / "recommendations_2025.json").write_text(json.dumps(full, ensure_ascii=False))
     print(f"Done in {time.time() - t0:.0f}s")

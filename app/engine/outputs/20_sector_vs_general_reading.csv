@@ -1,0 +1,4 @@
+﻿strategy_id,indicator,n,spearman,score_high_but_sector_below_median,score_high,score_low_but_sector_worst_quintile,score_low
+S2,debt_to_equity,571,0.842847,7,129,4,280
+S3,net_profit_margin,562,0.923491,11,262,0,157
+S4,roa,577,0.946476,14,269,0,114

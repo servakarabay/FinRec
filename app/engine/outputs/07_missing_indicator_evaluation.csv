@@ -1,19 +1,19 @@
 ﻿hidden_indicator,strategy_id,split,model,n,MAE,MAE_reduction_vs_mean
-debt_to_equity,S2,validation,Strategy mean,578,1.18786,0
-debt_to_equity,S2,validation,Feature-kNN,578,1.1084,0.0668901
-debt_to_equity,S2,validation,Feature-FM,578,1.36171,-0.146357
-debt_to_equity,S2,test,Strategy mean,602,1.19202,0
-debt_to_equity,S2,test,Feature-kNN,602,1.08572,0.0891748
-debt_to_equity,S2,test,Feature-FM,602,1.38198,-0.159364
+debt_to_equity,S2,validation,Strategy mean,583,1.18967,0
+debt_to_equity,S2,validation,Feature-kNN,583,1.10459,0.0715153
+debt_to_equity,S2,validation,Feature-FM,583,1.37311,-0.154193
+debt_to_equity,S2,test,Strategy mean,605,1.19271,0
+debt_to_equity,S2,test,Feature-kNN,605,1.08417,0.0910032
+debt_to_equity,S2,test,Feature-FM,605,1.38981,-0.16526
 net_profit_margin,S3,validation,Strategy mean,581,1.18957,0
-net_profit_margin,S3,validation,Feature-kNN,581,0.685482,0.423755
+net_profit_margin,S3,validation,Feature-kNN,581,0.683705,0.425249
 net_profit_margin,S3,validation,Feature-FM,581,1.96386,-0.6509
 net_profit_margin,S3,test,Strategy mean,608,1.18279,0
-net_profit_margin,S3,test,Feature-kNN,608,0.784951,0.336357
+net_profit_margin,S3,test,Feature-kNN,608,0.779707,0.340791
 net_profit_margin,S3,test,Feature-FM,608,1.99178,-0.683962
-roa,S4,validation,Strategy mean,581,1.20039,0
-roa,S4,validation,Feature-kNN,581,0.669273,0.442452
-roa,S4,validation,Feature-FM,581,1.03478,0.137964
-roa,S4,test,Strategy mean,608,1.19155,0
-roa,S4,test,Feature-kNN,608,0.770423,0.35343
-roa,S4,test,Feature-FM,608,1.01999,0.143982
+roa,S4,validation,Strategy mean,584,1.20108,0
+roa,S4,validation,Feature-kNN,584,0.675754,0.437376
+roa,S4,validation,Feature-FM,584,1.02071,0.150174
+roa,S4,test,Strategy mean,610,1.19258,0
+roa,S4,test,Feature-kNN,610,0.769777,0.354526
+roa,S4,test,Feature-FM,610,0.997857,0.163276

@@ -1,9 +1,9 @@
 ﻿variant,Low,Moderate,High,Insufficient information,same_category_as_baseline
-"Baseline (50/25/25, cuts 50/80, regime reference)",226,238,250,1,1
-Equal weights 1/3,211,216,287,1,0.862745
-Weights 40/30/30,216,237,261,1,0.936975
-Cuts 33/67,127,331,256,1,0.852941
-Cuts 40/70,163,301,250,1,0.911765
-Cuts 60/90,313,151,250,1,0.878151
-Pooled 2020-2023 reference,221,268,225,1,0.941176
-Contemporary 2025 cross-section,274,248,192,1,0.764706
+"Baseline (50/25/25, cuts 50/80, regime reference)",226,240,249,0,1
+Equal weights 1/3,212,217,286,0,0.864336
+Weights 40/30/30,216,239,260,0,0.934266
+Cuts 33/67,128,332,255,0,0.854545
+Cuts 40/70,163,303,249,0,0.911888
+Cuts 60/90,312,154,249,0,0.87972
+Pooled 2020-2023 reference,222,267,226,0,0.942657
+Contemporary 2025 cross-section,274,248,193,0,0.767832

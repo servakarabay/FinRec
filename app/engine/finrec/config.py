@@ -4,11 +4,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 PROCESSED = ROOT / "data" / "processed"
+EXTERNAL = ROOT / "data" / "external"      # evidence added after the original uploads
 PREVIOUS = ROOT / "data" / "previous_results"
 ARTIFACTS = ROOT / "artifacts"
 OUTPUTS = ROOT / "outputs"
 
-SCORING_VERSION = "v2.0"
+SCORING_VERSION = "v2.0"         # scoring rule; unchanged since engine v2
+ENGINE_VERSION = "v3.0"
 TRAIN_YEARS = (2020, 2021, 2022, 2023)
 VALIDATION_YEAR = 2024
 TEST_YEAR = 2025
@@ -41,6 +43,15 @@ MIN_REVENUE_TO_ASSETS = 1e-3
 THIN_EQUITY_TO_ASSETS = 0.01
 BALANCE_TOLERANCE = 0.02
 MIN_REFERENCE_N = 30
+
+# --- context, sub-strategy and simulation layers (none of these affect the ranking) ---
+MIN_SECTOR_PEERS = 8        # smaller sector groups fall back to all non-financial companies
+CURRENT_RATIO_CUTS = (1.0, 1.5)
+INTEREST_COVER_MIN = 1.5    # operating profit / finance expense
+BORROWING_SHARE_MIN = 0.30  # borrowings / total liabilities that make refinancing material
+ITEM_SHARE_MIN = 0.20       # receivables or inventories / total assets that make them material
+RELEVANT_CUT, CONSIDER_CUT = 50.0, 25.0
+TAX_RATE = 0.25             # standard Turkish corporate rate; user-adjustable assumption
 
 PEER_CLASSES = ("corporate", "bank", "finance", "insurance", "spv")
 SEED = 42

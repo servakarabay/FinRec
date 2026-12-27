@@ -17,6 +17,7 @@ import pandas as pd
 
 from . import config as C
 from . import explain
+from .data_preprocessing import load_verified_filings
 from .financial_scoring import ReferenceScorer, suitability
 from .models import FeatureKNN, LaggedRidge, S
 from .risk_assessment import band, composite
@@ -31,6 +32,10 @@ DISCLAIMER = ("Relative vulnerability indicators and analytical suggestions only
 AMOUNTS = ("short_term_liabilities", "long_term_liabilities", "equity", "revenue",
            "net_profit", "total_assets")
 OPTIONAL = ("interest_bearing_debt",)
+# Optional statement lines: used by the liquidity and sub-strategy layers, never by the ranking.
+DETAIL = ("current_assets", "cash", "trade_receivables", "inventories", "trade_payables",
+          "short_term_borrowings", "long_term_borrowings", "cost_of_sales", "gross_profit",
+          "operating_profit", "finance_expense", "operating_cash_flow")
 DIRECT = ("debt_to_equity", "net_profit_margin", "roa")
 
 
@@ -58,6 +63,43 @@ class FinRecEngine:
         profiles = pd.read_csv(C.PROCESSED / "company_year_profiles.csv")
         return cls(scorer, knn, ridge, profiles, train, settings)
 
+    # ------------------------------------------------------------ shared inputs
+    @property
+    def filings(self):
+        if not hasattr(self, "_filings"):
+            self._filings = load_verified_filings()
+        return self._filings
+
+    def existing_inputs(self, company_id, fiscal_year) -> dict:
+        """Statement row, previous row and loss streak of a dataset company (thousand TL)."""
+        i = self._by_key[(company_id, int(fiscal_year))]
+        row = self.profiles.iloc[i].to_dict()
+        row["items"] = self._filed_items(row["user_id"])
+        prev = self._by_key.get((company_id, int(fiscal_year) - 1))
+        if prev is not None:
+            prev = self.profiles.iloc[prev].to_dict()
+            prev["items"] = self._filed_items(prev["user_id"])
+        streak, y = 0, int(fiscal_year)
+        while (company_id, y) in self._by_key:
+            if not self.profiles.roa.iat[self._by_key[(company_id, y)]] < 0:
+                break
+            streak, y = streak + 1, y - 1
+        return {"row": row, "prev": prev, "streak": streak, **self._liability_mix(row)}
+
+    def _filed_items(self, user_id) -> dict:
+        if user_id not in self.filings.index:
+            return {}
+        f = self.filings.loc[user_id]
+        return {k: float(f[k]) / 1000 for k in DETAIL if np.isfinite(f[k])}
+
+    @staticmethod
+    def _liability_mix(row) -> dict:
+        st, lt = row.get("short_term_liabilities", NAN), row.get("long_term_liabilities", NAN)
+        it, tl = row.get("items") or {}, row["total_liabilities"]
+        fd = it.get("short_term_borrowings", NAN) + it.get("long_term_borrowings", NAN)
+        return {"st_share": st / (st + lt) if np.isfinite(st + lt) and st + lt > 0 else None,
+                "fin_share": fd / tl if np.isfinite(fd) and tl > 0 and fd <= tl else None}
+
     # ------------------------------------------------------------ public API
     def find_company(self, text: str) -> pd.DataFrame:
         m = self.profiles[self.profiles.company_name.str.contains(text, case=False, regex=False)]
@@ -67,31 +109,38 @@ class FinRecEngine:
         i = self._by_key.get((company_id, int(fiscal_year)))
         if i is None:
             return self._historical_only(company_id, int(fiscal_year))
-        row = self.profiles.iloc[i].to_dict()
-        prev = self._by_key.get((company_id, int(fiscal_year) - 1))
-        prev = None if prev is None else self.profiles.iloc[prev].to_dict()
-        streak, y = 0, int(fiscal_year)
-        while (company_id, y) in self._by_key:
-            if not self.profiles.roa.iat[self._by_key[(company_id, y)]] < 0:
-                break
-            streak, y = streak + 1, y - 1
+        x = self.existing_inputs(company_id, fiscal_year)
+        row = x["row"]
         warnings = []
-        if row["flag_note_number_revenue"]:
+        if row["revenue_source"] == "kap_filing":
+            warnings.append("The source revenue cell held a footnote number; revenue was replaced by the amount in the original KAP filing.")
+            if "finance_sector" in self.filings.status[row["user_id"]]:
+                warnings.append("Revenue is gross turnover of securities trading, so the net margin is structurally thin.")
+        elif row["flag_note_number_revenue"]:
             warnings.append("Source revenue cell holds a footnote number, not an amount; net profit margin was discarded.")
-        if row["flag_note_number_net_income"]:
+        if row["net_income_source"] == "kap_filing":
+            warnings.append("Net income was also replaced by the amount in the original KAP filing.")
+        elif row["flag_note_number_net_income"]:
             warnings.append("Source net income cell also holds a footnote number; ROA was discarded.")
         if row["flag_leverage_recovered"]:
             warnings.append("D/E was recovered from net income, ROA and equity because source liabilities were footnote numbers.")
         if row["flag_immaterial_revenue"]:
             warnings.append("Revenue is zero, negative or below 0.1% of assets; net profit margin is not interpretable.")
-        return self._recommend(row, prev, streak, warnings, mode="existing_company",
-                               exclude=company_id, units="thousand TL")
+        return self._recommend(row, x["prev"], x["streak"], warnings, mode="existing_company",
+                               exclude=company_id, units="thousand TL",
+                               st_share=x["st_share"], fin_share=x["fin_share"])
 
-    def recommend_new_company(self, financial_data: dict) -> dict:
+    def new_inputs(self, financial_data: dict) -> dict:
         row, prev, extra, warnings = self._parse_new(financial_data)
         streak = 0
         if row["roa"] < 0 or row["net_income"] < 0:
             streak = 2 if prev and (prev["roa"] < 0 or prev["net_income"] < 0) else 1
+        return {"row": row, "prev": prev, "streak": streak, "warnings": warnings, **extra}
+
+    def recommend_new_company(self, financial_data: dict) -> dict:
+        x = self.new_inputs(financial_data)
+        row, prev, streak, warnings = x["row"], x["prev"], x["streak"], x["warnings"]
+        extra = {"st_share": x["st_share"], "fin_share": x["fin_share"]}
         return self._recommend(row, prev, streak, warnings, mode="new_company",
                                exclude=None, units="input currency units", **extra)
 
@@ -99,8 +148,8 @@ class FinRecEngine:
     def _parse_new(self, data: dict):
         if not isinstance(data, dict):
             raise TypeError("financial_data must be a dict")
-        known = set(AMOUNTS) | set(OPTIONAL) | set(DIRECT) | {
-            "company_name", "entity_type", "fiscal_year", "previous_year"}
+        known = set(AMOUNTS) | set(OPTIONAL) | set(DIRECT) | set(DETAIL) | {
+            "company_name", "entity_type", "sector_group", "fiscal_year", "previous_year"}
         unknown = set(data) - known
         if unknown:
             raise ValueError(f"Unknown fields: {sorted(unknown)}. Accepted: {sorted(known)}")
@@ -111,13 +160,20 @@ class FinRecEngine:
         warnings = []
         row = self._ratios(data, warnings)
         row.update(company_id=None, company_name=data.get("company_name", "New company"),
-                   fiscal_year=year, peer_class=peer)
+                   fiscal_year=year, peer_class=peer, sector_group=data.get("sector_group"),
+                   items=self._items(data, warnings))
         prev = None
         if data.get("previous_year"):
+            bad = set(data["previous_year"]) - set(AMOUNTS) - set(OPTIONAL) - set(DIRECT) - set(DETAIL)
+            if bad:
+                raise ValueError(f"Unknown previous_year fields: {sorted(bad)}")
             prev = self._ratios(data["previous_year"], [])
-            prev.update(fiscal_year=year - 1, peer_class=peer)
+            prev.update(fiscal_year=year - 1, peer_class=peer, items=self._items(data["previous_year"], []))
         st, lt = self._num(data, "short_term_liabilities"), self._num(data, "long_term_liabilities")
+        row.update(short_term_liabilities=st, long_term_liabilities=lt)
         fd = self._num(data, "interest_bearing_debt")
+        if not np.isfinite(fd):
+            fd = row["items"].get("short_term_borrowings", NAN) + row["items"].get("long_term_borrowings", NAN)
         tl = row["total_liabilities"]
         extra = {"st_share": st / (st + lt) if np.isfinite(st + lt) and st + lt > 0 else None,
                  "fin_share": fd / tl if np.isfinite(fd) and tl > 0 else None}
@@ -137,6 +193,23 @@ class FinRecEngine:
         if isinstance(v, bool) or not isinstance(v, (int, float, np.number)):
             raise ValueError(f"{key} must be a number, got {v!r}")
         return float(v) if math.isfinite(v) else NAN
+
+    def _items(self, d, warnings) -> dict:
+        """Optional statement lines, with the sign and containment checks that must always hold."""
+        it = {k: self._num(d, k) for k in DETAIL}
+        for k in DETAIL:
+            if k not in ("gross_profit", "operating_profit", "operating_cash_flow") and it[k] < 0:
+                raise ValueError(f"{k} cannot be negative (enter expenses as positive amounts)")
+        if not np.isfinite(it["cost_of_sales"]):
+            it["cost_of_sales"] = self._num(d, "revenue") - it["gross_profit"]
+        if not np.isfinite(it["gross_profit"]):
+            it["gross_profit"] = self._num(d, "revenue") - it["cost_of_sales"]
+        parts = sum(v for v in (it["cash"], it["trade_receivables"], it["inventories"]) if np.isfinite(v))
+        if parts > it["current_assets"] * (1 + C.BALANCE_TOLERANCE):
+            warnings.append("Cash, receivables and inventories exceed current assets; check the entered amounts.")
+        if it["current_assets"] > self._num(d, "total_assets") * (1 + C.BALANCE_TOLERANCE):
+            raise ValueError("current_assets cannot exceed total_assets")
+        return {k: v for k, v in it.items() if np.isfinite(v)}
 
     def _ratios(self, d, warnings) -> dict:
         g = lambda k: self._num(d, k)
@@ -349,7 +422,7 @@ class FinRecEngine:
             if np.isfinite(v[s]) and n < C.MIN_REFERENCE_N:
                 w.append(f"Small reference group for {C.INDICATOR[s][0]} (n={n}); the percentile is imprecise.")
         if peer == "corporate":
-            w.append("No sector split is available: 'non-financial' peers mix industries with different normal ratios.")
+            w.append("Scores compare with all non-financial companies; read them together with the sector comparison.")
         for j, s in enumerate(S):
             if np.isfinite(v[s]) and np.isfinite(model[j]) and abs(model[j] - suitability(v[s])) > 1.25:
                 w.append(f"Rule and model disagree for {s} ({suitability(v[s]):.1f} vs {model[j]:.1f}); review manually.")

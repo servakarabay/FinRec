@@ -1,0 +1,142 @@
+{
+  "hypothetical": true,
+  "company_id": "C0063",
+  "company_name": "ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.",
+  "fiscal_year": 2024,
+  "preset": null,
+  "levers": {
+    "equity_injection": 1000000,
+    "cost_reduction": 300000
+  },
+  "before": {
+    "ratios": {
+      "debt_to_equity": 9.030514,
+      "net_profit_margin": -0.008763,
+      "roa": -0.025866,
+      "asset_turnover": 2.951741,
+      "short_term_share": 0.993895,
+      "short_term_liabilities_to_assets": 0.894808,
+      "equity_ratio": 0.099696,
+      "net_income": -290802.189,
+      "equity": 1120830.896,
+      "total_liabilities": 10121679.539,
+      "total_assets": 11242510.435
+    },
+    "vulnerability": {
+      "leverage": {
+        "score": 98.7,
+        "level": "High"
+      },
+      "profitability": {
+        "score": 80.0,
+        "level": "High"
+      },
+      "asset_return": {
+        "score": 83.5,
+        "level": "High"
+      },
+      "composite": {
+        "score": 90.2,
+        "level": "High"
+      }
+    },
+    "priorities": {
+      "S2": {
+        "level": "High",
+        "score": 103.7,
+        "rank": 1
+      },
+      "S3": {
+        "level": "High",
+        "score": 85.0,
+        "rank": 2
+      },
+      "S4": {
+        "level": "Medium",
+        "score": 78.5,
+        "rank": 3
+      }
+    },
+    "liquidity": {
+      "level": "Moderate",
+      "current_ratio": 1.019622
+    }
+  },
+  "after": {
+    "ratios": {
+      "debt_to_equity": 3.771578,
+      "net_profit_margin": 0.000208,
+      "roa": 0.000598,
+      "asset_turnover": 2.875596,
+      "short_term_share": 0.993226,
+      "short_term_liabilities_to_assets": 0.785071,
+      "equity_ratio": 0.209574,
+      "net_income": 6898.35825,
+      "equity": 2418531.44325,
+      "total_liabilities": 9121679.539,
+      "total_assets": 11540210.98225
+    },
+    "vulnerability": {
+      "leverage": {
+        "score": 95.0,
+        "level": "High"
+      },
+      "profitability": {
+        "score": 78.1,
+        "level": "Moderate"
+      },
+      "asset_return": {
+        "score": 77.4,
+        "level": "Moderate"
+      },
+      "composite": {
+        "score": 86.4,
+        "level": "High"
+      }
+    },
+    "priorities": {
+      "S2": {
+        "level": "High",
+        "score": 95.0,
+        "rank": 1
+      },
+      "S3": {
+        "level": "Medium",
+        "score": 79.9,
+        "rank": 2
+      },
+      "S4": {
+        "level": "Medium",
+        "score": 72.4,
+        "rank": 3
+      }
+    },
+    "liquidity": {
+      "level": "Moderate",
+      "current_ratio": 1.165023
+    }
+  },
+  "ratio_change": {
+    "debt_to_equity": -5.258937,
+    "net_profit_margin": 0.008971,
+    "roa": 0.026464,
+    "asset_turnover": -0.076145,
+    "short_term_share": -0.000669,
+    "short_term_liabilities_to_assets": -0.109737,
+    "equity_ratio": 0.109878,
+    "net_income": 297700.54725,
+    "equity": 1297700.54725,
+    "total_liabilities": -1000000.0,
+    "total_assets": 297700.54725
+  },
+  "level_changes": [
+    "profitability: High to Moderate",
+    "asset return: High to Moderate"
+  ],
+  "assumptions": [
+    "New equity repays liabilities, short-term items first.",
+    "Savings are taxed at 25% once the result is positive.",
+    "The change in profit is retained in equity and held as cash at year-end."
+  ],
+  "disclaimer": "Static what-if calculation. It shows arithmetic consequences, not an expected or verified outcome."
+}

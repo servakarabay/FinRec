@@ -1,4 +1,4 @@
-# FinRec: Explainable Financial Strategy Recommender (v2.0)
+# FinRec: Explainable Financial Strategy Recommender (v3.0)
 
 Ranks three financial improvement strategies (S2 Reduce Debt, S3 Improve Profitability, S4 Improve Asset
 Efficiency) for companies in Türkiye, for both existing dataset companies and completely new ones.
@@ -6,35 +6,41 @@ Efficiency) for companies in Türkiye, for both existing dataset companies and c
 Outputs are **relative vulnerability indicators and analytical suggestions**. They are not credit ratings,
 bankruptcy probabilities or investment advice, and no financial benefit has been validated.
 
+Version 3 keeps the v2 scoring engine and adds verified KAP corrections, sector peers, liquidity where possible, 11 sub-strategies,
+what-if simulation, a trade-off search and a web-ready backend.
+
 ## Run
 
 ```bash
 pip install -r requirements.txt
-python example_usage.py        # two quick recommendations
-python run_pipeline.py         # rebuild all artifacts and outputs (about 15 s, CPU only)
-python run_verification.py     # verification cases and 11 checks
-python -m pytest -q tests      # 13 tests
+python example_usage.py            # quick recommendations and one what-if
+python run_verification.py         # 11 checks
+python -m pytest -q tests          # 27 tests (the HTTP test needs requirements-api.txt)
+
+# Rebuild everything, in this order
+python run_pipeline.py             # scores, models, artifacts (about 15 s)
+python run_benchmarks.py           # HW3 and graph models (about 40 s, needs requirements-benchmarks.txt)
+python run_company_reports.py      # full analysis of all 2025 companies (about 30 s)
+python run_verification_v3.py      # worked cases and API examples
+python run_charts.py               # charts (needs matplotlib)
 ```
 
-## Use from Python
+## Use
 
 ```python
-from finrec import recommend_existing_company, recommend_new_company
-
-recommend_existing_company("C0002", 2025)
-recommend_new_company({
-    "company_name": "My Company",
+from finrec import FinRecAdvisor
+a = FinRecAdvisor()
+a.search_companies("arena")
+a.analyze_company("C0063", 2024)
+a.analyze_new_company({"company_name": "My Company", "sector_group": "Wholesale and retail trade",
     "short_term_liabilities": 300, "long_term_liabilities": 200, "equity": 250,
-    "revenue": 900, "net_profit": 20, "total_assets": 750})        # any single currency unit
-recommend_new_company({"debt_to_equity": 0.9, "net_profit_margin": 0.02, "roa": 0.01})   # decimals
+    "revenue": 900, "net_profit": 20, "total_assets": 750})
+a.simulate({"equity_injection": 1_000_000}, company_id="C0063", fiscal_year=2024)
+a.optimize(company_id="C0063", fiscal_year=2024)
 ```
 
-Optional new-company fields: `entity_type` (corporate, bank, finance, insurance, spv), `fiscal_year`,
-`interest_bearing_debt` (reported separately, never mixed into D/E) and `previous_year` (same amount fields,
-enables trend logic). Both functions return a JSON-serialisable dictionary, ready for Streamlit or an API.
-`FinRecEngine.load().find_company("AKBANK")` looks up a company ID.
-
-Requesting the year after a company's last statement returns a provisional **history-only outlook**.
+HTTP: `pip install -r requirements-api.txt && uvicorn api:app`. See `docs/API.md` for fields and interface rules.
+The v2 functions `recommend_existing_company` and `recommend_new_company` still work.
 
 ## The four scores
 
@@ -45,18 +51,25 @@ Requesting the year after a company's last statement returns a provisional **his
 | Model-predicted suitability | 1-5 | Feature-kNN estimate of the original rating; cross-check and fallback |
 | Priority score and level | 0-110 | Vulnerability plus at most 10 documented adjustment points, then caps |
 
+Bankruptcy probability is **not** estimated: there are no verified labels.
+
 ## Layout
 
 | Path | Content |
 |---|---|
-| `finrec/` | `config`, `data_preprocessing`, `financial_scoring`, `risk_assessment`, `strategy_catalog`, `models`, `recommendation_engine`, `explain`, `evaluation`, `experiments` |
-| `data/raw/` | Unmodified copies of the original CSV and workbook |
-| `data/processed/company_year_profiles.csv` | Corrected profiles with original values and flags side by side |
-| `artifacts/` | Reference population, kNN training profiles, engine settings (plain JSON/CSV) |
-| `outputs/recommendations_2025.csv` / `.json` | Ranked 2025 recommendations with reasons and actions |
-| `outputs/company_vulnerability_scores.csv` | Scores for all 3,612 company-years, v1 and v2 |
-| `outputs/similar_companies_2025.csv` | Five closest training companies per company |
-| `outputs/05_model_comparison.csv`, `06_cold_start_evaluation.csv` | Main evaluation tables |
-| `outputs/strategy_catalog.json` | Decision rules, actions and limitations per strategy |
-| `outputs/verification/` | Explained cases (read `verification_cases.md` first) |
-| `docs/` | `AUDIT.md`, `METHODOLOGY.md`, `CHECKLIST.md` |
+| `finrec/advisor.py` | Entry point for applications |
+| `finrec/recommendation_engine.py`, `financial_scoring.py`, `risk_assessment.py` | Ranking engine and scores |
+| `finrec/substrategies.py`, `peers.py`, `liquidity.py`, `simulation.py`, `optimization.py` | Layers that never change the ranking |
+| `finrec/benchmarks.py`, `experiments.py`, `models.py`, `evaluation.py` | Model comparison |
+| `api.py` | Optional HTTP layer |
+| `data/raw/` | Unmodified original files |
+| `data/external/` | Verified filing lines, sectors, liability split, each with its source |
+| `data/processed/company_year_profiles.csv` | Original and corrected values side by side |
+| `outputs/16_all_models_common_protocol.csv`, `17_base_model_vs_final_engine.csv` | Main evaluation tables |
+| `outputs/recommendations_2025.csv`, `sub_strategies_2025.csv` | 2025 results; `full_analysis_2025.json` has everything |
+| `outputs/*_hypothetical.csv` | Scenario and trade-off calculations, not outcomes |
+| `outputs/verification/` | Worked cases: start with `v3_cases.md` |
+| `outputs/charts/`, `outputs/api_examples/` | Charts and sample JSON |
+| `docs/` | `METHODOLOGY.md`, `AUDIT.md`, `API.md`, `CHECKLIST.md` |
+
+`tools/build_external_data.py` documents how `data/external/` was assembled; its inputs are not needed again.

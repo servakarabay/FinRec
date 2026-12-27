@@ -1,0 +1,8 @@
+﻿model_a,model_b,difference,ci95_low,ci95_high,metric,split
+Base scoring model (rule v2),Final engine (priority order),0.00629367,0.00366971,0.00904138,NDCG@3,test
+HW3 user-kNN (cosine),Persistence (frozen at 2023),0.00163213,-0.00408865,0.00715714,NDCG@3,test
+HW3 user-kNN (Pearson),Persistence (frozen at 2023),-0.00231007,-0.00841153,0.00384342,NDCG@3,test
+HW3 SVD,Persistence (frozen at 2023),-0.0262704,-0.035836,-0.0169618,NDCG@3,test
+HW3 NMF,Persistence (frozen at 2023),0.00240648,-0.00349141,0.00843653,NDCG@3,test
+Random walk with restart,Persistence (frozen at 2023),-0.00144554,-0.00730537,0.00399974,NDCG@3,test
+DeepWalk,Persistence (frozen at 2023),-0.0106352,-0.0189773,-0.00266247,NDCG@3,test

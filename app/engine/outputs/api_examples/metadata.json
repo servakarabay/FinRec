@@ -1,0 +1,362 @@
+{
+  "engine_version": "v3.0",
+  "scoring_version": "v2.0",
+  "definitions": {
+    "vulnerability_score": "0-100. Share of 2020-2023 reference peers with a better ratio. Relative position, not a probability.",
+    "suitability_rating": "1-5. How strongly a strategy addresses the weak ratio (0.5 + vulnerability / 20). Not proof that it works.",
+    "priority_score": "0-110. Vulnerability plus at most 10 documented points for trend, losses and asset turnover, then caps. Sets the order of action.",
+    "bankruptcy_probability": "Not estimated. No verified default or bankruptcy labels exist in the data, so no score here may be read as one."
+  },
+  "strategies": {
+    "S2": {
+      "name": "Reduce Debt",
+      "primary_indicator": "Debt-to-Equity = total liabilities / total equity (year-end)",
+      "high_suitability_when": "D/E lies in the worst 20% of the reference peers (V >= 80), or equity is zero or negative",
+      "limitations": "Total liabilities include trade payables, provisions, advances and deposits, so D/E is not interest-bearing leverage. Liquidity, maturity and debt-service capacity are not measured. For banks and finance companies, liabilities are operating funding and priority is capped at Medium."
+    },
+    "S3": {
+      "name": "Improve Profitability",
+      "primary_indicator": "Net Profit Margin = net profit / revenue",
+      "high_suitability_when": "The company reports a net loss, or its margin is in the worst 20% of the reference peers (V >= 80)",
+      "limitations": "Net margin includes one-off, financing, tax and IAS 29 monetary gains or losses, so it is not an operating margin. It is not interpretable when revenue is near zero (investment entities) or for banks and insurers in this dataset."
+    },
+    "S4": {
+      "name": "Improve Asset Efficiency",
+      "primary_indicator": "ROA = net profit / year-end total assets",
+      "high_suitability_when": "ROA is negative or in the worst 20% of the reference peers (V >= 80); reinforced when asset turnover is also weak",
+      "limitations": "ROA is a return measure, not a turnover measure, and shares its numerator with net margin. IAS 29 restatement raises non-monetary assets. Year-end rather than average assets are used."
+    }
+  },
+  "sub_strategies": {
+    "S2.1": {
+      "sub_strategy_id": "S2.1",
+      "name": "Debt maturity restructuring",
+      "parent": "S2",
+      "data_support": "bulk dataset (six statement amounts)",
+      "required": [
+        "short_term_liabilities",
+        "long_term_liabilities"
+      ],
+      "indicators": [
+        "short-term liabilities / total liabilities",
+        "current ratio when available"
+      ],
+      "rule": "short-term share above the peer median, or current ratio < 1",
+      "quantity": "amount to extend = short-term liabilities - peer median share x total liabilities",
+      "rationale": "Moving repayments to later years lowers near-term cash pressure. Total liabilities and D/E do not change.",
+      "outside_data": [
+        "contractual repayment schedule",
+        "covenants and lender consent"
+      ]
+    },
+    "S2.2": {
+      "sub_strategy_id": "S2.2",
+      "name": "Refinancing",
+      "parent": "S2",
+      "data_support": "KAP statement lines (verified filings or user input)",
+      "required": [
+        "short_term_borrowings",
+        "long_term_borrowings",
+        "finance_expense",
+        "operating_profit"
+      ],
+      "indicators": [
+        "borrowings / total liabilities",
+        "operating profit / finance expense",
+        "finance expense / borrowings"
+      ],
+      "rule": "borrowings >= 30% of liabilities, and interest cover < 1.5",
+      "quantity": "one percentage point lower cost = 1% x total borrowings per year",
+      "rationale": "Replacing expensive borrowings lowers the annual charge without changing the amount owed.",
+      "outside_data": [
+        "current market offers",
+        "currency and collateral terms"
+      ]
+    },
+    "S2.3": {
+      "sub_strategy_id": "S2.3",
+      "name": "Capital structure optimization",
+      "parent": "S2",
+      "data_support": "bulk dataset (six statement amounts)",
+      "required": [
+        "equity",
+        "debt_to_equity"
+      ],
+      "indicators": [
+        "Debt-to-Equity against sector peers",
+        "equity / assets"
+      ],
+      "rule": "D/E above the peer median, or equity / assets below it",
+      "quantity": "liabilities to repay = total liabilities - peer median D/E x equity",
+      "rationale": "Setting a target D/E and repaying from earnings or asset sales restores the loss-absorbing buffer.",
+      "outside_data": [
+        "interest-bearing part of liabilities",
+        "assets that can be sold"
+      ]
+    },
+    "S2.4": {
+      "sub_strategy_id": "S2.4",
+      "name": "Equity strengthening",
+      "parent": "S2",
+      "data_support": "bulk dataset (six statement amounts)",
+      "required": [
+        "equity",
+        "total_assets"
+      ],
+      "indicators": [
+        "equity sign",
+        "equity / assets",
+        "net result"
+      ],
+      "rule": "equity <= 0 or < 1% of assets; otherwise High leverage, equity ratio below the peer median, and a net loss",
+      "quantity": "new equity used for repayment = (total liabilities - peer median D/E x equity) / (1 + peer median D/E)",
+      "rationale": "New capital raises equity and, if used for repayment, lowers liabilities by the same amount.",
+      "outside_data": [
+        "shareholder capacity",
+        "legal status under Turkish Commercial Code Art. 376"
+      ]
+    },
+    "S3.1": {
+      "sub_strategy_id": "S3.1",
+      "name": "Operating cost optimization",
+      "parent": "S3",
+      "data_support": "bulk dataset (six statement amounts); sharper with gross and operating profit",
+      "required": [
+        "revenue",
+        "net_income"
+      ],
+      "indicators": [
+        "net profit margin",
+        "asset turnover",
+        "operating profit"
+      ],
+      "rule": "margin below the peer median while turnover is at or above it, or an operating loss",
+      "quantity": "cost reduction = (peer median margin - margin) x revenue, before tax effects",
+      "rationale": "Sales volume is adequate but too little is retained, which points to costs rather than demand.",
+      "outside_data": [
+        "cost breakdown by function"
+      ]
+    },
+    "S3.2": {
+      "sub_strategy_id": "S3.2",
+      "name": "Revenue growth",
+      "parent": "S3",
+      "data_support": "bulk dataset (six statement amounts)",
+      "required": [
+        "revenue",
+        "total_assets"
+      ],
+      "indicators": [
+        "asset turnover against peers",
+        "change in asset turnover"
+      ],
+      "rule": "turnover below the peer median, or falling by 10% or more in a comparable year",
+      "quantity": "revenue gap = peer median turnover x assets - revenue",
+      "rationale": "The asset base produces less revenue than at peers, so fixed costs are spread over too few sales.",
+      "outside_data": [
+        "market demand",
+        "order book",
+        "unit margins"
+      ]
+    },
+    "S3.3": {
+      "sub_strategy_id": "S3.3",
+      "name": "Financing cost reduction",
+      "parent": "S3",
+      "data_support": "KAP statement lines (verified filings or user input)",
+      "required": [
+        "finance_expense",
+        "operating_profit"
+      ],
+      "indicators": [
+        "operating profit / finance expense",
+        "finance expense / revenue"
+      ],
+      "rule": "interest cover < 1.5, or a net loss despite an operating profit",
+      "quantity": "finance expense must fall to operating profit / 1.5 to reach a cover of 1.5",
+      "rationale": "The operating business earns a profit that finance expense absorbs.",
+      "outside_data": [
+        "split of finance expense into interest and exchange losses"
+      ]
+    },
+    "S4.1": {
+      "sub_strategy_id": "S4.1",
+      "name": "Working capital optimization",
+      "parent": "S4",
+      "data_support": "KAP statement lines (verified filings or user input)",
+      "required": [
+        "trade_receivables",
+        "inventories",
+        "trade_payables",
+        "revenue",
+        "cost_of_sales"
+      ],
+      "indicators": [
+        "cash conversion cycle = DSO + DIO - DPO",
+        "operating cash flow",
+        "net trade working capital / revenue"
+      ],
+      "rule": "cash conversion cycle longer than last year, negative operating cash flow, or trade working capital >= 20% of assets",
+      "quantity": "one day of the cycle = revenue / 365",
+      "rationale": "Cash tied up between paying suppliers and collecting from customers must be financed.",
+      "outside_data": [
+        "sector payment terms"
+      ]
+    },
+    "S4.2": {
+      "sub_strategy_id": "S4.2",
+      "name": "Receivables management",
+      "parent": "S4",
+      "data_support": "KAP statement lines (verified filings or user input)",
+      "required": [
+        "trade_receivables",
+        "revenue"
+      ],
+      "indicators": [
+        "DSO = trade receivables / revenue x 365",
+        "receivables / assets"
+      ],
+      "rule": "receivables >= 20% of assets, or DSO longer than last year",
+      "quantity": "cash released by 10 days = revenue / 365 x 10",
+      "rationale": "Faster collection releases cash without new borrowing.",
+      "outside_data": [
+        "ageing of receivables",
+        "customer concentration"
+      ]
+    },
+    "S4.3": {
+      "sub_strategy_id": "S4.3",
+      "name": "Inventory management",
+      "parent": "S4",
+      "data_support": "KAP statement lines (verified filings or user input)",
+      "required": [
+        "inventories",
+        "cost_of_sales"
+      ],
+      "indicators": [
+        "DIO = inventories / cost of sales x 365",
+        "inventories / assets"
+      ],
+      "rule": "inventories >= 20% of assets, or DIO longer than last year",
+      "quantity": "cash released by 10 days = cost of sales / 365 x 10",
+      "rationale": "Slow-moving stock ties up assets and carries storage and write-down cost.",
+      "outside_data": [
+        "stock ageing",
+        "seasonality of purchases"
+      ]
+    },
+    "S4.4": {
+      "sub_strategy_id": "S4.4",
+      "name": "Asset utilization",
+      "parent": "S4",
+      "data_support": "bulk dataset (six statement amounts)",
+      "required": [
+        "revenue",
+        "total_assets"
+      ],
+      "indicators": [
+        "asset turnover against sector peers",
+        "ROA"
+      ],
+      "rule": "turnover below the peer median, and in the weakest third of peers",
+      "quantity": "asset excess = assets - revenue / peer median turnover",
+      "rationale": "Low return comes from idle or oversized assets rather than from the margin (DuPont split).",
+      "outside_data": [
+        "capacity use",
+        "list of non-operating assets"
+      ]
+    }
+  },
+  "sector_groups": [
+    "Basic metals",
+    "Brokerage houses",
+    "Business services",
+    "Cement, ceramics and glass",
+    "Chemicals, pharmaceuticals, petroleum and plastics",
+    "Construction and engineering",
+    "Electricity and gas",
+    "Food, beverage and agriculture",
+    "Health services",
+    "Holdings and investment companies",
+    "Hotels, restaurants, sports and leisure",
+    "Investment trusts",
+    "Machinery, electrical equipment and vehicles",
+    "Media and telecommunications",
+    "Mining and quarrying",
+    "Paper, wood and other manufacturing",
+    "Real estate",
+    "Technology and defence",
+    "Textiles, apparel and leather",
+    "Transport and rental",
+    "Wholesale and retail trade"
+  ],
+  "entity_types": [
+    "corporate",
+    "bank",
+    "finance",
+    "insurance",
+    "spv"
+  ],
+  "fiscal_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "input_fields": {
+    "amounts": [
+      "short_term_liabilities",
+      "long_term_liabilities",
+      "equity",
+      "revenue",
+      "net_profit",
+      "total_assets"
+    ],
+    "ratios_instead_of_amounts": [
+      "debt_to_equity",
+      "net_profit_margin",
+      "roa"
+    ],
+    "optional_statement_lines": [
+      "interest_bearing_debt",
+      "current_assets",
+      "cash",
+      "trade_receivables",
+      "inventories",
+      "trade_payables",
+      "short_term_borrowings",
+      "long_term_borrowings",
+      "cost_of_sales",
+      "gross_profit",
+      "operating_profit",
+      "finance_expense",
+      "operating_cash_flow"
+    ]
+  },
+  "levers": {
+    "equity_injection": "New equity in money units, used to repay liabilities (or kept as cash with keep_as_cash=true)",
+    "debt_to_equity_conversion": "Liabilities converted into equity, money units",
+    "asset_sale_repayment": "Assets sold at book value or cash on hand, used to repay liabilities, money units",
+    "maturity_extension": "Short-term liabilities moved to long term, money units",
+    "revenue_growth_pct": "Revenue change in percent; extra profit = extra revenue x incremental_margin",
+    "cost_reduction": "Operating cost reduction per year before tax, money units",
+    "finance_cost_reduction": "Finance expense reduction per year before tax, money units",
+    "receivable_days_reduction": "Days taken off collection; released cash repays liabilities",
+    "inventory_days_reduction": "Days taken off stock holding; released cash repays liabilities"
+  },
+  "lever_options": {
+    "incremental_margin": "Net profit per unit of extra revenue (default: current net margin, not below 0)",
+    "tax_rate": "Tax on extra profit (default 25%); not applied while the company stays in loss",
+    "keep_as_cash": "Keep an equity injection as cash instead of repaying liabilities (default false)"
+  },
+  "scenario_presets": {
+    "equity_strengthening": "New equity worth 10% of liabilities, used for repayment",
+    "deleveraging_from_assets": "Assets worth 5% of the balance sheet sold to repay liabilities",
+    "cost_optimization": "Costs reduced by 2% of revenue",
+    "combined_plan": "All three moves together",
+    "downside_margin": "Stress: costs rise by 3% of revenue",
+    "downside_revenue": "Stress: revenue falls 10% and half of the lost sales hit profit"
+  }
+}

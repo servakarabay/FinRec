@@ -31,8 +31,17 @@ def peer_class(statement_type: pd.Series, name: pd.Series) -> pd.Series:
     return out.mask(name.str.contains("VARLIK KİRALAMA", regex=False), "spv")
 
 
-def build_profiles() -> pd.DataFrame:
+def load_verified_filings() -> pd.DataFrame:
+    """Line items read from original KAP filings (TL), one row per checked company-year."""
+    return pd.read_csv(C.EXTERNAL / "kap_verified_filings.csv").set_index("user_id")
+
+
+def build_profiles(apply_external: bool = True) -> pd.DataFrame:
     """One row per company-year with original and corrected ratios plus flags.
+
+    With apply_external, revenue and net income that were verified in the original KAP
+    filing replace the footnote numbers (columns *_source say where a value comes from),
+    and sector and liability-maturity columns are attached. *_original never changes.
 
     Monetary columns are thousand TL. Net income, assets and liabilities are not
     in the uploads; they are recovered algebraically from the reported ratios:
@@ -58,25 +67,30 @@ def build_profiles() -> pd.DataFrame:
     note_ni = note_rev & np.isclose(raw.net_profit_margin, 1.0)
 
     ni = (raw.net_profit_margin * rev).mask(note_ni)
+    fixed_rev = fixed_ni = pd.Series(np.nan, index=raw.index)
+    if apply_external:                                  # filings are in TL, profiles in thousand TL
+        filed = load_verified_filings()
+        fixed_rev = (raw.user_id.map(filed.revenue) / 1000).where(note_rev)
+        fixed_ni = (raw.user_id.map(filed.net_income) / 1000).where(note_ni)
     assets_from_ni = (ni / raw.roa).where(raw.roa.abs() > 0)
     assets_from_bs = (eq * (1 + raw.debt_to_equity)).where(~is_fin)
     assets = assets_from_bs.fillna(assets_from_ni)
-    ni = ni.fillna((raw.roa * assets).mask(note_ni))
+    ni = ni.fillna((raw.roa * assets).mask(note_ni)).fillna(fixed_ni)
     liabilities = assets - eq
 
     # E3: for banks and finance companies liabilities were read as note + note.
     de = raw.debt_to_equity.mask(is_fin)
     de = de.fillna((liabilities / eq).where(is_fin & (eq > 0)))
 
-    revenue = rev.mask(note_rev)
+    revenue = rev.mask(note_rev).fillna(fixed_rev)
     immaterial = revenue.notna() & (revenue < C.MIN_REVENUE_TO_ASSETS * assets.fillna(0))
     immaterial |= revenue.notna() & (revenue <= 0)
-    npm = raw.net_profit_margin.mask(note_rev | immaterial)
+    npm = raw.net_profit_margin.mask(note_rev | immaterial).fillna((ni / fixed_rev).mask(immaterial))
 
     p["revenue"], p["net_income"] = revenue, ni
     p["total_assets"], p["total_liabilities"] = assets, liabilities
     p["debt_to_equity"] = de.where(eq > 0)
-    p["net_profit_margin"], p["roa"] = npm, raw.roa.mask(note_ni)
+    p["net_profit_margin"], p["roa"] = npm, raw.roa.mask(note_ni).fillna(fixed_ni / assets)
     p["asset_turnover"] = (revenue / assets).where((assets > 0) & (revenue > 0))
     p["negative_equity"] = (eq <= 0)
     p["thin_equity"] = (eq > 0) & (eq / assets < C.THIN_EQUITY_TO_ASSETS)
@@ -84,11 +98,22 @@ def build_profiles() -> pd.DataFrame:
     p["flag_note_number_net_income"] = note_ni
     p["flag_leverage_recovered"] = is_fin & p.debt_to_equity.notna()
     p["flag_immaterial_revenue"] = immaterial
+    p["revenue_source"] = np.select([fixed_rev.notna(), note_rev, revenue.notna()],
+                                    ["kap_filing", "removed_note_number", "original"], "missing")
+    p["net_income_source"] = np.select([fixed_ni.notna(), note_ni, ni.notna()],
+                                       ["kap_filing", "removed_note_number", "original"], "missing")
     p["leverage_label_invalid"] = is_fin & raw.debt_to_equity.notna()
     p["split"] = np.select([p.fiscal_year <= max(C.TRAIN_YEARS),
                             p.fiscal_year == C.VALIDATION_YEAR],
                            ["train", "validation"], "test")
     p["in_original_ratings"] = p.user_id.isin(load_ratings().user_id)
+    if apply_external:
+        b = pd.read_csv(C.EXTERNAL / "kap_balance_structure.csv")
+        p = p.merge(b[["user_id", "short_term_liabilities", "long_term_liabilities", "consolidated"]],
+                    on="user_id", how="left", validate="one_to_one")
+        sec = pd.read_csv(C.EXTERNAL / "company_sectors.csv")
+        p = p.merge(sec[["company_id", "ticker", "sector_group", "sector_source"]],
+                    on="company_id", how="left", validate="many_to_one")
     return p.sort_values(["company_id", "fiscal_year"]).reset_index(drop=True)
 
 
@@ -113,8 +138,10 @@ def data_quality_summary(p: pd.DataFrame, labels: pd.DataFrame) -> pd.DataFrame:
         ("  of which banks / finance / insurance",
          int((p.flag_note_number_revenue & p.statement_type.isin(
              ["banks", "par-banks", "finance", "insurance"])).sum())),
+        ("  corrected from the original KAP filing", int((p.revenue_source == "kap_filing").sum())),
         ("Net income cell also a footnote number (NPM exactly 1)",
          int(p.flag_note_number_net_income.sum())),
+        ("  corrected from the original KAP filing", int((p.net_income_source == "kap_filing").sum())),
         ("Immaterial, zero or negative revenue: NPM not interpretable",
          int(p.flag_immaterial_revenue.sum())),
         ("Bank/finance leverage recovered from the accounting identity",

@@ -31,7 +31,7 @@ strong year, and loss-making companies can receive a low S3 rating when many pee
 - *Invalid inputs* (note numbers, revenue <= 0 or < 0.1% of assets, zero assets) are treated as missing.
 
 **Bands.** Low < 50 (better than the median peer), Moderate 50-80, High >= 80 (worst quintile, matching a v1 rating of 5).
-For FY2023+ companies the High edge equals D/E 1.50, margin -0.9% and ROA -1.2%, so for both earnings ratios it coincides
+For FY2023+ companies the High edge equals D/E 1.50, margin -1.0% and ROA -1.3%, so for both earnings ratios it coincides
 almost exactly with the break-even line.
 
 **Composite** = 50% leverage + 25% NPM + 25% ROA. NPM and ROA share net profit (Spearman correlation of V: 0.84), so equal
@@ -39,8 +39,8 @@ thirds would count earnings twice; see the OECD/JRC handbook on correlated indic
 earnings are High. Moderate if score >= 50 or any dimension is High. Leverage and one earnings indicator are required;
 otherwise the result is "Insufficient information".
 
-**Sensitivity (2025).** Alternative weights and cuts keep 85-94% of categories. The largest change comes from ranking 2025
-companies only against each other (76% unchanged), because that hides the general fall in profitability.
+**Sensitivity (2025).** Alternative weights and cuts keep 86-94% of categories. The largest change comes from ranking 2025
+companies only against each other (77% unchanged), because that hides the general fall in profitability.
 
 **Suitability** = clip(0.5 + V/20, 1, 5), so that v1 quintile k is centred on k.
 
@@ -55,58 +55,110 @@ identity ROA = margin x turnover). Adjustments alone never create a High level. 
 S2, estimated ratings are capped at Medium, and sukuk vehicles are not ranked. If all needs are Low, the engine recommends monitoring.
 
 The adjustment sizes are expert judgement, not estimated from outcomes. They lower agreement with the v1 labels (Top-1
-89.5% to 83.0%), as expected, because v1 ignores trend, loss interaction and turnover. No available data can show whether they
+89.6% to 85.8%), as expected, because v1 ignores trend, loss interaction and turnover. No available data can show whether they
 improve real decisions.
 
 ## 5. Model selection
 
 Common protocol: fit on 2020-2023, choose on 2024, report once on 2025. Relevance is a rating >= 4. Ties are averaged over all
-consistent orders (McSherry & Najork, 2008). Invalid v1 labels are excluded; results that include them are also in the CSV.
-With three items, NDCG@3 is 0.887 for random order and Recall@3 is always 1, so NDCG@1 and Top-1 are the informative metrics.
+consistent orders (McSherry & Najork, 2008). Invalid v1 labels are excluded. With three items, NDCG@3 is 0.887 for random order and
+Recall@3 is always 1, so NDCG@1 and Top-1 are the informative metrics. All rows below use the same 602 fully rated 2025 companies.
+Full table: `outputs/16_all_models_common_protocol.csv`.
 
-**A. Current statements available (2025 test, 602 fully rated companies)**
+**A. Current-year ratios available**
 
-| Model | MAE | RMSE | NDCG@1 | NDCG@3 | Top-1 |
-|---|---|---|---|---|---|
-| Random / global mean | 1.200 | 1.413 | 0.674 | 0.887 | 0.538 |
-| Strategy mean | 1.201 | 1.413 | 0.716 | 0.909 | 0.623 |
-| HW4 FM (saved) | 1.049 | 1.269 | 0.647 | 0.871 | 0.483 |
-| Hybrid NeuMF (saved) | 0.956 | 1.179 | 0.718 | 0.911 | 0.626 |
-| **Rule v2 (selected for ranking)** | 0.634 | 0.865 | **0.941** | **0.982** | **0.899** |
-| **Feature-kNN (selected as support)** | **0.545** | 0.787 | 0.928 | 0.978 | 0.871 |
-| Feature-FM (new, percentile inputs) | 0.568 | **0.760** | 0.941 | 0.982 | 0.899 |
+| Model | MAE | RMSE | NDCG@1 | NDCG@3 | Top-1 | Unseen NDCG@3 | Top-1 share S2 / S3 / S4 |
+|---|---|---|---|---|---|---|---|
+| Random / global mean | 1.200 | 1.413 | 0.674 | 0.887 | 0.538 | 0.892 | even |
+| Strategy mean | 1.201 | 1.413 | 0.716 | 0.909 | 0.623 | 0.922 | 100 / 0 / 0 |
+| HW4 FM (saved) | 1.049 | 1.269 | 0.647 | 0.871 | 0.483 | 0.878 | 1 / 98 / 1 |
+| Hybrid NeuMF (saved) | 0.956 | 1.179 | 0.718 | 0.911 | 0.626 | 0.922 | 98 / 1 / 1 |
+| **Rule v2 (selected for ranking)** | 0.630 | 0.859 | **0.942** | **0.982** | **0.900** | 0.984 | 33 / 32 / 35 |
+| **Feature-kNN (selected as support)** | **0.540** | 0.781 | 0.929 | 0.978 | 0.873 | **0.985** | 35 / 28 / 37 |
+| Feature-FM (percentile inputs) | 0.565 | **0.756** | 0.942 | 0.982 | 0.900 | 0.985 | 34 / 34 / 32 |
 
-*Selected:* the rule, because the FM only matches its ranking (difference 0.0000, 95% interval -0.0005 to 0.0005) and the rule is
-fully transparent. Feature-kNN is kept because it alone supplies similar companies and usable estimates when a ratio is missing.
-NeuMF, Bayesian MF, GMF, MF and the graph work are preserved as coursework but not used for inference. NeuMF, BMF and GMF
-have no saved validation predictions, so they are reported for comparison only and could not take part in selection.
+**B. History only (no current-year ratios)**
 
-**B. Only earlier years available (2025 test)**
+| Model | MAE | NDCG@1 | NDCG@3 | Top-1 | Unseen NDCG@3 | Information |
+|---|---|---|---|---|---|---|
+| **Lagged ridge (selected on 2024)** | 0.908 | **0.871** | **0.956** | **0.797** | 0.953 | 2024 ratios |
+| Persistence | **0.742** | 0.864 | 0.954 | 0.793 | 0.948 | 2024 rating |
+| Bayesian MF (saved) | 1.072 | 0.812 | 0.935 | 0.726 | 0.905 | 2020-2023 |
+| Standard MF (saved) | 1.072 | 0.812 | 0.935 | 0.724 | 0.922 | 2020-2023 |
+| HW3 NMF | 1.077 | 0.802 | 0.932 | 0.710 | 0.922 | 2020-2023 |
+| HW3 user-kNN, cosine | 1.149 | 0.798 | 0.931 | 0.706 | 0.922 | 2020-2023 |
+| Persistence frozen at 2023 | 1.025 | 0.792 | 0.930 | 0.697 | 0.922 | 2020-2023 |
+| GMF (saved) | 1.089 | 0.794 | 0.929 | 0.694 | 0.892 | 2020-2023 |
+| Random walk with restart | 1.210 | 0.786 | 0.928 | 0.688 | 0.922 | 2020-2023 |
+| HW3 user-kNN, Pearson | 1.140 | 0.790 | 0.927 | 0.687 | 0.922 | 2020-2023 |
+| DeepWalk | 1.163 | 0.758 | 0.919 | 0.659 | 0.922 | 2020-2023 |
+| HW3 SVD | 1.144 | 0.713 | 0.903 | 0.605 | 0.922 | 2020-2023 |
 
-| Model | MAE | NDCG@1 | NDCG@3 | Top-1 |
-|---|---|---|---|---|
-| Persistence (2024 rating) | **0.742** | 0.864 | 0.954 | 0.793 |
-| Persistence frozen at 2023 | 1.025 | 0.792 | 0.930 | 0.697 |
-| Standard MF (saved) | 1.072 | 0.812 | 0.935 | 0.724 |
-| Bayesian MF (saved) | 1.072 | 0.812 | 0.935 | 0.726 |
-| **Lagged ridge (selected on 2024)** | 0.909 | **0.872** | 0.956 | 0.799 |
+The value 0.922 for unseen companies is the strategy average: these models know nothing about a company without a node or ID.
+Random walk scores and DeepWalk similarities are not ratings; their MAE uses one linear map fitted on training data. The ridge has more recent
+information than the 2020-2023 group, so the fair baseline for that group is persistence frozen at 2023. None of the HW3 or graph models
+beats it by a significant margin; SVD and DeepWalk are significantly worse (`outputs/18_benchmark_bootstrap.csv`). The ridge does not
+beat simple persistence significantly either (95% interval -0.004 to 0.008).
 
-MF-type models saw data to 2023 only, so the fair persistence baseline for them is the frozen one. The ridge was selected on
-validation ranking. On the test year its advantage over simple persistence is not significant (95% interval -0.003 to 0.008).
+### How HW3 and the graph work were made comparable
+
+- *HW3 reproduction.* The original settings and random 80/20 split were re-run and give the reported RMSE and MAE exactly
+  (`outputs/14_hw3_original_protocol_reproduction.csv`). Those numbers are **not** comparable with the tables above: the split mixes
+  years, and each "user" is a company-year, so other ratings of the same statement are in training.
+- *Common protocol.* A company-year ID never reappears in 2025. The models were therefore re-keyed on the company, with the mean
+  2020-2023 rating per strategy. HW3 hyperparameters were kept.
+- *Graph.* The graph package prepared nodes, edges and matrices, but its README states that random walks and DeepWalk were not run. Both
+  were implemented here on the company-strategy graph. Edge type, restart rate, popularity correction, dimension and window were chosen on 2024
+  (`outputs/15_graph_validation_grid.csv`). DeepWalk scores are averaged over three seeds.
+- *Still not comparable.* The project table with Popularity, EASE, ItemKNN, BPR-MF and iALS (binary relevance, 345 users): no code or
+  predictions exist. BMF, GMF and NeuMF have saved 2025 predictions but no code or validation predictions, so they could not take part in
+  selection and are shown for reference.
+
+### Why the final engine uses a rule and not a neural or graph model
+
+1. **The need for a strategy follows from this year's ratios, not from identity.** Matrix factorization, SVD, NMF, GMF, random walk and DeepWalk
+   describe a company by a stored ID. When a company moves from profit to loss, the ID stays the same and the recommendation is late.
+2. **Three items leave almost no collaborative signal.** Similarity between companies is computed from at most three numbers, which
+   carry no more than the ratings themselves. Latent dimensions of 20 or more cannot find structure that is not there.
+3. **The graph loses the level of the need.** The company-strategy graph has three hubs. Every path of two steps joins nearly all companies,
+   so embeddings become similar (between-company spread 0.17 to 0.46 rating points, against 1.28 for the rule). In the binary graph 163
+   companies have no edge at all, exactly those without a strong need.
+4. **Rating error rewards averages.** HW4 FM and NeuMF have moderate MAE but give 98% of companies the same first strategy. NeuMF's
+   ranking does not differ significantly from always recommending Reduce Debt (difference 0.0015, interval -0.0010 to 0.0040).
+5. **New companies need no retraining.** Rule and feature models score them as well as known ones.
+
+*Selected:* the rule, because Feature-FM only matches its ranking (difference -0.0001, interval -0.0008 to 0.0007) and the rule is
+transparent and monotone. Feature-kNN is kept because it supplies similar companies and usable estimates when a ratio is missing. It is
+also the graph idea in a form that works here: neighbours are linked by current financial profile instead of past ratings.
 
 **Label circularity.** v1 labels are a function of the same ratios used as inputs. High accuracy in A shows faithful reproduction
-of a scoring rule, not that a strategy works.
+of a scoring rule, not that a strategy works. It also gives the rule an inherent advantage, because it has the same form as the label.
+
+### Base scoring model and final engine, reported separately
+
+579 companies of 2025 that the engine ranks completely (`outputs/17_base_model_vs_final_engine.csv`):
+
+| Output | NDCG@1 | NDCG@3 | Top-1 | Top-1 share S2 / S3 / S4 | Rows with ties |
+|---|---|---|---|---|---|
+| Base scoring model (rule v2) | 0.940 | 0.981 | 0.896 | 31 / 33 / 36 | 20% |
+| **Final engine (priority order used in the product)** | 0.919 | 0.975 | 0.858 | 32 / 34 / 34 | 1% |
+
+**The figures to quote for the product are those of the final engine.** The difference in NDCG@3 is 0.006 (interval 0.004 to 0.009). It is
+the price of using trend, repeated losses and turnover, which the original ratings ignore. Whether these adjustments improve decisions
+cannot be tested without outcome data. Engine v2 reported 0.904 and 0.830 for the final order; that table capped scores at 5 before
+ranking and so created artificial ties. The values above use the real order.
 
 ## 6. Cold start
 
 | 2025 protocol | Companies | Rule NDCG@3 | kNN NDCG@3 | kNN MAE |
 |---|---|---|---|---|
-| Company absent from all training years | 118 (317 ratings, 97 fully rated) | 0.985 | 0.983 | 0.553 |
-| 5-fold holdout of every company | 714 (1,949 ratings, 602 fully rated) | 0.981 | 0.976 | 0.558 |
+| Company absent from all training years | 118 (317 ratings, 97 fully rated) | 0.985 | 0.983 | 0.551 |
+| 5-fold holdout of every company | 714 (1,949 ratings, 602 fully rated) | 0.981 | 0.976 | 0.554 |
 
-Unseen companies are served as well as known ones because no component uses the company ID.
+Unseen companies are served as well as known ones because no component uses the company ID. Company IDs follow the legal name, so some
+"new" companies are renamed ones. This cannot favour the rule or kNN, but it means the group is not purely new listings.
 
-*Missing ratio test (2025).* Hiding a ratio and estimating its rating with kNN cuts error by 34% for S3 and 35% for S4, but by only 9% for
+*Missing ratio test (2025).* Hiding a ratio and estimating its rating with kNN cuts error by 34% for S3 and 36% for S4, but by only 9% for
 S2. The engine therefore estimates S3 and S4 and never leverage. This rule was set on 2024 data (threshold: 20%).
 
 ## 7. Check against later outcomes
@@ -115,22 +167,112 @@ This check does not use the synthetic labels. For non-financial companies scored
 
 | 2024 band | Net loss in 2025 (ROA band) | Equity <= 0 in 2025 (leverage band) |
 |---|---|---|
-| Low | 19% (25 of 133) | 0 of 294 |
-| Moderate | 39% (77 of 200) | 0 of 165 |
-| High | 72% (164 of 227) | 5 of 101 |
+| Low | 19% (25 of 134) | 0 of 294 |
+| Moderate | 39% (77 of 199) | 0 of 165 |
+| High | 72% (165 of 229) | 5 of 101 |
 
 The bands separate later outcomes in the expected order (loss AUC 0.75). Part of this is loss persistence, and only five
 negative-equity events exist, so this supports the *risk ordering* and says nothing about *strategy effectiveness*.
 
-## 8. Limitations
+## 8. Four concepts that must not be mixed
 
+| Concept | Question it answers | Scale | Basis | It is not |
+|---|---|---|---|---|
+| Financial vulnerability | How weak is this ratio compared with peers? | 0-100, bands | Percentile in the 2020-2023 reference | a default probability |
+| Suitability rating | How strongly does a strategy address that weakness? | 1-5 | 0.5 + V / 20 | proof that the strategy works |
+| Priority score | What should be looked at first? | 0-110, High / Medium / Low | V, at most 10 points of adjustments, caps | a forecast of benefit |
+| Bankruptcy probability | How likely is failure? | none | **Not estimated.** No verified default labels exist | available anywhere in the output |
+
+The API returns `bankruptcy_probability.value = null` with the reason, so an interface cannot show a score under that name by mistake.
+
+## 9. Verified revenue and corrected data
+
+All 29 non-financial profiles with a footnote number were compared with the original KAP filing. In every case the filing's assets, equity
+and liabilities equal the workbook exactly.
+
+| Result | Profiles | Action |
+|---|---|---|
+| Revenue found: Arena 2023-24, Tiryaki 2023-25 | 5 | Revenue and net income corrected |
+| Turnover of securities trading: Osmanlı 2023-24, Ünlü 2023-25, Vakıf MKYO 2023-25 | 8 | Revenue corrected, margin flagged as structurally thin |
+| The filing itself shows no current-year revenue | 16 | Margin stays missing |
+| Banks, finance companies, insurers | 247 | Not individually checked. These statements have no revenue line comparable with sales, so margin stays missing |
+
+Originals stay in `*_original` columns; `revenue_source` and `net_income_source` name the origin of each used value. Filing lines are
+in `data/external/kap_verified_filings.csv` with a link per row. Five corrected rows belong to the 2023 reference, so v2 percentiles moved
+by less than one point, and four recommendations changed level because of the reference (Kristal Kola S3, Türker Proje S4) or their own
+corrected margin (Ünlü S3, Vakıf MKYO S3). Tiryaki 2025 is now fully assessed.
+
+## 10. Sector peers and trends (context, not score)
+
+- *Source.* 596 of 801 companies match a public directory that lists KAP sectors, by exact legal name. 108 are classified from their legal name,
+  6 are unknown, and the rest follow from the statement type. The directory is a secondary source and says it may contain errors. `sector_source`
+  is shown with every comparison.
+- *Groups.* KAP detail sectors, merged only where too small. Comparison uses the same sector and the same year, excludes the company, and falls back
+  to all non-financial companies below 8 peers. In 2025, 17 groups have their own benchmark.
+- *Why it does not enter the score.* Sector sizes in the 2023 reference are small (many below 30), and the original labels are not
+  sector-based, so the gain could not be tested. Sector and general readings agree closely (Spearman 0.84 for D/E, 0.92 for margin, 0.95 for ROA).
+  In 2025, 7 of 129 High-leverage companies are better than their own sector median, a case to read with care.
+- *Trend* is the change of the vulnerability score within one accounting regime; 15 points is the threshold.
+
+## 11. Liquidity
+
+Current assets are absent from the bulk data, so **liquidity is not assessed for the dataset as a whole**. The workbook supplies
+short- and long-term liabilities for 3,191 profiles; their mix is shown as maturity structure, not as liquidity. When current
+assets are known (29 verified filings, or a new company that enters them), the engine reports current, quick and cash ratios and operating cash
+flow to short-term liabilities. Cut-offs of 1.0 and 1.5 are conventional, not calibrated. Liquidity never changes the ranking, because it
+can be computed for so few companies.
+
+## 12. Sub-strategies
+
+A second layer below the three rated strategies. `relevance = min(parent priority, 100) x share of observable signals met`.
+Recommended >= 50, Consider >= 25, Conditional when a feasibility condition fails, Data needed when inputs are missing.
+
+| Sub-strategy | Main rule | Works with bulk data? |
+|---|---|---|
+| S2.1 Debt maturity restructuring | short-term share above peer median, or current ratio < 1 | Yes |
+| S2.2 Refinancing | borrowings >= 30% of liabilities and interest cover < 1.5 | No: borrowings, finance expense, operating profit |
+| S2.3 Capital structure optimization | D/E above, or equity ratio below, the peer median; needs a profit | Yes |
+| S2.4 Equity strengthening | equity <= 0 or < 1% of assets; or High leverage, weak equity ratio and a loss | Yes |
+| S3.1 Operating cost optimization | margin below the peer median while turnover is not; or operating loss | Yes, sharper with operating profit |
+| S3.2 Revenue growth | turnover below the peer median, or down 10% | Yes |
+| S3.3 Financing cost reduction | interest cover < 1.5; loss despite operating profit | No: finance expense, operating profit |
+| S4.1 Working capital optimization | longer cash cycle, negative operating cash flow, or trade capital >= 20% of assets | No: receivables, inventory, payables, cost of sales |
+| S4.2 Receivables management | receivables >= 20% of assets, or longer collection | No: receivables |
+| S4.3 Inventory management | inventory >= 20% of assets, or longer holding | No: inventory, cost of sales |
+| S4.4 Asset utilization | turnover below the peer median and in the weakest third | Yes |
+
+Each result carries formula, observed value, benchmark, conditions, alternatives, amount of the gap, evidence confidence and the information that
+KAP statements cannot supply. The gap is arithmetic: closing it may be impossible or undesirable. Material cut-offs (20%, 30%, 1.5) are expert
+judgement. **There are no labels for this layer, so its accuracy has not been measured and none is claimed.** The original
+three-strategy rating data and model comparison are unchanged.
+
+## 13. What-if simulation
+
+Nine levers change the statements while assets = liabilities + equity holds, then the same engine re-scores them. Profit
+changes are retained in equity and held as cash. Savings are taxed at 25% once the result is positive (standard rate, PwC Tax Summaries,
+September 2026; a 12.5% rate for pure manufacturers and farmers starts in 2027, so the rate is adjustable). Extra costs get no tax relief. Six presets
+include two stress cases. The result ignores market reaction, transaction cost and lost income, and is marked `hypothetical`.
+
+## 14. Multi-objective trade-off search
+
+Minimise (1) composite vulnerability, (2) capital effort = (new equity + 0.5 x assets sold) / assets, (3) net margin improvement needed. A grid of
+at most 224 plans is enumerated completely, so the Pareto front is exact for the grid and no evolutionary algorithm is needed. New equity is limited to 40% of
+liabilities, asset sales to 10% of assets, and margin improvement to the sector's upper quartile (at most 10 points). The *balanced plan* is the
+efficient plan closest to the ideal point after scaling. In 2025, 197 of 213 High-composite companies could arithmetically reach Moderate within
+these limits. That describes the scoring geometry; it does not say that such plans are realistic. The weight 0.5 and equal scaling are preferences.
+
+## 15. Limitations
+
+- Labels derive from the same ratios as the inputs. No data show that following a recommendation improves a company.
 - Negative equity is always High. This is conservative: Luo et al. (2021) find that many such (US) firms are healthy, so review each case.
-- No industry codes: peers mix sectors. This is the most valuable next data addition.
-- No cash flow, maturity, interest or interest-bearing debt data: liquidity and debt service are not assessed.
+- Liquidity, debt service and five sub-strategies need statement lines that exist here for 29 profiles only.
+- Total liabilities are not financial debt. "Liabilities to repay" may include payables and advances.
+- Sector groups are broad: an IT distributor such as Arena is compared with software companies, which overstates its feasible margin.
+- Finance expense in Turkish statements includes exchange losses, so finance expense / borrowings is not an interest rate.
 - Bank D/E has a small reference (28 profiles) and bank and insurer margins are unavailable.
+- Company IDs follow legal names. A renamed company has two IDs, which cuts its history.
 - The reference is frozen at FY2023 for a clean test. In production it should be refreshed yearly.
 - Some workbook rows mix TL and thousand TL (for example C0240 in 2024). Ratios are unaffected; absolute amounts may be.
-- Note-number detection covers revenue below 1,000 TL and financial institutions; larger misreads could remain.
 
 ## References
 
@@ -142,4 +284,8 @@ negative-equity events exist, so this supports the *risk ordering* and says noth
 - Soliman, M. (2008). The Use of DuPont Analysis by Market Participants. *The Accounting Review* 83(3), 823-853.
 - IFRS Foundation. *Jurisdiction profile: Türkiye* (IAS 29 application and deferral for financial institutions and insurers).
 - Akbank T.A.Ş. Unconsolidated financial statements at 31 December 2023, KAP notification 1246216.
-- Arena Bilgisayar 2023 revenue: Stockopedia income statement page (secondary source, accessed December 2026).
+- Arena Bilgisayar 2023 and 2024 filings: KAP notifications 1248965 and 1392338. All 29 filings are linked in `data/external/kap_verified_filings.csv`.
+- Sector directory: marketvisuals.net, "BIST Şirketleri Rehberi" (accessed 22 December 2026).
+- Koren, Y., Bell, R. and Volinsky, C. (2009). Matrix Factorization Techniques for Recommender Systems. *Computer* 42(8), 30-37.
+- Perozzi, B., Al-Rfou, R. and Skiena, S. (2014). DeepWalk: Online Learning of Social Representations. *KDD 2014*.
+- PwC Worldwide Tax Summaries. *Türkiye: Taxes on corporate income* (reviewed 9 September 2026).
