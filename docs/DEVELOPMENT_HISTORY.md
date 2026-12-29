@@ -32,7 +32,5 @@ Those packages were imported on 27 December, each in its own commit, and the com
 
 | Member | Contribution |
 |---|---|
-| Serva Karabay | **[TO BE FILLED BY THE TEAM]** |
-| Dila Ergül | **[TO BE FILLED BY THE TEAM]** |
-
-Commits made by the AI assistant carry the author name "Claude". See [SOURCES_AND_AI_USE.md](SOURCES_AND_AI_USE.md).
+| Serva Karabay | Bayesian MF, NN, Graph, Web app, Final Presentation |
+| Dila Ergül | Similarity scores, MF, FM, Graph, Web app, Final Presentation |
