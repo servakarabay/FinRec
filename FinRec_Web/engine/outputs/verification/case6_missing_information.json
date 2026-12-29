@@ -1,0 +1,223 @@
+{
+  "mode": "existing_company",
+  "scoring_version": "v2.0",
+  "company_id": "C0726",
+  "company_name": "YEŞİL YATIRIM HOLDİNG A.Ş.",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "YEŞİL YATIRIM HOLDİNG A.Ş.: Improve Asset Efficiency (High); Improve Profitability (Medium).",
+  "financial_profile": {
+    "debt_to_equity": 0.003219,
+    "net_profit_margin": null,
+    "roa": -0.053291,
+    "asset_turnover": null,
+    "equity": 1339713.38,
+    "total_liabilities": 4312.619,
+    "total_assets": 1344025.999,
+    "revenue": null,
+    "net_income": -71623.883,
+    "negative_equity": false,
+    "monetary_units": "thousand TL"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 0.6,
+      "level": "Low"
+    },
+    "profitability": {
+      "score": null,
+      "level": "Insufficient information"
+    },
+    "asset_return": {
+      "score": 87.3,
+      "level": "High"
+    },
+    "composite": {
+      "score": 43.9,
+      "level": "Moderate"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 1,
+      "priority_level": "High",
+      "priority_score": 87.3,
+      "urgency": "Near-term review",
+      "vulnerability_score": 87.3,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.87,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.58,
+      "priority_adjustments": [],
+      "reasoning": [
+        "ROA is -5.3% against a reference median of 6.1%; it is lower (more adverse) than about 87% of 545 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: -15.5%, so the ratio is better this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "ROA of 0.0% is the edge of the Moderate band; at constant total assets this equals 71,624 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S4.asset_review",
+          "title": "Low-return asset review",
+          "detail": "Rank asset groups by return and flag idle or non-core items."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 2,
+      "priority_level": "Medium",
+      "priority_score": 79.9,
+      "urgency": "Planned review",
+      "vulnerability_score": null,
+      "vulnerability_level": "Insufficient information",
+      "suitability_rating": 4.5,
+      "suitability_basis": "model_estimate",
+      "model_predicted_suitability": 3.52,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is not available. The rating is estimated from similar training companies using the remaining ratios, so priority is capped at Medium.",
+        "Net losses were reported in 4 consecutive available years."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S3.estimated",
+          "title": "Provide interpretable revenue data",
+          "detail": "The margin could not be computed; this rating is estimated from similar companies and must be confirmed."
+        },
+        {
+          "action_id": "S3.loss_decomposition",
+          "title": "Loss decomposition",
+          "detail": "Separate operating, financing, tax and monetary-position items to locate the source of the loss."
+        },
+        {
+          "action_id": "S3.persistent_loss",
+          "title": "Persistent-loss turnaround review",
+          "detail": "Losses in 4 consecutive reported years: review the viability of loss-making lines."
+        },
+        {
+          "action_id": "S3.cost",
+          "title": "Operating cost analysis",
+          "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 3,
+      "priority_level": "Low",
+      "priority_score": 0.6,
+      "urgency": "Monitor",
+      "vulnerability_score": 0.6,
+      "vulnerability_level": "Low",
+      "suitability_rating": 1.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 1.0,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Debt-to-Equity is 0.00 against a reference median of 0.62; it is higher (more adverse) than about 1% of 543 non-financial peers.",
+        "Previous year: 0.00, so the ratio is worse this year."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S2.monitor",
+          "title": "Monitor leverage",
+          "detail": "No deleveraging action is indicated by D/E; track it annually."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0792",
+      "company_name": "İŞ GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 3.14,
+      "debt_to_equity": 0.0153,
+      "net_profit_margin": 0.0567,
+      "roa": 0.0077,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": 3.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0464",
+      "company_name": "MERİT TURİZM YATIRIM VE İŞLETME A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 3.8,
+      "debt_to_equity": 0.0441,
+      "net_profit_margin": 0.3429,
+      "roa": 0.0041,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": 2.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0266",
+      "company_name": "EURO YATIRIM HOLDİNG A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 3.85,
+      "debt_to_equity": 0.0048,
+      "net_profit_margin": null,
+      "roa": -0.0198,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": null,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0698",
+      "company_name": "VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 3.97,
+      "debt_to_equity": 0.0109,
+      "net_profit_margin": null,
+      "roa": 0.0119,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": null,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0053",
+      "company_name": "ALTINYAĞ MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 4.12,
+      "debt_to_equity": 0.0527,
+      "net_profit_margin": -0.118,
+      "roa": -0.0358,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Source revenue cell holds a footnote number, not an amount; net profit margin was discarded.",
+    "Insufficient information for profitability vulnerability (suitability estimated from similar companies).",
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

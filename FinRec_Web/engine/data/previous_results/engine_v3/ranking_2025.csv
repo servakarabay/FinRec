@@ -1,0 +1,716 @@
+company_id,composite,liquidity_status,S4_rank,S4_priority_level,S4_priority_score,S4_suitability_rating,S3_rank,S3_priority_level,S3_priority_score,S3_suitability_rating,S2_rank,S2_priority_level,S2_priority_score,S2_suitability_rating
+C0001,36.2,insufficient_data,1.0,Low,42.2,2.61,2.0,Low,37.8,2.39,3.0,Low,30.2,2.01
+C0002,76.6,insufficient_data,2.0,High,85.5,4.78,1.0,High,86.5,4.83,3.0,Medium,72.2,3.86
+C0004,46.2,insufficient_data,3.0,Low,7.9,1.0,2.0,Low,42.3,2.62,1.0,Medium,67.2,3.86
+C0005,38.5,insufficient_data,1.0,Medium,74.2,3.96,2.0,Low,33.9,2.19,3.0,Low,25.4,1.77
+C0006,69.9,insufficient_data,2.0,High,89.0,4.95,1.0,High,89.1,4.96,3.0,Medium,55.8,3.04
+C0007,87.5,insufficient_data,2.0,High,98.2,5.0,1.0,High,103.1,5.0,3.0,High,92.0,4.6
+C0009,33.1,insufficient_data,1.0,Medium,71.1,3.8,3.0,Low,15.5,1.28,2.0,Low,25.4,1.77
+C0010,54.4,insufficient_data,2.0,High,90.3,4.77,1.0,High,97.0,5.0,3.0,Low,17.7,1.38
+C0011,23.1,not_applicable,1.0,Low,24.8,1.74,,Not assessed,,,2.0,Low,21.4,1.57
+C0012,36.5,insufficient_data,1.0,Medium,69.0,3.7,2.0,Medium,60.1,3.25,3.0,Low,13.4,1.17
+C0013,68.1,insufficient_data,3.0,Medium,59.0,3.7,2.0,Medium,66.3,3.81,1.0,Medium,71.1,4.05
+C0014,81.2,not_applicable,2.0,Medium,79.2,4.46,,Not assessed,,,1.0,Medium,79.9,4.67
+C0015,58.2,insufficient_data,1.0,High,93.4,4.92,2.0,High,93.3,5.0,3.0,Low,25.6,1.78
+C0016,13.2,insufficient_data,2.0,Low,4.4,1.0,3.0,Low,2.1,1.0,1.0,Low,23.2,1.66
+C0017,68.6,insufficient_data,2.0,Medium,72.3,3.87,3.0,Low,40.3,2.51,1.0,High,83.4,4.67
+C0018,19.3,not_applicable,2.0,Low,11.4,1.07,,Not assessed,,,1.0,Low,27.3,1.86
+C0019,56.6,not_applicable,2.0,Medium,51.9,3.09,,Not assessed,,,1.0,Medium,61.4,3.57
+C0020,79.1,insufficient_data,3.0,Medium,58.9,3.69,2.0,Medium,78.2,4.16,1.0,High,89.7,4.98
+C0021,75.0,insufficient_data,2.0,Medium,73.6,4.18,3.0,Medium,70.6,4.03,1.0,Medium,77.9,4.4
+C0022,65.2,not_applicable,2.0,Medium,59.0,3.45,,Not assessed,,,1.0,Medium,71.4,4.07
+C0023,18.5,not_applicable,1.0,Low,23.4,1.67,,Not assessed,,,2.0,Low,13.6,1.18
+C0024,53.6,insufficient_data,2.0,High,93.8,4.94,1.0,High,94.6,5.0,3.0,Low,15.5,1.27
+C0025,89.7,insufficient_data,2.0,High,92.1,5.0,1.0,High,98.1,5.0,3.0,High,91.7,4.84
+C0026,29.6,insufficient_data,1.0,Medium,69.0,3.7,3.0,Low,8.4,1.0,2.0,Low,23.0,1.65
+C0027,36.5,insufficient_data,1.0,Medium,70.0,3.75,3.0,Low,19.5,1.47,2.0,Low,30.8,2.04
+C0028,54.8,insufficient_data,1.0,Medium,68.9,3.69,3.0,Low,31.8,2.09,2.0,Medium,61.7,3.58
+C0029,76.2,insufficient_data,2.0,Medium,74.7,4.23,3.0,Medium,74.3,4.22,1.0,Medium,77.9,4.4
+C0030,20.4,insufficient_data,2.0,Low,13.2,1.16,3.0,Low,6.4,1.0,1.0,Low,30.9,2.05
+C0031,26.0,insufficient_data,1.0,Medium,57.5,3.12,3.0,Low,12.4,1.12,2.0,Low,19.5,1.48
+C0032,57.5,insufficient_data,2.0,Medium,51.2,3.06,3.0,Low,41.6,2.58,1.0,Medium,73.7,3.93
+C0033,60.3,insufficient_data,1.0,Medium,67.4,3.62,3.0,Low,44.2,2.71,2.0,Medium,67.2,3.86
+C0034,61.1,insufficient_data,2.0,High,90.9,4.79,1.0,High,95.7,5.0,3.0,Low,31.5,2.07
+C0035,16.7,not_applicable,1.0,Low,25.0,1.75,,Not assessed,,,2.0,Low,8.3,1.0
+C0036,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0037,36.7,not_applicable,2.0,Low,30.5,2.02,,Not assessed,,,1.0,Low,42.9,2.64
+C0038,52.8,insufficient_data,1.0,Medium,73.4,3.92,2.0,Medium,70.9,3.8,3.0,Low,38.5,2.42
+C0039,24.4,insufficient_data,1.0,Medium,60.3,3.01,3.0,Low,10.9,1.04,2.0,Low,18.2,1.41
+C0040,88.7,insufficient_data,3.0,High,91.9,5.0,1.0,High,98.8,4.94,2.0,High,97.1,4.86
+C0041,69.8,insufficient_data,2.0,High,99.5,4.98,1.0,High,103.7,5.0,3.0,Low,45.5,2.77
+C0042,65.9,insufficient_data,2.0,High,85.0,4.5,1.0,High,96.9,5.0,3.0,Low,45.9,2.79
+C0043,71.5,not_applicable,2.0,Low,46.7,2.83,,Not assessed,,,1.0,Medium,79.9,5.0
+C0044,67.6,insufficient_data,2.0,High,80.0,4.5,1.0,High,85.5,4.53,3.0,Medium,59.9,3.24
+C0045,76.6,insufficient_data,1.0,High,85.0,4.5,2.0,High,80.0,4.5,3.0,Medium,78.1,4.16
+C0046,83.9,not_applicable,1.0,High,90.5,5.0,,Not assessed,,,2.0,Medium,77.3,4.36
+C0047,60.8,insufficient_data,1.0,High,88.8,4.94,2.0,High,88.2,4.91,3.0,Low,33.1,2.16
+C0048,65.7,insufficient_data,1.0,High,85.0,4.75,2.0,High,84.3,4.71,3.0,Low,46.8,2.84
+C0049,58.5,insufficient_data,2.0,Low,21.8,1.59,3.0,Low,20.0,1.5,1.0,High,96.1,5.0
+C0050,54.9,insufficient_data,2.0,High,85.0,4.5,1.0,High,91.6,5.0,3.0,Low,23.9,1.7
+C0051,64.8,insufficient_data,1.0,Medium,79.9,4.06,2.0,Medium,65.5,3.52,3.0,Medium,63.7,3.69
+C0052,80.0,insufficient_data,2.0,High,81.7,4.58,1.0,High,82.4,4.62,3.0,Medium,79.9,4.4
+C0054,79.2,insufficient_data,3.0,Medium,67.8,4.14,2.0,Medium,79.0,4.2,1.0,High,90.1,4.75
+C0055,8.3,not_applicable,2.0,Low,8.3,1.0,,Not assessed,,,1.0,Low,8.3,1.0
+C0056,59.7,insufficient_data,2.0,Medium,59.1,3.45,3.0,Medium,52.4,3.12,1.0,Medium,63.7,3.69
+C0057,81.2,not_applicable,2.0,Medium,79.2,4.46,,Not assessed,,,1.0,Medium,79.9,4.67
+C0058,74.6,insufficient_data,3.0,Medium,68.4,3.92,2.0,Medium,69.0,3.7,1.0,High,82.9,4.64
+C0059,48.0,not_applicable,2.0,Low,35.2,2.26,,Not assessed,,,1.0,Medium,60.7,3.54
+C0060,62.2,insufficient_data,1.0,High,97.1,5.0,2.0,High,94.6,5.0,3.0,Low,31.1,2.06
+C0061,90.9,insufficient_data,3.0,High,86.1,4.8,2.0,High,91.7,4.84,1.0,High,100.4,5.0
+C0062,49.4,insufficient_data,2.0,Medium,50.1,3.0,3.0,Low,41.6,2.58,1.0,Medium,58.0,3.15
+C0063,92.3,insufficient_data,3.0,High,85.5,5.0,2.0,High,89.3,4.71,1.0,High,102.2,5.0
+C0066,69.1,insufficient_data,2.0,High,92.7,4.89,1.0,High,95.3,5.0,3.0,Low,46.6,2.83
+C0068,67.9,insufficient_data,2.0,Medium,62.4,3.37,3.0,Medium,56.9,3.35,1.0,Medium,78.6,4.43
+C0069,52.6,insufficient_data,2.0,High,88.9,4.69,1.0,High,98.7,5.0,3.0,Low,14.0,1.2
+C0071,15.2,not_applicable,1.0,Low,16.2,1.31,,Not assessed,,,2.0,Low,14.3,1.21
+C0072,30.8,insufficient_data,1.0,Low,42.0,2.6,3.0,Low,17.8,1.39,2.0,Low,31.7,2.08
+C0073,97.6,insufficient_data,3.0,High,93.7,5.0,2.0,High,96.6,5.0,1.0,High,105.0,5.0
+C0074,89.7,insufficient_data,3.0,Medium,76.3,4.56,2.0,High,86.5,4.57,1.0,High,103.0,5.0
+C0075,30.3,insufficient_data,1.0,Medium,65.5,3.78,3.0,Low,4.5,1.0,2.0,Low,25.6,1.78
+C0076,47.3,insufficient_data,2.0,Low,45.5,2.78,3.0,Low,32.8,2.14,1.0,Medium,55.4,3.27
+C0077,32.8,insufficient_data,3.0,Low,18.0,1.4,2.0,Low,26.6,1.83,1.0,Low,43.3,2.66
+C0078,51.9,insufficient_data,2.0,High,90.0,4.5,1.0,High,96.2,5.0,3.0,Low,18.2,1.41
+C0079,36.7,insufficient_data,3.0,Low,33.2,2.16,2.0,Low,34.1,2.2,1.0,Low,39.8,2.49
+C0080,88.9,insufficient_data,,Not applicable,,4.38,,Not applicable,,4.4,,Not applicable,,5.0
+C0081,88.4,insufficient_data,3.0,Medium,78.5,4.67,2.0,High,85.0,4.5,1.0,High,105.0,5.0
+C0082,47.7,insufficient_data,2.0,High,85.0,4.5,1.0,High,87.0,4.6,3.0,Low,14.4,1.22
+C0083,52.6,insufficient_data,2.0,High,90.9,4.79,1.0,High,95.9,5.0,3.0,Low,14.4,1.22
+C0084,13.5,not_applicable,2.0,Low,8.9,1.0,,Not assessed,,,1.0,Low,18.2,1.41
+C0085,61.5,insufficient_data,2.0,High,87.3,4.87,1.0,High,89.9,4.99,3.0,Low,34.4,2.22
+C0086,42.7,insufficient_data,1.0,High,87.3,4.87,2.0,High,80.0,4.5,3.0,Low,1.7,1.0
+C0088,7.6,insufficient_data,3.0,Low,0.4,1.0,1.0,Low,11.2,1.06,2.0,Low,9.4,1.0
+C0089,28.1,insufficient_data,1.0,Medium,74.0,3.95,3.0,Low,9.4,1.0,2.0,Low,16.9,1.35
+C0090,23.6,insufficient_data,1.0,Medium,58.3,3.42,3.0,Low,5.2,1.0,2.0,Low,15.5,1.27
+C0091,28.2,insufficient_data,2.0,Low,17.6,1.38,3.0,Low,9.7,1.0,1.0,Low,42.7,2.64
+C0092,33.3,insufficient_data,1.0,Medium,72.9,3.65,2.0,Low,24.9,1.75,3.0,Low,22.7,1.63
+C0094,76.0,insufficient_data,2.0,High,91.1,4.8,1.0,High,92.9,5.0,3.0,Medium,67.4,3.62
+C0095,54.2,insufficient_data,1.0,Medium,78.2,4.16,2.0,Medium,68.7,3.68,3.0,Low,40.0,2.5
+C0096,46.8,insufficient_data,3.0,Low,11.9,1.1,2.0,Low,47.8,2.89,1.0,Medium,63.7,3.69
+C0097,35.0,insufficient_data,2.0,Low,49.9,3.0,1.0,Medium,57.1,3.36,3.0,Low,16.6,1.33
+C0098,10.8,not_applicable,1.0,Low,18.1,1.4,,Not assessed,,,2.0,Low,3.6,1.0
+C0099,87.1,insufficient_data,3.0,High,88.8,4.94,1.0,High,95.4,4.77,2.0,High,92.1,4.86
+C0100,66.9,insufficient_data,1.0,Medium,73.9,4.2,2.0,Medium,63.0,3.9,3.0,Medium,62.8,3.64
+C0101,55.1,insufficient_data,1.0,High,99.9,5.0,2.0,High,98.3,5.0,3.0,Low,16.2,1.31
+C0102,76.6,insufficient_data,2.0,Medium,79.0,4.7,1.0,High,83.1,4.66,3.0,Medium,74.6,3.98
+C0103,58.7,insufficient_data,1.0,High,104.3,5.0,2.0,High,99.4,5.0,3.0,Low,18.0,1.4
+C0104,84.9,insufficient_data,3.0,Medium,74.5,4.22,2.0,Medium,78.4,4.17,1.0,High,95.8,5.0
+C0106,18.3,insufficient_data,2.0,Low,20.7,1.54,1.0,Low,30.0,2.0,3.0,Low,11.2,1.06
+C0107,82.1,insufficient_data,2.0,High,91.9,5.0,1.0,High,93.8,4.94,3.0,Medium,78.8,4.19
+C0109,81.9,insufficient_data,2.0,High,90.0,4.5,1.0,High,90.0,4.5,3.0,High,88.8,4.69
+C0110,46.0,insufficient_data,2.0,High,91.5,4.57,1.0,High,101.4,5.0,3.0,Low,3.1,1.0
+C0111,55.6,insufficient_data,2.0,High,85.0,4.5,1.0,High,87.0,4.6,3.0,Low,30.2,2.01
+C0112,58.7,insufficient_data,1.0,High,85.0,4.5,2.0,High,80.7,4.54,3.0,Low,37.0,2.35
+C0113,77.5,insufficient_data,2.0,Medium,79.2,4.71,1.0,High,82.6,4.63,3.0,Medium,76.6,4.08
+C0114,91.6,insufficient_data,1.0,High,102.6,5.0,2.0,High,102.0,5.0,3.0,High,90.8,4.79
+C0115,61.8,insufficient_data,2.0,Medium,52.5,3.12,3.0,Medium,52.4,3.12,1.0,Medium,71.1,4.05
+C0116,41.9,insufficient_data,2.0,Medium,50.2,3.51,1.0,Medium,59.0,3.7,3.0,Low,21.7,1.59
+C0117,46.0,insufficient_data,1.0,Medium,73.2,4.16,2.0,Medium,73.0,3.9,3.0,Low,21.4,1.57
+C0118,88.9,insufficient_data,,Not applicable,,4.38,,Not applicable,,4.4,,Not applicable,,5.0
+C0119,46.9,insufficient_data,1.0,Medium,69.0,3.95,2.0,Medium,68.0,3.9,3.0,Low,25.2,1.76
+C0120,74.5,insufficient_data,2.0,Medium,73.6,4.18,3.0,Medium,72.8,4.14,1.0,Medium,75.9,4.29
+C0121,32.6,insufficient_data,1.0,Medium,65.2,3.51,3.0,Low,16.1,1.31,2.0,Low,27.1,1.85
+C0122,80.5,insufficient_data,3.0,Medium,54.8,3.74,2.0,Medium,79.9,4.29,1.0,High,90.8,5.0
+C0123,94.0,insufficient_data,3.0,High,92.3,4.87,2.0,High,97.3,5.0,1.0,High,103.2,5.0
+C0124,46.9,insufficient_data,1.0,Medium,79.9,4.34,2.0,Medium,74.2,4.21,3.0,Low,18.2,1.41
+C0125,69.6,insufficient_data,2.0,Medium,78.9,4.69,1.0,High,82.8,4.64,3.0,Medium,61.0,3.3
+C0126,70.4,insufficient_data,2.0,High,81.1,4.8,1.0,High,83.1,4.66,3.0,Medium,61.2,3.31
+C0127,52.4,insufficient_data,2.0,High,91.1,4.8,1.0,High,92.1,4.85,3.0,Low,18.2,1.41
+C0128,98.3,insufficient_data,3.0,High,97.4,5.0,2.0,High,100.9,5.0,1.0,High,105.0,5.0
+C0129,68.7,insufficient_data,3.0,Medium,64.7,3.99,1.0,Medium,70.0,4.0,2.0,Medium,67.6,3.88
+C0131,10.4,insufficient_data,1.0,Low,24.0,1.7,3.0,Low,0.4,1.0,2.0,Low,8.7,1.0
+C0132,61.6,insufficient_data,3.0,Low,39.6,2.48,2.0,Medium,63.5,3.67,1.0,Medium,66.6,4.08
+C0133,49.5,insufficient_data,1.0,Medium,69.0,3.95,2.0,Medium,61.8,3.59,3.0,Low,33.5,2.18
+C0134,79.4,insufficient_data,1.0,High,94.5,4.98,2.0,High,94.3,4.97,3.0,Medium,79.4,3.97
+C0136,77.2,insufficient_data,2.0,High,87.2,4.61,1.0,High,87.6,4.63,3.0,Medium,77.0,4.1
+C0137,4.3,insufficient_data,2.0,Low,7.2,1.0,1.0,Low,9.6,1.0,3.0,Low,0.2,1.0
+C0138,54.5,insufficient_data,3.0,Low,11.4,1.07,2.0,Low,41.9,2.6,1.0,High,82.3,4.62
+C0139,73.5,not_applicable,2.0,Medium,69.8,3.74,,Not assessed,,,1.0,Medium,79.9,4.61
+C0140,15.5,not_applicable,2.0,Low,8.2,1.0,,Not assessed,,,1.0,Low,22.7,1.64
+C0141,64.2,insufficient_data,1.0,High,94.0,4.7,2.0,High,92.5,4.87,3.0,Low,42.7,2.64
+C0142,71.0,insufficient_data,1.0,High,99.5,4.98,2.0,High,98.1,5.0,3.0,Medium,55.6,3.03
+C0143,82.9,insufficient_data,1.0,High,101.1,5.0,2.0,High,98.4,5.0,3.0,Medium,79.9,4.05
+C0144,57.8,insufficient_data,1.0,Medium,64.4,3.47,2.0,Medium,60.1,3.25,3.0,Medium,58.4,3.42
+C0145,78.7,insufficient_data,3.0,Medium,76.9,4.34,2.0,Medium,79.9,4.33,1.0,High,80.7,4.53
+C0146,77.1,insufficient_data,2.0,High,88.1,4.9,1.0,High,91.0,5.0,3.0,Medium,74.6,3.73
+C0147,61.3,insufficient_data,1.0,High,91.1,4.8,2.0,High,90.1,5.0,3.0,Low,34.6,2.23
+C0148,82.9,insufficient_data,3.0,Medium,59.8,3.74,2.0,Medium,79.9,4.29,1.0,High,95.4,5.0
+C0149,49.0,insufficient_data,2.0,High,85.0,4.5,1.0,High,85.0,4.75,3.0,Low,15.5,1.27
+C0150,63.9,insufficient_data,3.0,Low,47.5,3.12,2.0,Medium,67.4,3.87,1.0,Medium,67.8,3.89
+C0151,54.4,insufficient_data,1.0,High,99.1,5.0,2.0,High,96.8,5.0,3.0,Low,13.3,1.16
+C0152,91.7,insufficient_data,2.0,High,102.5,5.0,1.0,High,105.1,5.0,3.0,High,99.7,4.98
+C0153,24.1,insufficient_data,1.0,Medium,52.7,3.13,3.0,Low,9.2,1.0,2.0,Low,17.3,1.37
+C0154,79.4,insufficient_data,2.0,High,95.3,4.77,1.0,High,96.4,5.0,3.0,Medium,75.3,4.02
+C0155,87.2,insufficient_data,3.0,High,91.1,4.8,1.0,High,95.8,4.79,2.0,High,93.6,4.93
+C0156,97.3,insufficient_data,3.0,High,92.4,5.0,2.0,High,96.6,5.0,1.0,High,105.0,5.0
+C0157,21.5,not_applicable,2.0,Low,18.1,1.4,,Not assessed,,,1.0,Low,25.0,1.75
+C0158,92.6,insufficient_data,3.0,High,83.8,4.94,2.0,High,87.0,4.6,1.0,High,104.8,5.0
+C0159,95.4,insufficient_data,3.0,High,88.8,5.0,2.0,High,93.0,4.9,1.0,High,105.0,5.0
+C0161,70.9,insufficient_data,1.0,High,94.4,5.0,2.0,High,90.1,5.0,3.0,Low,47.0,2.85
+C0162,61.9,insufficient_data,2.0,High,95.1,5.0,1.0,High,96.6,5.0,3.0,Low,33.0,2.15
+C0163,57.6,insufficient_data,2.0,High,80.0,4.5,1.0,High,85.0,4.5,3.0,Low,35.2,2.26
+C0164,59.6,insufficient_data,3.0,Low,43.1,2.66,2.0,Medium,51.1,3.06,1.0,Medium,72.0,4.1
+C0165,75.2,insufficient_data,2.0,Medium,77.8,4.14,3.0,Medium,57.4,3.12,1.0,High,87.7,4.88
+C0166,75.1,insufficient_data,3.0,Medium,71.6,4.08,2.0,Medium,73.2,4.16,1.0,Medium,77.9,4.4
+C0167,2.6,not_applicable,2.0,Low,0.6,1.0,,Not assessed,,,1.0,Low,4.5,1.0
+C0168,73.5,insufficient_data,1.0,Medium,79.9,4.29,3.0,Medium,69.0,3.7,2.0,Medium,77.2,4.36
+C0169,54.9,insufficient_data,2.0,Low,42.6,2.63,3.0,Low,38.4,2.42,1.0,Medium,69.2,3.96
+C0170,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0171,37.5,not_applicable,1.0,Low,42.9,2.64,,Not assessed,,,2.0,Low,32.1,2.11
+C0172,83.8,insufficient_data,2.0,High,87.2,4.86,1.0,High,91.9,4.84,3.0,High,85.7,4.53
+C0174,61.2,insufficient_data,2.0,Medium,67.6,3.63,3.0,Low,39.9,2.49,1.0,Medium,71.1,4.05
+C0175,76.9,insufficient_data,2.0,High,85.1,5.0,1.0,High,88.4,4.92,3.0,Medium,69.6,3.73
+C0176,89.4,insufficient_data,3.0,Medium,75.0,4.5,2.0,High,85.0,4.5,1.0,High,103.7,5.0
+C0177,74.0,insufficient_data,2.0,High,83.1,4.9,1.0,High,85.2,4.76,3.0,Medium,66.3,3.57
+C0178,80.1,insufficient_data,2.0,High,84.2,4.96,1.0,High,87.1,4.85,3.0,Medium,77.0,4.1
+C0180,66.2,insufficient_data,1.0,High,101.5,5.0,2.0,High,97.0,5.0,3.0,Low,35.7,2.29
+C0181,72.5,insufficient_data,3.0,Medium,65.7,3.78,2.0,Medium,67.2,3.61,1.0,High,81.0,4.55
+C0182,7.1,not_applicable,2.0,Low,5.1,1.0,,Not assessed,,,1.0,Low,9.1,1.0
+C0183,9.3,not_applicable,2.0,Low,5.1,1.0,,Not assessed,,,1.0,Low,13.6,1.18
+C0184,26.2,insufficient_data,1.0,Medium,70.0,3.5,3.0,Low,4.7,1.0,2.0,Low,20.1,1.5
+C0186,73.7,insufficient_data,1.0,Medium,76.3,4.32,2.0,Medium,76.0,4.3,3.0,Medium,71.3,4.06
+C0187,72.7,insufficient_data,3.0,Low,49.7,3.23,2.0,Medium,74.3,3.96,1.0,High,83.4,4.67
+C0188,32.8,insufficient_data,3.0,Low,29.7,1.99,1.0,Low,35.0,2.25,2.0,Low,33.1,2.16
+C0189,87.5,insufficient_data,3.0,Medium,78.3,4.67,2.0,High,85.0,4.5,1.0,High,98.4,5.0
+C0190,16.4,not_applicable,2.0,Low,10.1,1.01,,Not assessed,,,1.0,Low,22.7,1.64
+C0191,59.9,insufficient_data,2.0,High,82.2,4.61,1.0,High,85.0,4.75,3.0,Low,36.1,2.3
+C0192,85.3,insufficient_data,,Not applicable,,4.16,,Not applicable,,3.93,,Not applicable,,5.0
+C0193,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0194,43.6,insufficient_data,1.0,Medium,58.3,3.42,2.0,Low,46.8,2.84,3.0,Low,34.6,2.23
+C0195,43.7,insufficient_data,2.0,Low,44.4,2.72,3.0,Low,24.3,1.72,1.0,Medium,53.0,3.15
+C0196,67.0,insufficient_data,2.0,Medium,70.2,4.26,1.0,Medium,76.4,4.32,3.0,Medium,63.2,3.41
+C0197,18.4,not_applicable,2.0,Low,5.1,1.0,,Not assessed,,,1.0,Low,31.8,2.09
+C0199,96.2,insufficient_data,3.0,High,92.6,5.0,2.0,High,94.3,4.97,1.0,High,103.9,5.0
+C0200,66.5,insufficient_data,1.0,Medium,78.6,4.18,2.0,Medium,64.8,3.74,3.0,Medium,63.7,3.69
+C0201,96.5,insufficient_data,3.0,High,91.0,5.0,2.0,High,97.9,5.0,1.0,High,103.5,5.0
+C0202,21.5,not_applicable,2.0,Low,18.1,1.4,,Not assessed,,,1.0,Low,25.0,1.75
+C0204,41.3,insufficient_data,2.0,Low,42.4,2.62,1.0,Low,47.6,3.13,3.0,Low,35.2,2.26
+C0205,90.3,insufficient_data,1.0,High,102.6,5.0,2.0,High,102.0,5.0,3.0,High,93.2,4.66
+C0207,61.0,insufficient_data,2.0,High,90.0,4.5,1.0,High,97.5,5.0,3.0,Low,35.7,2.29
+C0208,67.3,insufficient_data,2.0,Medium,67.0,3.85,1.0,Medium,73.0,4.15,3.0,Medium,64.6,3.73
+C0209,78.6,insufficient_data,1.0,High,90.6,5.0,2.0,High,90.1,5.0,3.0,Medium,71.9,3.84
+C0210,50.4,insufficient_data,1.0,Medium,66.5,3.57,3.0,Low,41.4,2.57,2.0,Low,49.4,2.97
+C0211,81.9,insufficient_data,2.0,High,83.3,4.67,1.0,High,85.0,4.75,3.0,Medium,79.9,4.48
+C0212,86.1,insufficient_data,3.0,High,87.3,4.87,1.0,High,92.8,4.89,2.0,High,89.5,4.73
+C0213,8.3,insufficient_data,2.0,Low,1.1,1.0,3.0,Low,0.4,1.0,1.0,Low,15.8,1.29
+C0214,28.2,not_applicable,1.0,Low,31.4,2.07,,Not assessed,,,2.0,Low,25.0,1.75
+C0215,42.0,insufficient_data,1.0,Medium,76.4,4.07,2.0,Medium,55.7,3.53,3.0,Low,18.0,1.4
+C0216,83.8,insufficient_data,1.0,High,105.0,5.0,2.0,High,99.6,5.0,3.0,Medium,77.8,3.89
+C0217,90.8,insufficient_data,3.0,High,92.1,5.0,1.0,High,97.7,5.0,2.0,High,94.1,4.96
+C0218,63.5,insufficient_data,2.0,Medium,75.0,4.5,1.0,High,80.0,4.5,3.0,Low,47.0,2.85
+C0219,83.8,insufficient_data,3.0,Medium,75.0,4.5,2.0,High,85.0,4.5,1.0,High,92.7,4.88
+C0220,65.2,insufficient_data,1.0,Medium,77.8,4.14,3.0,Medium,52.2,3.11,2.0,Medium,67.8,3.89
+C0221,34.4,insufficient_data,1.0,Medium,64.0,3.7,2.0,Low,29.6,1.98,3.0,Low,4.8,1.0
+C0222,21.3,insufficient_data,1.0,Low,41.5,2.57,3.0,Low,9.2,1.0,2.0,Low,17.3,1.37
+C0223,78.9,insufficient_data,3.0,Medium,72.4,4.37,2.0,Medium,79.9,4.4,1.0,High,80.1,4.51
+C0225,53.8,insufficient_data,2.0,High,85.0,4.5,1.0,High,87.0,4.6,3.0,Low,26.5,1.83
+C0226,28.0,insufficient_data,1.0,Low,45.5,2.78,2.0,Low,28.8,1.94,3.0,Low,18.8,1.44
+C0227,50.8,insufficient_data,3.0,Low,43.9,2.69,2.0,Low,46.1,2.8,1.0,Medium,56.7,3.34
+C0228,91.2,insufficient_data,3.0,High,93.8,5.0,2.0,High,98.3,5.0,1.0,High,99.0,4.95
+C0229,64.6,insufficient_data,1.0,High,91.1,4.8,2.0,High,88.2,4.91,3.0,Low,42.0,2.6
+C0230,59.6,insufficient_data,2.0,Low,31.6,2.08,3.0,Low,19.5,1.47,1.0,High,93.7,5.0
+C0231,59.4,insufficient_data,3.0,Low,49.9,3.0,2.0,Medium,58.2,3.41,1.0,Medium,64.8,3.74
+C0232,77.3,not_applicable,1.0,High,93.6,4.93,,Not assessed,,,2.0,Medium,65.9,3.8
+C0233,69.6,insufficient_data,2.0,High,95.3,5.0,1.0,High,97.3,5.0,3.0,Low,47.9,2.89
+C0234,83.8,insufficient_data,3.0,High,82.3,4.87,1.0,High,87.8,4.64,2.0,High,87.5,4.63
+C0235,56.8,insufficient_data,2.0,High,92.1,5.0,1.0,High,95.6,5.0,3.0,Low,22.3,1.61
+C0236,28.0,insufficient_data,2.0,Low,37.1,2.35,1.0,Low,42.3,2.62,3.0,Low,16.4,1.32
+C0237,79.6,insufficient_data,1.0,High,88.5,4.67,2.0,High,87.1,4.85,3.0,Medium,78.8,4.19
+C0238,88.9,insufficient_data,,Not applicable,,4.38,,Not applicable,,4.4,,Not applicable,,5.0
+C0239,71.9,insufficient_data,2.0,Medium,79.2,3.96,3.0,Medium,65.4,3.27,1.0,High,81.4,4.57
+C0240,86.9,insufficient_data,,Not applicable,,4.26,,Not applicable,,4.12,,Not applicable,,5.0
+C0241,63.3,insufficient_data,3.0,Medium,54.4,3.47,1.0,Medium,68.5,3.93,2.0,Medium,62.6,3.63
+C0242,72.9,insufficient_data,2.0,High,90.1,5.0,1.0,High,92.1,4.85,3.0,Medium,62.3,3.36
+C0243,26.5,not_applicable,2.0,Low,21.0,1.55,,Not assessed,,,1.0,Low,32.1,2.11
+C0244,54.0,insufficient_data,2.0,High,92.3,4.87,1.0,High,96.4,5.0,3.0,Low,16.2,1.31
+C0245,76.2,insufficient_data,3.0,Medium,67.8,4.14,2.0,Medium,72.3,4.11,1.0,Medium,79.9,4.5
+C0246,47.1,insufficient_data,1.0,Medium,59.5,3.22,3.0,Low,32.4,2.12,2.0,Medium,50.8,3.04
+C0247,29.4,insufficient_data,1.0,Low,42.4,2.62,3.0,Low,24.5,1.73,2.0,Low,25.4,1.77
+C0248,67.3,not_applicable,2.0,Medium,52.4,3.12,,Not assessed,,,1.0,Medium,79.9,4.61
+C0250,68.0,insufficient_data,2.0,High,90.3,4.77,1.0,High,91.4,5.0,3.0,Low,47.7,2.88
+C0251,58.8,insufficient_data,2.0,Medium,78.5,4.67,1.0,High,82.4,4.62,3.0,Low,34.6,2.23
+C0253,88.3,insufficient_data,3.0,High,83.7,4.68,2.0,High,91.1,4.81,1.0,High,96.7,5.0
+C0254,69.9,insufficient_data,1.0,Medium,79.9,4.37,2.0,Medium,79.9,4.31,3.0,Medium,63.0,3.65
+C0255,48.0,insufficient_data,2.0,Low,42.2,2.61,3.0,Low,11.4,1.07,1.0,Medium,69.2,3.96
+C0256,60.8,insufficient_data,3.0,Low,44.6,2.73,2.0,Medium,60.3,3.51,1.0,Medium,69.2,3.96
+C0257,58.1,insufficient_data,1.0,High,105.6,5.0,2.0,High,97.0,5.0,3.0,Low,19.9,1.49
+C0258,71.2,insufficient_data,1.0,High,105.0,5.0,2.0,High,100.7,5.0,3.0,Low,47.0,2.85
+C0260,5.3,insufficient_data,3.0,Low,1.7,1.0,1.0,Low,10.9,1.04,2.0,Low,4.4,1.0
+C0261,70.9,insufficient_data,2.0,High,94.2,4.96,1.0,High,97.4,5.0,3.0,Low,48.4,2.92
+C0262,78.8,insufficient_data,3.0,Medium,74.3,4.22,2.0,Medium,79.9,4.3,1.0,High,82.5,4.63
+C0263,51.5,insufficient_data,1.0,High,95.6,5.0,2.0,High,93.3,5.0,3.0,Low,8.7,1.0
+C0264,50.7,insufficient_data,1.0,High,94.9,5.0,2.0,High,93.3,5.0,3.0,Low,7.4,1.0
+C0265,54.3,insufficient_data,1.0,High,97.1,5.0,2.0,High,93.4,5.0,3.0,Low,13.3,1.16
+C0266,9.3,insufficient_data,3.0,Low,6.6,1.0,1.0,Low,11.2,1.06,2.0,Low,9.8,1.0
+C0267,43.4,insufficient_data,1.0,Medium,66.1,3.8,2.0,Medium,64.4,3.72,3.0,Low,21.5,1.58
+C0268,43.5,insufficient_data,1.0,Medium,57.5,3.12,2.0,Low,42.5,2.63,3.0,Low,39.6,2.48
+C0269,54.3,insufficient_data,1.0,Medium,58.9,3.44,2.0,Medium,55.1,3.25,3.0,Medium,51.6,3.08
+C0270,77.8,insufficient_data,1.0,High,105.6,5.0,2.0,High,102.2,5.0,3.0,Medium,64.3,3.47
+C0271,95.9,insufficient_data,3.0,High,90.0,5.0,2.0,High,94.3,4.97,1.0,High,104.6,5.0
+C0272,32.7,insufficient_data,1.0,Medium,69.0,3.7,2.0,Low,27.3,1.87,3.0,Low,19.7,1.49
+C0274,49.7,insufficient_data,1.0,Medium,77.8,4.14,2.0,Medium,60.5,3.78,3.0,Low,30.2,2.01
+C0275,11.3,not_applicable,1.0,Low,20.3,1.51,,Not assessed,,,2.0,Low,2.3,1.0
+C0276,26.7,insufficient_data,2.0,Low,35.8,2.29,1.0,Low,42.5,2.63,3.0,Low,14.2,1.21
+C0278,93.1,insufficient_data,3.0,High,97.1,5.0,2.0,High,98.3,5.0,1.0,High,98.6,5.0
+C0279,40.2,insufficient_data,1.0,Medium,71.2,4.06,2.0,Medium,54.4,3.47,3.0,Low,15.1,1.26
+C0280,16.5,insufficient_data,1.0,Low,24.2,1.71,2.0,Low,23.2,1.66,3.0,Low,9.2,1.0
+C0281,68.1,insufficient_data,3.0,Low,42.9,2.65,2.0,Medium,66.8,3.59,1.0,High,83.8,4.69
+C0282,57.8,insufficient_data,1.0,High,91.1,4.8,2.0,High,90.1,5.0,3.0,Low,27.4,1.87
+C0284,62.6,insufficient_data,2.0,Medium,61.5,3.57,3.0,Medium,59.7,3.49,1.0,Medium,64.6,3.73
+C0285,41.4,insufficient_data,3.0,Low,1.5,1.0,2.0,Low,8.6,1.0,1.0,Medium,79.9,4.39
+C0286,80.6,insufficient_data,2.0,High,96.9,5.0,1.0,High,98.3,5.0,3.0,Medium,78.7,3.93
+C0287,89.4,insufficient_data,3.0,High,88.9,4.69,1.0,High,98.4,5.0,2.0,High,95.2,5.0
+C0288,51.8,not_applicable,2.0,Low,42.9,2.64,,Not assessed,,,1.0,Medium,60.7,3.54
+C0289,83.0,not_applicable,2.0,Medium,63.4,3.92,,Not assessed,,,1.0,Medium,79.9,5.0
+C0290,85.7,insufficient_data,3.0,Medium,71.0,4.3,2.0,Medium,79.9,4.31,1.0,High,95.2,5.0
+C0291,38.8,insufficient_data,1.0,Medium,64.4,3.47,3.0,Low,21.5,1.58,2.0,Low,37.2,2.36
+C0292,75.0,insufficient_data,2.0,Medium,71.7,4.09,3.0,Medium,65.9,3.8,1.0,Medium,76.2,4.56
+C0293,29.7,not_applicable,2.0,Low,13.9,1.2,,Not assessed,,,1.0,Low,45.5,2.77
+C0294,77.5,insufficient_data,1.0,High,91.1,4.8,2.0,High,88.8,4.94,3.0,Medium,72.6,3.88
+C0295,29.0,insufficient_data,2.0,Low,21.8,1.59,1.0,Medium,57.7,3.38,3.0,Low,18.2,1.41
+C0296,48.2,insufficient_data,1.0,High,90.6,5.0,2.0,High,85.0,4.75,3.0,Low,6.1,1.0
+C0297,67.1,insufficient_data,2.0,Medium,57.4,3.37,3.0,Low,48.9,2.94,1.0,High,81.0,4.55
+C0298,78.4,insufficient_data,3.0,Low,49.7,2.99,2.0,Medium,79.9,4.31,1.0,High,93.9,5.0
+C0299,48.4,insufficient_data,1.0,Medium,70.8,4.04,2.0,Medium,68.5,3.93,3.0,Low,27.1,1.85
+C0300,19.6,not_applicable,2.0,Low,14.3,1.21,,Not assessed,,,1.0,Low,25.0,1.75
+C0301,61.9,insufficient_data,3.0,Medium,54.4,3.47,2.0,Medium,61.6,3.58,1.0,Medium,63.4,3.67
+C0302,52.2,insufficient_data,2.0,Medium,54.1,3.45,1.0,Medium,60.5,3.52,3.0,Low,44.6,2.73
+C0303,58.1,insufficient_data,1.0,Medium,74.0,3.95,2.0,Medium,68.5,3.67,3.0,Low,49.9,3.0
+C0304,85.9,insufficient_data,3.0,High,83.9,4.69,2.0,High,89.3,4.71,1.0,High,92.7,4.88
+C0305,31.5,insufficient_data,1.0,Medium,51.2,3.06,2.0,Low,44.8,2.74,3.0,Low,15.1,1.26
+C0306,88.8,insufficient_data,3.0,Medium,78.3,4.67,2.0,High,85.0,4.5,1.0,High,100.9,5.0
+C0307,65.4,insufficient_data,2.0,Low,49.2,2.96,3.0,Low,24.5,1.73,1.0,High,93.9,5.0
+C0308,88.9,insufficient_data,,Not applicable,,4.38,,Not applicable,,4.4,,Not applicable,,5.0
+C0309,95.3,insufficient_data,3.0,High,89.1,5.0,2.0,High,95.1,5.0,1.0,High,103.5,5.0
+C0310,16.6,insufficient_data,3.0,Low,12.7,1.13,1.0,Low,24.5,1.73,2.0,Low,14.5,1.23
+C0312,41.1,insufficient_data,1.0,Medium,58.3,3.42,3.0,Low,20.6,1.53,2.0,Low,42.7,2.64
+C0313,48.9,insufficient_data,1.0,Medium,77.8,4.14,3.0,Low,33.7,2.19,2.0,Low,44.6,2.73
+C0314,61.6,insufficient_data,2.0,Medium,69.2,3.71,1.0,Medium,70.0,3.75,3.0,Medium,58.6,3.43
+C0315,47.0,insufficient_data,1.0,Medium,72.7,3.89,2.0,Medium,65.3,3.51,3.0,Low,30.0,2.0
+C0316,51.0,insufficient_data,1.0,High,101.0,5.0,2.0,Medium,79.9,5.0,3.0,Low,6.1,1.0
+C0317,52.1,insufficient_data,3.0,Low,42.8,2.64,2.0,Low,45.9,2.79,1.0,Medium,59.9,3.49
+C0318,30.5,insufficient_data,2.0,Low,20.7,1.54,3.0,Low,3.0,1.0,1.0,Low,49.2,2.96
+C0319,68.7,insufficient_data,2.0,Low,48.1,2.9,3.0,Low,46.1,2.8,1.0,High,90.4,5.0
+C0320,66.3,insufficient_data,2.0,High,84.7,4.99,1.0,High,86.5,4.83,3.0,Low,44.4,2.72
+C0321,26.0,insufficient_data,3.0,Low,9.0,1.0,2.0,Low,23.2,1.66,1.0,Low,35.9,2.3
+C0322,51.7,insufficient_data,2.0,High,83.9,4.69,1.0,High,87.6,4.63,3.0,Low,20.3,1.51
+C0323,55.9,insufficient_data,1.0,Medium,66.5,3.57,2.0,Medium,58.2,3.41,3.0,Medium,51.9,3.1
+C0324,84.5,insufficient_data,2.0,Medium,79.9,4.35,3.0,Medium,65.0,3.75,1.0,High,98.0,5.0
+C0325,59.5,not_applicable,2.0,Medium,57.6,3.38,,Not assessed,,,1.0,Medium,61.4,3.57
+C0326,26.9,insufficient_data,2.0,Low,14.3,1.22,3.0,Low,10.9,1.04,1.0,Low,41.3,2.56
+C0327,88.6,insufficient_data,,Not applicable,,4.37,,Not applicable,,4.34,,Not applicable,,5.0
+C0328,53.3,insufficient_data,3.0,Low,21.8,1.59,2.0,Low,37.8,2.39,1.0,Medium,76.8,4.34
+C0329,86.7,insufficient_data,2.0,High,95.3,5.0,1.0,High,98.3,5.0,3.0,High,91.6,4.58
+C0330,56.4,insufficient_data,2.0,High,88.3,4.67,1.0,High,90.0,4.75,3.0,Low,28.5,1.93
+C0331,78.7,insufficient_data,2.0,High,87.2,4.61,1.0,High,87.6,4.88,3.0,Medium,77.6,4.13
+C0332,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0333,84.5,insufficient_data,3.0,High,86.1,4.8,1.0,High,91.7,4.84,2.0,High,87.7,4.63
+C0334,16.3,insufficient_data,1.0,Low,42.4,2.62,2.0,Low,22.5,1.62,3.0,Low,0.2,1.0
+C0335,15.0,insufficient_data,3.0,Low,7.0,1.0,2.0,Low,12.9,1.15,1.0,Low,20.1,1.5
+C0336,77.5,insufficient_data,,Not applicable,,4.35,,Not applicable,,2.14,,Not applicable,,5.0
+C0337,49.0,not_applicable,1.0,Medium,69.5,3.98,,Not assessed,,,2.0,Low,28.6,1.93
+C0338,80.9,insufficient_data,1.0,High,97.8,5.0,2.0,High,96.4,5.0,3.0,Medium,72.2,3.86
+C0339,77.9,insufficient_data,2.0,High,80.0,4.5,1.0,High,85.0,4.5,3.0,Medium,79.9,4.29
+C0340,53.4,insufficient_data,1.0,High,99.4,5.0,2.0,Medium,79.9,5.0,3.0,Low,7.4,1.0
+C0341,74.7,insufficient_data,2.0,High,93.5,4.67,1.0,High,98.1,5.0,3.0,Medium,66.1,3.56
+C0342,53.2,not_applicable,2.0,Low,44.9,2.75,,Not assessed,,,1.0,Medium,61.4,3.57
+C0343,82.4,insufficient_data,1.0,High,98.2,5.0,2.0,High,96.4,5.0,3.0,Medium,75.0,4.0
+C0344,79.3,insufficient_data,1.0,High,91.6,4.83,2.0,High,90.6,5.0,3.0,Medium,75.0,4.0
+C0345,24.2,insufficient_data,1.0,Low,31.2,2.06,2.0,Low,24.9,1.75,3.0,Low,20.4,1.52
+C0346,64.5,insufficient_data,2.0,High,95.5,4.78,1.0,High,99.6,5.0,3.0,Low,39.0,2.45
+C0347,99.0,not_applicable,1.0,High,98.1,5.0,,Not assessed,,,2.0,Medium,79.9,5.0
+C0348,57.8,assessed,1.0,High,104.3,5.0,2.0,Medium,79.9,5.0,3.0,Low,16.4,1.32
+C0349,89.3,insufficient_data,3.0,Medium,75.0,4.5,2.0,High,85.0,4.5,1.0,High,103.5,5.0
+C0350,37.9,insufficient_data,1.0,Medium,77.1,4.35,2.0,Low,31.8,2.09,3.0,Low,21.4,1.57
+C0352,90.6,insufficient_data,3.0,Medium,78.7,4.68,2.0,High,87.6,4.63,1.0,High,103.0,5.0
+C0353,53.5,insufficient_data,2.0,High,99.2,4.96,1.0,High,104.6,5.0,3.0,Low,12.5,1.13
+C0355,56.0,insufficient_data,2.0,Medium,63.3,3.42,3.0,Low,46.8,2.84,1.0,Medium,64.5,3.47
+C0357,57.7,insufficient_data,2.0,High,91.5,5.0,1.0,High,93.3,5.0,3.0,Low,20.4,1.52
+C0358,57.1,insufficient_data,2.0,High,80.0,4.5,1.0,High,80.7,4.54,3.0,Low,33.9,2.19
+C0359,59.1,insufficient_data,2.0,Medium,63.3,3.67,1.0,Medium,73.0,3.9,3.0,Medium,52.5,3.12
+C0360,35.1,insufficient_data,3.0,Low,24.0,1.7,1.0,Low,42.5,2.63,2.0,Low,37.0,2.35
+C0361,90.9,insufficient_data,3.0,High,94.9,5.0,1.0,High,98.3,5.0,2.0,High,97.7,4.88
+C0362,88.5,insufficient_data,,Not applicable,,4.37,,Not applicable,,4.32,,Not applicable,,5.0
+C0363,83.8,insufficient_data,3.0,High,86.7,4.58,1.0,High,93.2,4.91,2.0,High,87.7,4.63
+C0364,76.4,insufficient_data,2.0,High,88.2,5.0,1.0,High,91.6,5.0,3.0,Medium,65.4,3.52
+C0365,63.2,insufficient_data,2.0,High,94.5,4.98,1.0,High,98.7,5.0,3.0,Low,32.2,2.11
+C0366,61.7,insufficient_data,2.0,High,80.2,4.51,1.0,High,82.6,4.63,3.0,Low,42.0,2.6
+C0367,93.9,insufficient_data,3.0,High,85.3,5.0,2.0,High,93.2,4.91,1.0,High,103.5,5.0
+C0368,78.9,insufficient_data,3.0,Medium,74.1,4.21,2.0,Medium,78.8,4.19,1.0,High,83.8,4.69
+C0369,67.5,insufficient_data,1.0,Medium,70.8,4.29,2.0,Medium,69.7,4.24,3.0,Medium,59.7,3.48
+C0371,76.2,insufficient_data,2.0,High,92.1,5.0,1.0,High,93.3,5.0,3.0,Medium,67.3,3.36
+C0372,85.6,insufficient_data,,Not applicable,,4.2,,Not applicable,,3.92,,Not applicable,,5.0
+C0373,10.0,not_applicable,2.0,Low,1.9,1.0,,Not assessed,,,1.0,Low,18.2,1.41
+C0374,42.9,insufficient_data,1.0,Medium,61.3,3.32,3.0,Low,21.5,1.58,2.0,Low,47.0,2.85
+C0375,97.4,insufficient_data,3.0,High,97.2,5.0,2.0,High,99.4,5.0,1.0,High,104.1,5.0
+C0376,69.6,insufficient_data,1.0,High,93.1,4.9,2.0,High,92.3,5.0,3.0,Low,49.0,2.95
+C0378,22.1,not_applicable,2.0,Low,10.1,1.01,,Not assessed,,,1.0,Low,34.1,2.2
+C0379,75.7,insufficient_data,2.0,High,82.3,4.87,1.0,High,84.3,4.71,3.0,Medium,70.6,3.78
+C0381,76.3,insufficient_data,3.0,Medium,75.0,4.5,1.0,High,80.0,4.5,2.0,Medium,77.6,4.13
+C0382,87.5,insufficient_data,2.0,High,90.0,4.5,3.0,Medium,79.9,4.5,1.0,High,100.0,5.0
+C0383,27.0,insufficient_data,3.0,Low,14.3,1.22,2.0,Low,16.9,1.34,1.0,Low,38.5,2.42
+C0384,42.5,insufficient_data,1.0,Medium,74.8,3.74,3.0,Low,14.2,1.21,2.0,Low,45.5,2.77
+C0385,84.0,insufficient_data,2.0,High,87.3,4.87,1.0,High,92.8,4.89,3.0,High,85.5,4.52
+C0386,69.9,insufficient_data,3.0,Medium,64.2,3.96,2.0,Medium,69.5,3.97,1.0,Medium,70.5,4.03
+C0387,57.0,insufficient_data,1.0,Medium,79.9,4.06,2.0,Medium,67.2,3.61,3.0,Low,47.3,2.87
+C0389,78.4,insufficient_data,2.0,High,84.2,4.96,1.0,High,85.6,4.78,3.0,Medium,74.4,3.97
+C0390,90.6,insufficient_data,3.0,High,84.0,4.7,2.0,High,97.1,4.85,1.0,High,100.6,5.0
+C0391,52.9,insufficient_data,1.0,High,92.3,4.87,2.0,High,91.2,5.0,3.0,Low,16.6,1.33
+C0392,47.2,insufficient_data,2.0,Low,48.9,3.44,1.0,Medium,56.2,3.56,3.0,Low,34.3,2.21
+C0393,95.9,insufficient_data,3.0,High,94.7,4.99,2.0,High,102.9,5.0,1.0,High,103.0,5.0
+C0394,80.7,insufficient_data,2.0,High,83.9,4.69,1.0,High,85.6,4.78,3.0,Medium,79.9,4.33
+C0395,69.0,insufficient_data,2.0,High,85.1,5.0,1.0,High,87.1,4.85,3.0,Low,49.4,2.97
+C0396,90.4,insufficient_data,2.0,High,94.2,4.96,1.0,High,99.4,5.0,3.0,High,94.0,4.95
+C0397,87.4,insufficient_data,3.0,High,81.1,4.8,2.0,High,88.0,4.65,1.0,High,95.2,5.0
+C0400,74.3,insufficient_data,2.0,High,85.0,4.5,1.0,High,85.0,4.5,3.0,Medium,73.7,3.93
+C0402,74.8,not_applicable,2.0,Medium,51.9,3.09,,Not assessed,,,1.0,Medium,79.9,5.0
+C0403,83.7,insufficient_data,2.0,Medium,79.9,4.26,3.0,Medium,74.7,3.98,1.0,High,95.0,5.0
+C0404,60.4,insufficient_data,2.0,High,82.7,4.89,1.0,High,85.8,4.79,3.0,Low,34.1,2.2
+C0405,84.6,not_applicable,2.0,Medium,71.5,4.08,,Not assessed,,,1.0,Medium,79.9,5.0
+C0406,35.6,insufficient_data,2.0,Low,23.7,1.68,3.0,Low,22.1,1.6,1.0,Low,48.3,2.91
+C0408,37.8,insufficient_data,3.0,Low,32.5,2.12,1.0,Low,49.8,2.99,2.0,Low,34.4,2.22
+C0409,46.4,insufficient_data,,Not applicable,,4.8,,Not applicable,,4.5,,Not applicable,,1.0
+C0410,88.9,insufficient_data,,Not applicable,,4.38,,Not applicable,,4.4,,Not applicable,,5.0
+C0411,94.5,insufficient_data,3.0,High,94.5,4.98,2.0,High,102.7,5.0,1.0,High,102.8,5.0
+C0412,93.6,insufficient_data,2.0,High,106.7,5.0,1.0,High,107.6,5.0,3.0,High,100.1,5.0
+C0414,62.6,insufficient_data,2.0,Medium,55.8,3.04,3.0,Low,41.4,2.57,1.0,Medium,79.9,4.46
+C0415,54.1,insufficient_data,1.0,Medium,79.9,4.37,2.0,Medium,79.9,4.31,3.0,Low,31.3,2.07
+C0417,20.3,insufficient_data,1.0,Low,37.1,2.35,2.0,Low,29.6,1.98,3.0,Low,7.4,1.0
+C0418,24.8,insufficient_data,1.0,Medium,59.9,3.24,2.0,Low,15.5,1.28,3.0,Low,14.4,1.22
+C0419,38.8,insufficient_data,1.0,Medium,58.5,3.43,2.0,Medium,57.7,3.38,3.0,Low,19.5,1.48
+C0420,57.9,insufficient_data,2.0,High,90.0,4.5,1.0,High,92.1,4.85,3.0,Low,32.2,2.11
+C0421,63.3,insufficient_data,2.0,High,91.7,4.58,1.0,High,102.2,5.0,3.0,Low,37.2,2.36
+C0422,37.2,insufficient_data,1.0,Medium,60.4,3.27,3.0,Low,14.2,1.21,2.0,Low,39.6,2.48
+C0423,86.6,insufficient_data,3.0,Medium,80.0,4.75,2.0,High,87.8,4.64,1.0,High,94.3,4.97
+C0424,27.5,insufficient_data,2.0,Low,22.0,1.6,3.0,Low,9.0,1.0,1.0,Low,39.6,2.48
+C0425,45.1,insufficient_data,3.0,Low,11.7,1.09,2.0,Low,23.4,1.67,1.0,Medium,72.6,4.13
+C0426,68.4,insufficient_data,2.0,Medium,70.0,3.75,3.0,Medium,68.7,3.68,1.0,Medium,72.6,4.13
+C0428,60.0,insufficient_data,2.0,High,94.4,4.72,1.0,High,96.6,5.0,3.0,Low,32.0,2.1
+C0429,16.9,insufficient_data,1.0,Low,46.6,2.83,3.0,Low,1.1,1.0,2.0,Low,9.9,1.0
+C0430,13.0,insufficient_data,2.0,Low,0.9,1.0,3.0,Low,0.4,1.0,1.0,Low,25.4,1.77
+C0431,42.7,insufficient_data,1.0,Medium,68.4,3.92,2.0,Low,47.8,2.89,3.0,Low,27.3,1.86
+C0432,21.3,not_applicable,2.0,Low,10.8,1.04,,Not assessed,,,1.0,Low,31.8,2.09
+C0433,28.4,insufficient_data,2.0,Low,39.3,2.46,1.0,Low,40.4,2.52,3.0,Low,16.9,1.35
+C0434,20.1,insufficient_data,3.0,Low,8.1,1.0,1.0,Low,25.1,1.75,2.0,Low,23.6,1.68
+C0435,21.4,insufficient_data,3.0,Low,16.1,1.31,1.0,Low,26.0,1.8,2.0,Low,21.7,1.59
+C0436,19.4,insufficient_data,3.0,Low,1.7,1.0,2.0,Low,21.5,1.58,1.0,Low,27.3,1.86
+C0437,59.8,insufficient_data,1.0,Medium,78.2,4.16,2.0,Medium,72.3,4.11,3.0,Low,46.8,2.84
+C0438,57.6,insufficient_data,1.0,High,90.0,4.5,2.0,High,87.8,4.64,3.0,Low,33.9,2.19
+C0439,90.0,insufficient_data,2.0,High,100.6,5.0,1.0,High,102.0,5.0,3.0,High,93.6,4.68
+C0440,77.2,insufficient_data,2.0,Medium,60.4,3.52,3.0,Medium,56.1,3.06,1.0,High,98.7,5.0
+C0441,71.5,insufficient_data,2.0,High,94.2,4.96,1.0,High,97.8,5.0,3.0,Low,49.5,2.98
+C0442,36.3,insufficient_data,3.0,Low,11.0,1.05,2.0,Low,14.0,1.2,1.0,Medium,65.0,3.5
+C0443,43.3,assessed,1.0,High,86.1,4.8,2.0,Medium,79.9,4.5,3.0,Low,0.6,1.0
+C0444,28.8,insufficient_data,1.0,Medium,79.9,4.29,3.0,Low,12.7,1.14,2.0,Low,13.3,1.16
+C0445,89.5,insufficient_data,3.0,High,85.3,5.0,2.0,High,92.1,4.85,1.0,High,95.2,5.0
+C0446,27.8,insufficient_data,1.0,Low,40.0,2.5,3.0,Low,1.1,1.0,2.0,Low,35.0,2.25
+C0447,69.4,insufficient_data,2.0,High,90.0,4.5,1.0,High,96.0,5.0,3.0,Medium,58.2,3.16
+C0449,21.6,insufficient_data,3.0,Low,9.0,1.0,1.0,Low,29.0,1.95,2.0,Low,24.1,1.71
+C0450,58.8,insufficient_data,3.0,Low,42.9,2.65,2.0,Medium,61.0,3.55,1.0,Medium,65.6,3.78
+C0451,62.1,insufficient_data,1.0,High,90.5,4.78,2.0,High,88.2,4.91,3.0,Low,37.4,2.37
+C0452,49.7,insufficient_data,2.0,High,80.0,4.5,1.0,High,85.0,4.5,3.0,Low,19.3,1.47
+C0453,67.3,insufficient_data,3.0,Low,33.6,2.18,2.0,Medium,59.5,3.22,1.0,High,90.6,5.0
+C0454,91.3,insufficient_data,3.0,High,89.5,4.98,2.0,High,98.2,4.91,1.0,High,98.7,5.0
+C0456,70.5,insufficient_data,2.0,Medium,78.3,4.67,1.0,High,82.0,4.6,3.0,Medium,63.4,3.42
+C0457,92.8,insufficient_data,3.0,High,90.0,4.75,2.0,High,95.3,5.0,1.0,High,103.0,5.0
+C0458,53.0,insufficient_data,1.0,Medium,77.8,4.14,2.0,Medium,59.4,3.72,3.0,Low,37.4,2.37
+C0459,36.3,insufficient_data,2.0,Low,44.5,3.22,1.0,Medium,56.8,3.59,3.0,Low,14.5,1.23
+C0460,56.0,insufficient_data,1.0,Medium,57.9,3.65,2.0,Medium,56.0,3.55,3.0,Low,49.9,3.0
+C0461,36.4,not_applicable,2.0,Low,11.4,1.07,,Not assessed,,,1.0,Medium,61.4,3.57
+C0462,79.4,not_applicable,2.0,Medium,63.3,3.66,,Not assessed,,,1.0,Medium,79.9,5.0
+C0463,57.1,insufficient_data,2.0,High,91.5,4.57,1.0,High,93.6,4.93,3.0,Low,29.1,1.95
+C0464,16.3,insufficient_data,1.0,Medium,63.5,3.43,2.0,Low,5.2,1.0,3.0,Low,0.7,1.0
+C0467,51.2,insufficient_data,1.0,Medium,75.6,4.03,3.0,Low,31.8,2.09,2.0,Medium,51.2,3.06
+C0468,51.2,insufficient_data,2.0,High,97.1,5.0,1.0,High,98.7,5.0,3.0,Low,7.0,1.0
+C0469,42.0,insufficient_data,1.0,High,86.1,4.8,2.0,High,80.0,4.5,3.0,Low,0.9,1.0
+C0470,44.7,insufficient_data,3.0,Low,37.6,2.38,2.0,Low,39.9,2.49,1.0,Medium,50.6,3.03
+C0471,25.8,insufficient_data,1.0,Medium,56.3,3.32,3.0,Low,7.1,1.0,2.0,Low,19.9,1.49
+C0472,57.7,insufficient_data,2.0,Low,42.9,2.65,3.0,Low,42.5,2.63,1.0,Medium,72.7,4.14
+C0473,98.9,insufficient_data,3.0,High,94.8,5.0,2.0,High,100.7,5.0,1.0,High,105.0,5.0
+C0474,32.9,not_applicable,2.0,Low,20.3,1.51,,Not assessed,,,1.0,Low,45.5,2.77
+C0475,48.5,insufficient_data,2.0,Low,43.9,3.2,1.0,Medium,60.5,3.52,3.0,Low,39.8,2.49
+C0476,73.1,insufficient_data,2.0,High,93.8,4.94,1.0,High,97.0,5.0,3.0,Medium,58.2,3.16
+C0477,71.1,insufficient_data,2.0,High,87.1,5.0,1.0,High,89.1,4.96,3.0,Medium,56.6,3.08
+C0479,65.8,insufficient_data,2.0,Medium,60.0,3.75,1.0,Medium,72.5,4.12,3.0,Medium,57.8,3.64
+C0480,59.3,insufficient_data,1.0,High,100.6,5.0,2.0,High,98.3,5.0,3.0,Low,26.7,1.84
+C0481,91.8,insufficient_data,3.0,High,85.0,4.75,2.0,High,91.1,4.81,1.0,High,108.0,5.0
+C0482,74.6,insufficient_data,3.0,Medium,57.9,3.65,2.0,Medium,75.8,4.04,1.0,High,82.3,4.62
+C0484,25.1,not_applicable,2.0,Low,13.9,1.2,,Not assessed,,,1.0,Low,36.4,2.32
+C0485,42.2,insufficient_data,1.0,Medium,78.2,4.16,2.0,Medium,61.9,3.35,3.0,Low,19.3,1.47
+C0486,67.4,not_applicable,1.0,High,99.0,5.0,,Not assessed,,,2.0,Low,35.7,2.29
+C0487,47.7,insufficient_data,1.0,Medium,77.4,4.37,2.0,Medium,76.8,4.34,3.0,Low,18.2,1.41
+C0488,71.6,insufficient_data,2.0,High,95.1,5.0,1.0,High,97.9,5.0,3.0,Low,49.2,2.96
+C0489,32.0,insufficient_data,3.0,Low,22.4,1.62,1.0,Low,42.5,2.63,2.0,Low,31.5,2.07
+C0490,48.8,insufficient_data,1.0,Medium,74.2,3.96,2.0,Low,47.4,2.87,3.0,Low,39.4,2.47
+C0491,92.2,insufficient_data,3.0,High,80.9,4.79,2.0,High,87.8,4.64,1.0,High,105.0,5.0
+C0492,8.2,insufficient_data,3.0,Low,2.9,1.0,1.0,Low,12.0,1.1,2.0,Low,8.8,1.0
+C0493,39.6,insufficient_data,1.0,Medium,70.0,3.75,2.0,Medium,66.4,3.57,3.0,Low,16.0,1.3
+C0494,49.4,insufficient_data,2.0,High,98.8,4.94,1.0,High,101.4,5.0,3.0,Low,6.1,1.0
+C0495,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0496,29.8,not_applicable,2.0,Low,23.8,1.69,,Not assessed,,,1.0,Low,35.7,2.29
+C0497,59.3,insufficient_data,1.0,High,109.8,5.0,2.0,High,98.7,5.0,3.0,Low,19.3,1.47
+C0498,52.6,insufficient_data,2.0,High,93.2,5.0,1.0,High,93.6,4.93,3.0,Low,14.4,1.22
+C0499,64.6,insufficient_data,1.0,Medium,75.8,4.29,2.0,Medium,75.3,4.26,3.0,Medium,53.6,3.18
+C0500,41.8,insufficient_data,1.0,Medium,74.7,4.23,2.0,Medium,59.0,3.7,3.0,Low,14.2,1.21
+C0501,57.8,insufficient_data,1.0,Medium,79.7,4.23,2.0,Medium,77.5,4.12,3.0,Low,42.0,2.6
+C0502,70.0,insufficient_data,3.0,Medium,53.7,3.44,2.0,Medium,68.2,3.91,1.0,Medium,76.6,4.33
+C0503,45.9,insufficient_data,3.0,Low,42.0,2.6,1.0,Low,47.4,3.12,2.0,Low,44.6,2.73
+C0504,56.8,insufficient_data,2.0,High,93.9,4.69,1.0,High,94.0,4.95,3.0,Low,27.3,1.86
+C0505,73.4,insufficient_data,3.0,Medium,56.3,3.56,2.0,Medium,75.5,4.27,1.0,Medium,78.5,4.42
+C0506,29.7,not_applicable,2.0,Low,13.9,1.2,,Not assessed,,,1.0,Low,45.5,2.77
+C0507,37.6,insufficient_data,2.0,Low,33.8,2.19,3.0,Low,32.2,2.11,1.0,Low,42.2,2.61
+C0509,63.8,insufficient_data,1.0,High,90.0,4.5,2.0,High,85.0,4.5,3.0,Low,47.7,2.88
+C0510,89.3,insufficient_data,2.0,High,93.8,4.94,1.0,High,98.3,5.0,3.0,High,92.7,4.88
+C0511,79.8,insufficient_data,,Not applicable,,5.0,,Not applicable,,,,Not applicable,,3.48
+C0512,67.4,insufficient_data,3.0,Medium,60.6,3.53,1.0,Medium,74.0,4.2,2.0,Medium,67.6,3.88
+C0513,45.2,insufficient_data,1.0,High,90.0,4.5,2.0,High,85.0,4.5,3.0,Low,10.5,1.02
+C0514,90.6,insufficient_data,3.0,High,82.8,4.64,2.0,High,87.8,4.64,1.0,High,103.3,5.0
+C0515,63.6,insufficient_data,3.0,Low,47.5,3.12,2.0,Medium,58.8,3.44,1.0,Medium,71.6,4.08
+C0516,63.8,insufficient_data,1.0,High,91.3,4.56,2.0,High,90.8,4.79,3.0,Low,44.0,2.7
+C0517,47.3,insufficient_data,3.0,Low,28.8,1.94,2.0,Low,46.5,3.07,1.0,Low,49.5,3.23
+C0518,37.5,insufficient_data,2.0,Medium,50.2,3.51,1.0,Medium,73.0,4.15,3.0,Low,8.5,1.0
+C0519,27.6,insufficient_data,2.0,Low,29.5,1.98,1.0,Low,34.6,2.23,3.0,Low,23.0,1.65
+C0520,60.6,insufficient_data,2.0,High,89.0,4.95,1.0,High,91.0,5.0,3.0,Low,31.1,2.06
+C0521,73.5,insufficient_data,1.0,High,102.1,5.0,2.0,High,98.7,5.0,3.0,Low,49.2,2.96
+C0523,51.2,insufficient_data,1.0,Medium,54.7,3.23,3.0,Low,46.8,2.84,2.0,Medium,51.6,3.08
+C0524,15.5,insufficient_data,1.0,Low,36.3,2.32,3.0,Low,6.2,1.0,2.0,Low,9.8,1.0
+C0525,65.7,insufficient_data,1.0,High,96.9,5.0,2.0,High,96.4,5.0,3.0,Low,37.2,2.36
+C0527,19.6,not_applicable,2.0,Low,5.1,1.0,,Not assessed,,,1.0,Low,34.1,2.2
+C0528,20.5,insufficient_data,1.0,Medium,74.5,3.98,2.0,Low,12.4,1.12,3.0,Low,0.0,1.0
+C0529,52.3,insufficient_data,2.0,High,96.1,4.8,1.0,High,99.4,5.0,3.0,Low,14.4,1.22
+C0530,71.2,insufficient_data,2.0,High,92.3,4.87,1.0,High,93.3,5.0,3.0,Medium,57.1,3.11
+C0531,33.1,not_applicable,2.0,Low,30.5,2.02,,Not assessed,,,1.0,Low,35.7,2.29
+C0533,29.0,insufficient_data,3.0,Low,9.0,1.0,2.0,Low,15.7,1.29,1.0,Low,45.7,2.78
+C0534,50.7,insufficient_data,2.0,Medium,65.4,3.52,3.0,Low,1.1,1.0,1.0,Medium,70.7,4.04
+C0535,17.7,insufficient_data,1.0,Low,33.0,2.15,3.0,Low,12.4,1.12,2.0,Low,12.7,1.14
+C0536,33.5,insufficient_data,2.0,Low,26.8,1.84,3.0,Low,18.2,1.41,1.0,Low,44.6,2.73
+C0537,63.0,insufficient_data,3.0,Low,32.5,2.12,2.0,Medium,61.0,3.55,1.0,Medium,79.2,4.46
+C0538,72.3,insufficient_data,2.0,Medium,67.4,3.62,3.0,Low,46.8,2.84,1.0,High,90.1,5.0
+C0539,52.7,insufficient_data,1.0,Medium,73.1,3.9,3.0,Low,35.0,2.25,2.0,Low,48.8,3.19
+C0540,67.6,insufficient_data,2.0,High,85.9,4.79,1.0,High,88.0,4.9,3.0,Low,48.3,2.91
+C0541,81.9,insufficient_data,3.0,Medium,69.7,4.23,2.0,Medium,79.9,4.31,1.0,High,88.4,4.92
+C0544,70.7,insufficient_data,2.0,Medium,78.2,4.16,3.0,Low,10.9,1.04,1.0,High,99.4,5.0
+C0545,83.3,insufficient_data,2.0,High,88.6,4.93,1.0,High,90.1,5.0,3.0,Medium,79.9,4.36
+C0546,27.5,insufficient_data,1.0,Low,40.0,2.5,2.0,Low,39.0,2.45,3.0,Low,15.5,1.27
+C0547,63.5,insufficient_data,1.0,Medium,73.2,4.16,2.0,Medium,69.9,3.99,3.0,Medium,55.4,3.27
+C0548,64.4,insufficient_data,1.0,Medium,77.4,4.37,2.0,Medium,77.0,4.35,3.0,Medium,51.6,3.08
+C0550,74.8,insufficient_data,1.0,High,86.8,4.84,2.0,High,86.7,4.84,3.0,Medium,67.8,3.64
+C0551,54.4,insufficient_data,3.0,Low,41.1,2.56,1.0,Medium,65.5,3.78,2.0,Medium,55.4,3.27
+C0552,55.5,insufficient_data,2.0,Medium,57.4,3.37,3.0,Low,46.1,2.8,1.0,Medium,64.3,3.47
+C0553,59.9,insufficient_data,1.0,High,94.5,4.98,2.0,High,93.1,5.0,3.0,Low,28.5,1.93
+C0554,64.0,insufficient_data,2.0,High,84.2,4.96,1.0,High,85.0,4.75,3.0,Low,40.9,2.54
+C0555,48.7,insufficient_data,1.0,Medium,79.9,4.37,2.0,Medium,77.0,4.35,3.0,Low,20.3,1.51
+C0556,46.4,not_applicable,1.0,Medium,52.1,3.36,,Not assessed,,,2.0,Low,35.7,2.29
+C0557,41.6,insufficient_data,1.0,Medium,63.5,3.43,3.0,Low,26.0,1.8,2.0,Low,40.9,2.54
+C0558,61.0,not_applicable,2.0,Medium,50.5,3.02,,Not assessed,,,1.0,Medium,71.4,4.07
+C0559,30.5,not_applicable,2.0,Low,17.7,1.39,,Not assessed,,,1.0,Low,43.2,2.66
+C0563,52.2,not_applicable,2.0,Low,43.0,2.65,,Not assessed,,,1.0,Medium,66.4,3.57
+C0565,88.9,insufficient_data,,Not applicable,,4.37,,Not applicable,,4.4,,Not applicable,,5.0
+C0566,79.8,insufficient_data,2.0,High,87.7,4.89,1.0,High,90.3,5.0,3.0,Medium,75.5,4.03
+C0567,67.3,not_applicable,1.0,Medium,79.9,4.39,,Not assessed,,,2.0,Medium,61.8,3.34
+C0568,40.7,insufficient_data,3.0,Low,8.4,1.0,2.0,Low,14.4,1.22,1.0,Medium,70.0,4.0
+C0569,12.5,not_applicable,2.0,Low,8.3,1.0,,Not assessed,,,1.0,Low,16.7,1.33
+C0570,78.4,insufficient_data,2.0,High,85.0,4.5,1.0,High,86.8,4.59,3.0,Medium,79.9,4.29
+C0571,56.6,insufficient_data,1.0,High,97.1,5.0,2.0,High,96.6,5.0,3.0,Low,18.8,1.44
+C0572,10.2,insufficient_data,2.0,Low,5.1,1.0,3.0,Low,1.3,1.0,1.0,Low,17.1,1.36
+C0573,32.0,insufficient_data,1.0,Low,42.2,2.61,3.0,Low,21.5,1.58,2.0,Low,32.2,2.11
+C0575,65.9,insufficient_data,2.0,Medium,59.0,3.7,3.0,Medium,55.3,3.51,1.0,Medium,69.6,3.98
+C0576,9.6,insufficient_data,2.0,Low,5.3,1.0,3.0,Low,3.2,1.0,1.0,Low,14.9,1.25
+C0577,56.5,insufficient_data,2.0,High,88.9,4.69,1.0,High,92.5,4.87,3.0,Low,27.4,1.87
+C0578,45.1,insufficient_data,2.0,High,85.0,4.5,1.0,High,86.3,4.56,3.0,Low,9.6,1.0
+C0579,32.8,insufficient_data,2.0,Low,41.1,2.56,3.0,Low,7.1,1.0,1.0,Low,41.4,2.57
+C0580,39.7,insufficient_data,3.0,Low,35.6,2.28,1.0,Low,46.1,2.8,2.0,Low,38.5,2.42
+C0581,46.0,insufficient_data,3.0,Low,5.7,1.0,2.0,Low,15.5,1.28,1.0,High,81.4,4.57
+C0582,61.7,insufficient_data,2.0,Medium,76.7,4.58,1.0,High,80.0,4.5,3.0,Low,42.5,2.63
+C0584,75.1,insufficient_data,1.0,High,95.6,5.0,2.0,High,93.3,5.0,3.0,Medium,63.2,3.41
+C0585,79.8,insufficient_data,2.0,Medium,79.9,4.36,3.0,Medium,79.9,4.34,1.0,High,82.5,4.63
+C0587,39.7,insufficient_data,1.0,Medium,67.7,3.89,3.0,Low,16.3,1.31,2.0,Low,37.4,2.37
+C0588,78.6,insufficient_data,3.0,Medium,68.2,4.16,2.0,Medium,79.9,4.31,1.0,High,82.5,4.63
+C0589,66.8,insufficient_data,2.0,Medium,55.6,3.53,3.0,Medium,53.8,3.44,1.0,Medium,73.8,4.19
+C0590,80.5,insufficient_data,2.0,High,98.8,4.94,1.0,High,99.4,5.0,3.0,Medium,74.4,3.97
+C0591,47.2,insufficient_data,3.0,Low,42.4,2.62,2.0,Low,46.1,3.06,1.0,Low,47.7,2.88
+C0592,64.4,insufficient_data,1.0,Medium,74.7,4.23,2.0,Medium,72.3,4.11,3.0,Medium,55.2,3.26
+C0593,83.7,insufficient_data,3.0,High,80.0,4.5,2.0,High,85.0,4.5,1.0,High,92.5,4.87
+C0594,75.1,insufficient_data,2.0,High,95.8,5.0,1.0,High,98.1,5.0,3.0,Medium,63.2,3.41
+C0595,81.3,insufficient_data,3.0,High,80.0,4.5,2.0,High,85.0,4.5,1.0,High,87.7,4.63
+C0599,88.7,insufficient_data,2.0,High,102.1,5.0,1.0,High,106.3,5.0,3.0,High,88.2,4.66
+C0601,24.4,insufficient_data,1.0,Low,39.3,2.46,3.0,Low,12.4,1.12,2.0,Low,23.0,1.65
+C0602,53.1,insufficient_data,1.0,High,93.6,4.93,2.0,High,91.4,5.0,3.0,Low,16.2,1.31
+C0603,28.8,insufficient_data,1.0,Medium,52.5,3.12,2.0,Low,44.0,2.7,3.0,Low,9.4,1.0
+C0604,63.9,insufficient_data,2.0,High,89.0,4.95,1.0,High,90.1,5.0,3.0,Low,38.3,2.42
+C0605,89.7,insufficient_data,3.0,High,91.3,4.56,2.0,High,95.0,4.75,1.0,High,101.3,5.0
+C0606,63.1,insufficient_data,1.0,High,94.6,4.73,2.0,High,94.3,4.97,3.0,Low,39.2,2.46
+C0607,62.4,insufficient_data,2.0,High,88.2,5.0,1.0,High,91.0,5.0,3.0,Low,32.8,2.14
+C0609,46.7,insufficient_data,2.0,Medium,60.9,3.79,1.0,Medium,67.6,3.88,3.0,Low,26.7,1.84
+C0610,56.9,insufficient_data,3.0,Medium,52.5,3.12,2.0,Medium,58.2,3.41,1.0,Medium,58.4,3.42
+C0611,39.1,assessed,1.0,Low,42.9,2.65,3.0,Low,32.1,2.11,2.0,Low,35.2,2.26
+C0612,72.5,insufficient_data,3.0,Medium,64.0,3.7,2.0,Medium,69.7,3.98,1.0,Medium,78.1,4.4
+C0613,70.7,insufficient_data,2.0,High,82.3,4.87,1.0,High,85.6,4.78,3.0,Medium,64.9,3.24
+C0614,75.7,insufficient_data,1.0,High,92.7,4.89,2.0,High,91.0,5.0,3.0,Medium,67.1,3.6
+C0615,52.9,insufficient_data,2.0,High,96.4,4.82,1.0,High,103.7,5.0,3.0,Low,13.3,1.16
+C0616,52.3,insufficient_data,2.0,High,91.1,4.8,1.0,High,99.4,5.0,3.0,Low,14.4,1.22
+C0617,9.6,not_applicable,1.0,Low,10.1,1.01,,Not assessed,,,2.0,Low,9.1,1.0
+C0618,20.6,not_applicable,2.0,Low,16.2,1.31,,Not assessed,,,1.0,Low,25.0,1.75
+C0619,73.0,insufficient_data,2.0,High,95.1,5.0,1.0,High,96.0,5.0,3.0,Medium,60.4,3.27
+C0620,50.7,insufficient_data,1.0,Medium,79.9,4.36,2.0,Medium,69.2,3.71,3.0,Low,30.8,2.04
+C0621,51.4,insufficient_data,3.0,Low,44.8,2.74,1.0,Medium,57.7,3.38,2.0,Medium,51.6,3.08
+C0622,74.4,insufficient_data,3.0,Low,49.7,3.23,2.0,Medium,79.9,4.31,1.0,High,83.4,4.67
+C0623,46.4,not_applicable,2.0,Low,24.7,1.73,,Not assessed,,,1.0,Medium,68.2,3.91
+C0624,27.2,insufficient_data,1.0,Low,43.9,2.69,2.0,Low,28.7,1.93,3.0,Low,18.0,1.4
+C0625,91.3,insufficient_data,3.0,High,85.1,5.0,2.0,High,92.5,4.87,1.0,High,98.7,5.0
+C0626,60.5,insufficient_data,2.0,High,88.3,4.67,1.0,High,90.6,4.78,3.0,Low,36.6,2.33
+C0627,76.2,insufficient_data,2.0,Medium,73.0,4.15,3.0,Medium,70.8,4.04,1.0,High,80.5,4.52
+C0628,74.4,insufficient_data,1.0,High,90.0,4.5,2.0,High,89.3,4.71,3.0,Medium,71.7,3.83
+C0629,76.7,insufficient_data,2.0,Medium,76.4,4.07,3.0,Medium,71.0,3.55,1.0,High,87.1,4.86
+C0632,57.2,not_applicable,2.0,Low,41.8,2.59,,Not assessed,,,1.0,Medium,72.7,4.14
+C0633,57.6,insufficient_data,2.0,High,95.6,5.0,1.0,High,99.1,5.0,3.0,Low,20.4,1.52
+C0634,80.9,insufficient_data,2.0,High,89.5,4.98,1.0,High,89.9,4.99,3.0,Medium,77.0,4.1
+C0635,93.2,insufficient_data,3.0,High,85.6,5.0,2.0,High,87.8,4.64,1.0,High,104.6,5.0
+C0636,83.0,insufficient_data,2.0,High,88.3,4.67,1.0,High,94.8,4.74,3.0,High,87.0,4.6
+C0637,61.4,not_applicable,1.0,Medium,66.4,3.57,,Not assessed,,,2.0,Medium,61.4,3.57
+C0638,45.4,insufficient_data,3.0,Low,12.7,1.13,2.0,Low,30.0,2.0,1.0,Medium,78.1,4.4
+C0639,50.0,insufficient_data,,Not applicable,,4.94,,Not applicable,,,,Not applicable,,1.06
+C0640,21.4,not_applicable,2.0,Low,14.3,1.21,,Not assessed,,,1.0,Low,28.6,1.93
+C0641,59.1,insufficient_data,3.0,Low,3.5,1.0,2.0,Low,46.4,2.82,1.0,High,93.2,5.0
+C0642,17.7,insufficient_data,3.0,Low,5.5,1.0,2.0,Low,10.9,1.04,1.0,Low,27.3,1.86
+C0644,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0645,73.3,insufficient_data,2.0,Medium,79.9,4.28,3.0,Low,17.8,1.39,1.0,High,100.0,5.0
+C0646,72.9,insufficient_data,3.0,Medium,51.5,3.33,2.0,Medium,72.4,3.87,1.0,High,88.8,4.69
+C0647,26.5,insufficient_data,1.0,Medium,60.8,3.29,3.0,Low,14.2,1.21,2.0,Low,18.0,1.4
+C0648,22.8,insufficient_data,1.0,Low,42.6,2.63,2.0,Low,26.0,1.8,3.0,Low,11.2,1.06
+C0649,24.3,insufficient_data,1.0,Low,45.1,2.76,2.0,Low,28.7,1.93,3.0,Low,11.8,1.09
+C0650,38.0,insufficient_data,1.0,Medium,74.0,3.7,2.0,Medium,56.7,3.08,3.0,Low,18.0,1.4
+C0651,79.1,insufficient_data,2.0,High,94.5,4.98,1.0,High,95.7,5.0,3.0,Medium,65.6,3.78
+C0652,22.9,insufficient_data,1.0,Medium,62.9,3.65,2.0,Low,14.6,1.23,3.0,Low,7.0,1.0
+C0653,86.7,insufficient_data,3.0,High,85.6,5.0,2.0,High,86.1,4.55,1.0,High,92.5,4.87
+C0654,38.5,insufficient_data,1.0,Medium,79.9,4.35,2.0,Low,47.4,3.12,3.0,Low,12.3,1.12
+C0655,53.5,insufficient_data,1.0,Medium,74.0,3.95,2.0,Medium,56.0,3.3,3.0,Low,44.6,2.73
+C0656,29.7,assessed,1.0,Medium,58.5,3.43,2.0,Medium,53.6,3.18,3.0,Low,0.9,1.0
+C0658,68.6,insufficient_data,2.0,Medium,77.4,4.37,1.0,Medium,79.9,4.35,3.0,Medium,60.0,3.5
+C0659,45.6,insufficient_data,1.0,Medium,52.5,3.12,2.0,Medium,50.4,3.02,3.0,Low,39.8,2.49
+C0661,91.7,insufficient_data,3.0,High,95.1,5.0,2.0,High,101.0,5.0,1.0,High,102.8,5.0
+C0662,60.8,insufficient_data,1.0,Medium,66.7,3.58,3.0,Medium,50.6,3.03,2.0,Medium,65.6,3.78
+C0663,72.2,insufficient_data,2.0,Medium,67.6,3.63,3.0,Medium,63.6,3.43,1.0,High,83.8,4.69
+C0664,78.1,insufficient_data,2.0,High,91.3,4.56,1.0,High,92.1,4.85,3.0,Medium,77.0,4.1
+C0665,66.0,insufficient_data,3.0,Low,40.7,2.54,2.0,Low,47.8,2.89,1.0,High,87.8,4.89
+C0666,30.5,insufficient_data,2.0,Low,11.2,1.06,3.0,Low,6.9,1.0,1.0,Medium,51.9,3.1
+C0667,53.9,insufficient_data,2.0,Medium,50.2,3.26,1.0,Medium,63.7,3.68,3.0,Low,48.4,2.92
+C0668,21.7,insufficient_data,1.0,Low,40.0,2.5,2.0,Low,24.5,1.73,3.0,Low,11.2,1.06
+C0669,58.8,insufficient_data,2.0,Medium,50.5,3.02,3.0,Low,40.8,2.54,1.0,Medium,72.0,4.1
+C0670,91.0,insufficient_data,3.0,High,81.1,4.8,2.0,High,86.1,4.55,1.0,High,103.5,5.0
+C0671,58.5,insufficient_data,2.0,Medium,53.4,3.17,3.0,Low,45.9,2.79,1.0,Medium,67.4,3.87
+C0672,75.6,insufficient_data,3.0,Medium,73.0,4.15,1.0,Medium,79.5,4.23,2.0,Medium,77.3,4.37
+C0673,56.8,insufficient_data,3.0,Low,44.8,2.74,2.0,Low,48.1,2.91,1.0,Medium,67.2,3.86
+C0674,38.5,assessed,1.0,Low,49.9,3.0,2.0,Low,41.2,2.56,3.0,Low,27.1,1.85
+C0675,52.7,not_applicable,2.0,Low,44.8,2.74,,Not assessed,,,1.0,Medium,60.7,3.54
+C0676,93.9,not_applicable,1.0,High,91.4,5.0,,Not assessed,,,2.0,Medium,79.9,5.0
+C0677,31.3,not_applicable,2.0,Low,30.5,2.02,,Not assessed,,,1.0,Low,32.1,2.11
+C0678,39.6,not_applicable,1.0,Low,40.0,2.5,,Not assessed,,,2.0,Low,39.3,2.46
+C0679,2.1,not_applicable,2.0,Low,0.0,1.0,,Not assessed,,,1.0,Low,4.2,1.0
+C0680,77.0,not_applicable,2.0,Medium,64.8,3.74,,Not assessed,,,1.0,Medium,79.9,4.96
+C0681,45.6,not_applicable,2.0,Low,30.5,2.02,,Not assessed,,,1.0,Medium,60.7,3.54
+C0682,65.7,not_applicable,2.0,Medium,60.0,3.5,,Not assessed,,,1.0,Medium,71.4,4.07
+C0683,64.3,insufficient_data,1.0,Medium,74.0,3.95,3.0,Medium,61.4,3.57,2.0,Medium,63.4,3.67
+C0684,86.1,assessed,3.0,Medium,71.1,4.31,2.0,Medium,79.9,4.31,1.0,High,95.9,5.0
+C0685,12.0,assessed,3.0,Low,11.4,1.07,1.0,Low,17.1,1.36,2.0,Low,12.7,1.14
+C0686,52.3,insufficient_data,1.0,Medium,62.6,3.63,2.0,Medium,59.5,3.48,3.0,Low,42.0,2.6
+C0688,43.0,not_applicable,2.0,Low,24.7,1.73,,Not assessed,,,1.0,Medium,61.4,3.57
+C0689,92.3,insufficient_data,3.0,High,80.9,4.79,2.0,High,88.5,4.68,1.0,High,105.0,5.0
+C0690,82.9,insufficient_data,3.0,Medium,75.0,4.5,2.0,High,85.0,4.5,1.0,High,90.8,4.79
+C0694,75.7,insufficient_data,1.0,High,85.0,4.5,2.0,High,80.0,4.5,3.0,Medium,76.5,4.07
+C0695,32.8,not_applicable,2.0,Low,24.7,1.73,,Not assessed,,,1.0,Low,40.9,2.55
+C0696,31.0,not_applicable,2.0,Low,27.8,1.89,,Not assessed,,,1.0,Low,34.1,2.2
+C0697,33.1,insufficient_data,1.0,Medium,75.5,3.78,3.0,Low,21.5,1.58,2.0,Low,22.7,1.63
+C0698,65.9,assessed,1.0,High,90.6,5.0,2.0,High,90.4,5.0,3.0,Low,38.9,2.44
+C0699,90.0,insufficient_data,,Not applicable,,4.5,,Not applicable,,4.5,,Not applicable,,5.0
+C0700,63.2,insufficient_data,2.0,Medium,76.7,4.33,1.0,Medium,79.9,4.31,3.0,Low,49.9,3.0
+C0701,11.3,insufficient_data,3.0,Low,1.5,1.0,2.0,Low,6.4,1.0,1.0,Low,18.6,1.43
+C0702,65.4,insufficient_data,3.0,Low,44.8,2.74,2.0,Medium,51.5,3.07,1.0,High,82.7,4.63
+C0703,51.1,insufficient_data,1.0,Medium,57.9,3.65,2.0,Medium,53.6,3.43,3.0,Low,41.4,2.57
+C0704,70.0,insufficient_data,2.0,High,92.7,4.89,1.0,High,98.5,5.0,3.0,Low,47.0,2.85
+C0705,54.3,insufficient_data,2.0,High,96.1,4.8,1.0,High,99.8,5.0,3.0,Low,18.2,1.41
+C0706,44.8,assessed,1.0,High,87.3,4.87,2.0,Medium,79.9,4.5,3.0,Low,2.2,1.0
+C0707,83.6,insufficient_data,1.0,High,88.8,4.94,2.0,High,88.2,4.91,3.0,Medium,79.9,4.43
+C0708,94.7,insufficient_data,3.0,High,93.2,5.0,2.0,High,98.1,5.0,1.0,High,101.3,5.0
+C0709,47.6,not_applicable,2.0,Low,31.6,2.08,,Not assessed,,,1.0,Medium,58.6,3.68
+C0710,98.2,insufficient_data,3.0,High,100.0,5.0,2.0,High,102.9,5.0,1.0,High,105.0,5.0
+C0711,38.0,insufficient_data,1.0,Medium,75.6,4.03,2.0,Medium,55.5,3.52,3.0,Low,10.5,1.02
+C0712,40.3,not_applicable,2.0,Low,21.5,1.58,,Not assessed,,,1.0,Medium,59.1,3.45
+C0713,34.1,not_applicable,2.0,Low,22.8,1.64,,Not assessed,,,1.0,Low,45.5,2.77
+C0715,74.8,insufficient_data,2.0,Medium,63.5,3.43,3.0,Low,48.5,2.93,1.0,High,101.1,5.0
+C0716,69.4,not_applicable,2.0,Medium,63.8,3.69,,Not assessed,,,1.0,Medium,75.0,4.25
+C0717,45.0,insufficient_data,1.0,Medium,70.5,3.78,2.0,Medium,51.5,3.07,3.0,Low,31.5,2.07
+C0718,74.3,insufficient_data,3.0,Medium,71.0,4.3,1.0,Medium,76.0,4.3,2.0,Medium,72.6,4.13
+C0720,49.0,insufficient_data,,Not applicable,,5.0,,Not applicable,,4.5,,Not applicable,,1.0
+C0721,69.8,insufficient_data,3.0,Medium,64.0,3.7,2.0,Medium,67.2,3.61,1.0,Medium,76.4,4.32
+C0722,47.1,insufficient_data,2.0,High,85.0,4.5,1.0,High,88.8,4.94,3.0,Low,9.8,1.0
+C0723,7.1,insufficient_data,1.0,Low,9.0,1.0,3.0,Low,5.8,1.0,2.0,Low,6.8,1.0
+C0724,73.5,insufficient_data,2.0,Medium,57.5,3.12,3.0,Low,46.8,2.84,1.0,High,97.4,5.0
+C0725,20.3,insufficient_data,1.0,Medium,78.4,3.92,3.0,Low,0.6,1.0,2.0,Low,6.1,1.0
+C0726,43.9,assessed,1.0,High,87.3,4.87,2.0,Medium,79.9,4.5,3.0,Low,0.6,1.0
+C0727,73.3,insufficient_data,1.0,Medium,79.9,4.33,2.0,Medium,78.8,4.19,3.0,Medium,71.3,4.06
+C0728,79.8,insufficient_data,1.0,High,91.9,5.0,2.0,High,91.6,5.0,3.0,Medium,72.8,3.89
+C0729,38.0,insufficient_data,1.0,Low,49.4,2.97,2.0,Low,40.4,2.52,3.0,Low,31.1,2.06
+C0730,60.3,insufficient_data,2.0,High,84.0,4.7,1.0,High,84.3,4.71,3.0,Low,36.5,2.32
+C0731,55.0,insufficient_data,2.0,Medium,64.2,3.96,1.0,Medium,71.2,4.06,3.0,Low,39.8,2.49
+C0732,23.6,insufficient_data,1.0,Medium,62.4,3.37,3.0,Low,0.9,1.0,2.0,Low,18.0,1.4
+C0733,37.6,insufficient_data,1.0,Medium,79.7,4.23,2.0,Low,33.1,2.16,3.0,Low,21.4,1.57
+C0734,72.5,insufficient_data,2.0,Medium,79.9,4.28,3.0,Low,31.8,2.09,1.0,High,91.3,5.0
+C0735,88.3,insufficient_data,,Not applicable,,4.35,,Not applicable,,4.31,,Not applicable,,5.0
+C0736,83.4,insufficient_data,1.0,High,96.4,5.0,2.0,High,94.4,5.0,3.0,Medium,78.8,4.19
+C0738,20.4,insufficient_data,1.0,Low,42.0,2.6,3.0,Low,5.4,1.0,2.0,Low,17.1,1.36
+C0739,88.9,insufficient_data,,Not applicable,,4.38,,Not applicable,,4.4,,Not applicable,,5.0
+C0740,72.4,insufficient_data,1.0,Medium,75.8,4.29,2.0,Medium,75.3,4.26,3.0,Medium,69.2,3.96
+C0741,48.2,insufficient_data,2.0,High,89.6,4.73,1.0,High,91.4,5.0,3.0,Low,8.5,1.0
+C0742,19.9,insufficient_data,1.0,Low,25.0,1.75,2.0,Low,22.1,1.6,3.0,Low,16.2,1.31
+C0743,30.7,insufficient_data,1.0,Low,42.9,2.65,2.0,Low,29.4,1.97,3.0,Low,25.2,1.76
+C0744,8.7,not_applicable,2.0,Low,3.8,1.0,,Not assessed,,,1.0,Low,13.6,1.18
+C0745,52.5,insufficient_data,3.0,Low,17.6,1.38,2.0,Low,28.7,1.93,1.0,High,82.0,4.6
+C0746,59.1,insufficient_data,1.0,High,96.9,5.0,2.0,High,93.3,5.0,3.0,Low,25.6,1.78
+C0747,85.3,insufficient_data,3.0,High,80.0,4.5,2.0,High,85.0,4.5,1.0,High,95.6,5.0
+C0748,62.3,insufficient_data,1.0,High,102.4,5.0,2.0,High,97.0,5.0,3.0,Low,27.4,1.87
+C0749,56.9,insufficient_data,2.0,High,80.0,4.5,1.0,High,81.5,4.57,3.0,Low,33.1,2.16
+C0750,95.7,insufficient_data,3.0,High,92.5,5.0,2.0,High,98.3,5.0,1.0,High,103.5,5.0
+C0752,39.6,insufficient_data,1.0,Low,49.7,2.99,2.0,Low,44.4,2.72,3.0,Low,32.2,2.11
+C0753,62.3,insufficient_data,2.0,Medium,59.6,3.48,3.0,Low,47.9,2.9,1.0,Medium,70.7,4.04
+C0754,33.1,insufficient_data,1.0,Medium,78.2,4.16,2.0,Low,27.0,1.85,3.0,Low,16.2,1.31
+C0755,67.7,insufficient_data,1.0,High,91.3,4.56,2.0,High,90.8,4.79,3.0,Medium,56.9,3.1
+C0756,27.1,insufficient_data,1.0,Medium,73.2,4.16,2.0,Low,20.2,1.51,3.0,Low,7.6,1.0
+C0757,55.6,insufficient_data,2.0,High,87.8,5.0,1.0,High,89.9,4.99,3.0,Low,19.9,1.49
+C0759,65.8,insufficient_data,3.0,Low,40.2,2.51,2.0,Low,44.4,2.72,1.0,High,89.3,4.97
+C0760,77.9,insufficient_data,2.0,High,81.1,4.8,1.0,High,84.3,4.71,3.0,Medium,75.7,4.04
+C0761,71.4,insufficient_data,3.0,Medium,64.6,3.48,2.0,Medium,65.3,3.51,1.0,High,82.9,4.64
+C0762,75.1,assessed,1.0,High,86.1,4.8,2.0,High,80.0,4.5,3.0,Medium,72.2,3.86
+C0763,62.2,insufficient_data,3.0,Medium,52.4,3.37,1.0,Medium,64.0,3.7,2.0,Medium,63.7,3.69
+C0766,92.2,insufficient_data,2.0,High,99.9,5.0,1.0,High,103.9,5.0,3.0,High,97.5,4.87
+C0767,52.5,insufficient_data,2.0,Medium,68.2,4.16,1.0,Medium,75.1,4.25,3.0,Low,30.9,2.05
+C0768,51.7,insufficient_data,2.0,Low,21.8,1.59,3.0,Low,18.0,1.4,1.0,High,83.4,4.67
+C0769,34.9,insufficient_data,1.0,Medium,57.4,3.37,2.0,Low,46.1,2.8,3.0,Low,18.0,1.4
+C0770,66.6,insufficient_data,2.0,High,88.6,5.0,1.0,High,91.4,5.0,3.0,Low,40.7,2.53
+C0771,83.1,insufficient_data,2.0,High,90.6,5.0,1.0,High,91.4,5.0,3.0,Medium,79.9,4.26
+C0772,65.8,insufficient_data,2.0,High,85.3,4.77,1.0,High,86.7,4.84,3.0,Low,45.7,2.78
+C0773,76.0,insufficient_data,1.0,High,101.9,5.0,2.0,High,98.3,5.0,3.0,Medium,64.5,3.47
+C0774,78.9,insufficient_data,3.0,Medium,72.4,4.37,2.0,Medium,79.9,4.4,1.0,High,80.1,4.51
+C0775,85.4,insufficient_data,3.0,Medium,68.0,4.15,2.0,Medium,79.9,4.3,1.0,High,96.3,5.0
+C0776,83.1,insufficient_data,3.0,Medium,61.1,3.8,2.0,Medium,74.1,3.96,1.0,High,98.5,5.0
+C0777,83.2,insufficient_data,1.0,High,99.7,4.99,2.0,High,97.5,5.0,3.0,Medium,79.9,4.27
+C0778,82.1,insufficient_data,3.0,High,80.0,4.5,2.0,High,85.0,4.5,1.0,High,89.2,4.71
+C0780,55.2,insufficient_data,1.0,Medium,70.1,3.76,2.0,Medium,63.6,3.43,3.0,Low,48.6,2.93
+C0781,1.5,not_applicable,2.0,Low,0.6,1.0,,Not assessed,,,1.0,Low,2.3,1.0
+C0782,21.5,not_applicable,2.0,Low,18.1,1.4,,Not assessed,,,1.0,Low,25.0,1.75
+C0785,65.5,insufficient_data,2.0,High,96.2,5.0,1.0,High,96.4,5.0,3.0,Low,37.2,2.36
+C0786,32.5,insufficient_data,1.0,Medium,55.6,3.53,2.0,Low,45.9,3.05,3.0,Low,9.2,1.0
+C0787,78.5,insufficient_data,2.0,Medium,78.9,4.69,1.0,High,82.6,4.63,3.0,Medium,78.8,4.19
+C0788,70.1,insufficient_data,2.0,High,92.7,4.89,1.0,High,93.8,4.94,3.0,Medium,56.9,3.1
+C0789,31.7,not_applicable,2.0,Low,20.3,1.51,,Not assessed,,,1.0,Low,43.2,2.66
+C0790,44.2,not_applicable,2.0,Low,31.6,2.08,,Not assessed,,,1.0,Medium,56.8,3.34
+C0791,51.0,insufficient_data,2.0,High,85.9,4.55,1.0,High,98.3,5.0,3.0,Low,14.9,1.25
+C0792,18.6,insufficient_data,3.0,Low,2.6,1.0,2.0,Low,10.5,1.02,1.0,Low,30.8,2.04
+C0793,73.2,insufficient_data,3.0,Low,42.9,2.65,2.0,Medium,79.9,4.29,1.0,High,87.1,4.86
+C0794,39.3,insufficient_data,2.0,Medium,70.6,4.28,1.0,Medium,76.2,4.31,3.0,Low,2.8,1.0
+C0795,70.3,insufficient_data,2.0,High,84.2,4.71,1.0,High,86.0,4.8,3.0,Medium,60.4,3.27
+C0796,73.7,insufficient_data,2.0,High,86.8,4.84,1.0,High,89.1,4.96,3.0,Medium,69.5,3.47
+C0797,34.0,not_applicable,2.0,Low,31.6,2.08,,Not assessed,,,1.0,Low,36.4,2.32
+C0798,54.3,insufficient_data,1.0,High,98.8,5.0,2.0,High,98.7,5.0,3.0,Low,12.3,1.12
+C0799,82.8,insufficient_data,3.0,High,81.1,4.8,2.0,High,85.0,4.5,1.0,High,87.5,4.63
+C0800,72.4,not_applicable,1.0,Medium,78.3,4.17,,Not assessed,,,2.0,Medium,76.4,4.07
+C0801,83.1,insufficient_data,3.0,Medium,76.5,4.57,2.0,High,85.0,4.5,1.0,High,90.5,4.77

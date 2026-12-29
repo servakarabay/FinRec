@@ -1,0 +1,202 @@
+{
+  "mode": "existing_company",
+  "scoring_version": "v2.0",
+  "company_id": "C0022",
+  "company_name": "AKBANK T.A.Ş.",
+  "fiscal_year": 2025,
+  "peer_class": "bank",
+  "headline": "AKBANK T.A.Ş.: Reduce Debt (Medium); Improve Asset Efficiency (Medium).",
+  "financial_profile": {
+    "debt_to_equity": 9.755823,
+    "net_profit_margin": null,
+    "roa": 0.01716,
+    "asset_turnover": null,
+    "equity": 310158190.0,
+    "total_liabilities": 3025848318.0,
+    "total_assets": 3336006508.0,
+    "revenue": null,
+    "net_income": 57247061.0,
+    "negative_equity": false,
+    "monetary_units": "thousand TL"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 71.4,
+      "level": "Moderate"
+    },
+    "profitability": {
+      "score": null,
+      "level": "Insufficient information"
+    },
+    "asset_return": {
+      "score": 59.0,
+      "level": "Moderate"
+    },
+    "composite": {
+      "score": 65.2,
+      "level": "Moderate"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 1,
+      "priority_level": "Medium",
+      "priority_score": 71.4,
+      "urgency": "Planned review",
+      "vulnerability_score": 71.4,
+      "vulnerability_level": "Moderate",
+      "suitability_rating": 4.07,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": null,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Debt-to-Equity is 9.76 against a reference median of 7.09; it is higher (more adverse) than about 71% of 28 bank / asset-management peers.",
+        "Previous year: 9.47, so the ratio is worse this year.",
+        "Priority is capped at Medium: funding liabilities are part of the business model of financial institutions."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S2.bank_capital",
+          "title": "Regulatory capital review",
+          "detail": "Assess leverage with capital-adequacy and funding-mix data; D/E alone is not decision-useful for financial institutions."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 2,
+      "priority_level": "Medium",
+      "priority_score": 59.0,
+      "urgency": "Planned review",
+      "vulnerability_score": 59.0,
+      "vulnerability_level": "Moderate",
+      "suitability_rating": 3.45,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.46,
+      "priority_adjustments": [],
+      "reasoning": [
+        "ROA is 1.7% against a reference median of 2.5%; it is lower (more adverse) than about 59% of 105 bank / asset-management peers.",
+        "Previous year: 1.7%, so the ratio is better this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Low band",
+        "threshold_ratio": 0.0252,
+        "message": "ROA of 2.5% is the edge of the Low band; at constant total assets this equals 26,746,517 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S4.asset_review",
+          "title": "Low-return asset review",
+          "detail": "Rank asset groups by return and flag idle or non-core items."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": null,
+      "priority_level": "Not assessed",
+      "priority_score": null,
+      "urgency": "Not assessed",
+      "vulnerability_score": null,
+      "vulnerability_level": "Insufficient information",
+      "suitability_rating": null,
+      "suitability_basis": "not_available",
+      "model_predicted_suitability": null,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is not available or not interpretable; no rating is given."
+      ],
+      "gap_to_next_band": null,
+      "actions": []
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0681",
+      "company_name": "TÜRKİYE İHRACAT KREDİ BANKASI A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 9.0,
+      "debt_to_equity": 13.3252,
+      "net_profit_margin": null,
+      "roa": 0.0185,
+      "original_ratings": {
+        "S2": null,
+        "S3": null,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0139",
+      "company_name": "BURGAN BANK A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 9.18,
+      "debt_to_equity": 11.147,
+      "net_profit_margin": null,
+      "roa": 0.0285,
+      "original_ratings": {
+        "S2": null,
+        "S3": null,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0682",
+      "company_name": "TÜRKİYE İŞ BANKASI A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 10.51,
+      "debt_to_equity": 8.7402,
+      "net_profit_margin": null,
+      "roa": 0.0292,
+      "original_ratings": {
+        "S2": null,
+        "S3": null,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0677",
+      "company_name": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 11.74,
+      "debt_to_equity": 11.4693,
+      "net_profit_margin": null,
+      "roa": 0.0298,
+      "original_ratings": {
+        "S2": null,
+        "S3": null,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0564",
+      "company_name": "QNB FİNANSBANK A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 13.37,
+      "debt_to_equity": 11.5366,
+      "net_profit_margin": null,
+      "roa": 0.0324,
+      "original_ratings": {
+        "S2": null,
+        "S3": null,
+        "S4": 4.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Source revenue cell holds a footnote number, not an amount; net profit margin was discarded.",
+    "D/E was recovered from net income, ROA and equity because source liabilities were footnote numbers.",
+    "Insufficient information for profitability vulnerability.",
+    "Small reference group for debt_to_equity (n=28); the percentile is imprecise."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

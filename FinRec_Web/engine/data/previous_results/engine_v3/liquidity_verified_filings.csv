@@ -1,0 +1,30 @@
+﻿user_id,company_name,revenue_status,liquidity_level,current_ratio,quick_ratio,cash_ratio,working_capital,operating_cash_flow_to_short_term_liabilities,dso,dio,dpo,cash_conversion_cycle
+C0063_2023,ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.,revenue_verified,Moderate,1.10613,0.772585,0.109131,1.04998e+06,-0.029202,75.7511,44.4739,79.2597,40.9653
+C0063_2024,ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.,revenue_verified,Moderate,1.01962,0.822346,0.089716,197390,0.179758,75.4412,23.1782,57.5677,41.0517
+C0684_2023,TİRYAKİ AGRO GIDA SANAYİ VE TİCARET A.Ş.,revenue_verified,Moderate,1.20347,0.751266,0.187591,6.35929e+06,0.186038,61.6483,87.7555,54.6883,94.7155
+C0684_2024,TİRYAKİ AGRO GIDA SANAYİ VE TİCARET A.Ş.,revenue_verified,Moderate,1.07841,0.603126,0.135873,2.77794e+06,0.316264,40.8806,77.2541,54.9495,63.1852
+C0684_2025,TİRYAKİ AGRO GIDA SANAYİ VE TİCARET A.Ş.,revenue_verified,Moderate,1.1163,0.693683,0.090298,6.586e+06,-0.070256,66.0449,85.2071,67.7664,83.4855
+C0512_2023,OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.,revenue_verified_finance_sector_turnover,Low,1.64618,,0.970441,944609,0.602178,19.0037,,19.6961,
+C0512_2024,OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.,revenue_verified_finance_sector_turnover,Low,1.87855,,0.778624,1.47469e+06,0.949598,33.9157,,49.8415,
+C0698_2023,VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.,revenue_verified_finance_sector_turnover,Low,101.776,,6.10277,44602,-41.2312,,,0.124219,
+C0698_2024,VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.,revenue_verified_finance_sector_turnover,Low,37.0332,,9.26851,55475.7,3.21723,6.62231,,0.282598,
+C0698_2025,VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.,revenue_verified_finance_sector_turnover,Low,3.16717,,0.491432,54797.4,-0.047683,64.1138,,59.4605,
+C0762_2023,ÜNLÜ YATIRIM HOLDİNG A.Ş.,revenue_verified_finance_sector_turnover,Low,2.02556,,0.83127,1.07171e+06,0.571432,8.01597,,0.533406,
+C0762_2024,ÜNLÜ YATIRIM HOLDİNG A.Ş.,revenue_verified_finance_sector_turnover,Low,1.92047,,0.571725,1.29658e+06,-0.444984,4.25081,,1.48825,
+C0762_2025,ÜNLÜ YATIRIM HOLDİNG A.Ş.,revenue_verified_finance_sector_turnover,Moderate,1.38268,,0.418468,888969,-0.084615,8.29517,,1.36137,
+C0160_2024,CASA EMTİA PETROL KİMYEVİ VE TÜREVLERİ SANAYİ TİCARET A.Ş.,no_current_period_revenue_in_filing,Moderate,1.24417,,9.8e-05,4337.35,-0.260259,,,,
+C0336_2023,HEDEF VARLIK KİRALAMA A.Ş.,no_current_period_revenue_in_filing,Low,78.3015,,63.6398,285.861,,,,,
+C0348_2025,ICU GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,no_current_period_revenue_in_filing,High,0.382082,,0.213577,-46662.4,-0.015964,,,,
+C0384_2023,KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,no_current_period_revenue_in_filing,Low,3.27035,,0.23532,1.03127e+06,1.50858,,,,
+C0443_2025,MARMARA HOLDİNG A.Ş.,no_current_period_revenue_in_filing,High,0.327628,,0.302407,-7702.49,0.300312,,,,
+C0611_2025,SUR TATİL EVLERİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,no_current_period_revenue_in_filing,Low,21.0914,14.2452,0.359311,2.21769e+06,-6.37347,,,,
+C0656_2025,TURCAS HOLDİNG A.Ş.,no_current_period_revenue_in_filing,Low,25.1432,,18.0366,1.13106e+06,-9.43942,,,,
+C0657_2024,TURCAS PETROL A.Ş.,no_current_period_revenue_in_filing,Low,13.9496,,6.97554,501700,-0.67611,,,,
+C0674_2023,TÜRKER PROJE GAYRİMENKUL VE YATIRIM GELİŞTİRME A.Ş.,no_current_period_revenue_in_filing,Low,24.3878,,22.433,9831.08,-65.6956,,,,
+C0674_2024,TÜRKER PROJE GAYRİMENKUL VE YATIRIM GELİŞTİRME A.Ş.,no_current_period_revenue_in_filing,Low,12.6088,,8.60342,3581.73,-39.5846,,,,
+C0674_2025,TÜRKER PROJE GAYRİMENKUL VE YATIRIM GELİŞTİRME A.Ş.,no_current_period_revenue_in_filing,Low,31.0448,,28.0383,26769,-20.4148,,,,
+C0685_2025,UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.,no_current_period_revenue_in_filing,Low,102.457,,0.003229,121048,-81.0123,,,,
+C0686_2023,ULAŞLAR TURİZM ENERJİ TARIM GIDA VE İNŞAAT YATIRIMLARI A.Ş.,no_current_period_revenue_in_filing,Moderate,1.09468,,0.102481,21274.1,0.07345,,,,
+C0704_2023,VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,no_current_period_revenue_in_filing,Low,14.3318,11.2827,3.48439,1.20484e+06,-6.24213,,,,
+C0706_2025,VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,no_current_period_revenue_in_filing,Low,136.627,,0.009118,4.5889e+06,-0.322193,,,,
+C0726_2025,YEŞİL YATIRIM HOLDİNG A.Ş.,no_current_period_revenue_in_filing,Low,106.295,,0.006596,454099,10.0722,,,,

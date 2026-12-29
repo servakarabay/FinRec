@@ -1,0 +1,40 @@
+{
+  "mode": "history_only_outlook",
+  "scoring_version": "v2.0",
+  "company_id": "C0319",
+  "company_name": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+  "fiscal_year": 2026,
+  "based_on_fiscal_year": 2025,
+  "headline": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.: outlook for 2026 from 2025 ratios; replace it when 2026 statements are available.",
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 1,
+      "forecast_suitability": 4.54,
+      "priority_level": "Medium (provisional)",
+      "last_known_vulnerability": "High"
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 2,
+      "forecast_suitability": 3.33,
+      "priority_level": "Low (provisional)",
+      "last_known_vulnerability": "Low"
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 3,
+      "forecast_suitability": 3.09,
+      "priority_level": "Low (provisional)",
+      "last_known_vulnerability": "Low"
+    }
+  ],
+  "data_quality_warnings": [
+    "Forecast, not an assessment: current-year statements were not available.",
+    "Priority is provisional and never High without current statements."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

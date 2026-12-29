@@ -1,0 +1,262 @@
+{
+  "mode": "existing_company",
+  "scoring_version": "v2.0",
+  "company_id": "C0156",
+  "company_name": "BİRLİK MENSUCAT TİCARET VE SANAYİ İŞLETMESİ A.Ş.",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "BİRLİK MENSUCAT TİCARET VE SANAYİ İŞLETMESİ A.Ş.: Reduce Debt (High); Improve Profitability (High); Improve Asset Efficiency (High).",
+  "financial_profile": {
+    "debt_to_equity": null,
+    "net_profit_margin": -0.174221,
+    "roa": -0.294469,
+    "asset_turnover": 1.6902,
+    "equity": -13285.297,
+    "total_liabilities": 131747.939,
+    "total_assets": 118462.642,
+    "revenue": 200225.505,
+    "net_income": -34883.518,
+    "negative_equity": true,
+    "monetary_units": "thousand TL"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 100.0,
+      "level": "High"
+    },
+    "profitability": {
+      "score": 91.6,
+      "level": "High"
+    },
+    "asset_return": {
+      "score": 97.4,
+      "level": "High"
+    },
+    "composite": {
+      "score": 97.3,
+      "level": "High"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 1,
+      "priority_level": "High",
+      "priority_score": 105.0,
+      "urgency": "Immediate review",
+      "vulnerability_score": 100.0,
+      "vulnerability_level": "High",
+      "suitability_rating": 5.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 5.0,
+      "priority_adjustments": [
+        {
+          "reason": "net loss erodes equity",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "Total equity is zero or negative, so D/E is undefined. This is treated as the most adverse leverage state, never as low leverage.",
+        "A net loss in the same year reduces equity and pushes leverage up further."
+      ],
+      "gap_to_next_band": {
+        "target": "equity above zero",
+        "message": "Equity must rise by 13,285 just to reach zero."
+      },
+      "actions": [
+        {
+          "action_id": "S2.capital_restoration",
+          "title": "Equity restoration assessment",
+          "detail": "Quantify the equity shortfall and obtain a legal assessment of the capital-loss provisions (Turkish Commercial Code, Art. 376)."
+        },
+        {
+          "action_id": "S2.financing_cost",
+          "title": "Financing cost assessment",
+          "detail": "The company is loss-making and highly levered: isolate finance expenses to test how much of the loss they explain."
+        },
+        {
+          "action_id": "S2.maturity",
+          "title": "Debt maturity review",
+          "detail": "Short-term items are 99% of total liabilities; map the maturity profile against expected cash inflows."
+        },
+        {
+          "action_id": "S2.fin_debt",
+          "title": "Interest-bearing debt check",
+          "detail": "Interest-bearing debt is 2% of total liabilities; direct the review to payables and other operating liabilities."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 2,
+      "priority_level": "High",
+      "priority_score": 96.6,
+      "urgency": "Immediate review",
+      "vulnerability_score": 91.6,
+      "vulnerability_level": "High",
+      "suitability_rating": 5.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 5.0,
+      "priority_adjustments": [
+        {
+          "reason": "high leverage limits loss absorption",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "Net Profit Margin is -17.4% against a reference median of 7.8%; it is lower (more adverse) than about 92% of 534 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: -11.7%, so the ratio is worse this year.",
+        "Net losses were reported in 6 consecutive available years."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "Net Profit Margin of 0.0% is the edge of the Moderate band; at constant revenue this equals 34,884 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S3.loss_decomposition",
+          "title": "Loss decomposition",
+          "detail": "Separate operating, financing, tax and monetary-position items to locate the source of the loss."
+        },
+        {
+          "action_id": "S3.persistent_loss",
+          "title": "Persistent-loss turnaround review",
+          "detail": "Losses in 6 consecutive reported years: review the viability of loss-making lines."
+        },
+        {
+          "action_id": "S3.pricing",
+          "title": "Revenue and pricing assessment",
+          "detail": "Assets generate sales at or above the peer median but little is retained: test pricing, product mix and discounts."
+        },
+        {
+          "action_id": "S3.cost",
+          "title": "Operating cost analysis",
+          "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 3,
+      "priority_level": "High",
+      "priority_score": 92.4,
+      "urgency": "Near-term review",
+      "vulnerability_score": 97.4,
+      "vulnerability_level": "High",
+      "suitability_rating": 5.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 5.0,
+      "priority_adjustments": [
+        {
+          "reason": "low return is margin-driven, see S3",
+          "points": -5.0
+        }
+      ],
+      "reasoning": [
+        "ROA is -29.4% against a reference median of 6.1%; it is lower (more adverse) than about 97% of 545 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: -17.2%, so the ratio is worse this year.",
+        "DuPont check: asset turnover is 1.69 (peer median 0.67), so the low return is mainly margin-driven."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "ROA of 0.0% is the edge of the Moderate band; at constant total assets this equals 34,884 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S4.margin_first",
+          "title": "Address margin before assets",
+          "detail": "Turnover (1.69) is not the weak link (peer median 0.67); low ROA is margin-driven, so treat this together with S3."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0445",
+      "company_name": "MARSHALL BOYA VE VERNİK SANAYİİ A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 0.75,
+      "debt_to_equity": 113.7105,
+      "net_profit_margin": -0.1281,
+      "roa": -0.118,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0710",
+      "company_name": "VİKİNG KAĞIT VE SELÜLOZ A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 1.23,
+      "debt_to_equity": null,
+      "net_profit_margin": -0.1059,
+      "roa": -0.0849,
+      "original_ratings": {
+        "S2": null,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0159",
+      "company_name": "CARREFOURSA CARREFOUR SABANCI TİCARET MERKEZİ A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 1.48,
+      "debt_to_equity": null,
+      "net_profit_margin": -0.046,
+      "roa": -0.0875,
+      "original_ratings": {
+        "S2": null,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0787",
+      "company_name": "İZMİR DEMİR ÇELİK SANAYİ A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 1.54,
+      "debt_to_equity": 9.4522,
+      "net_profit_margin": -0.0887,
+      "roa": -0.1001,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0491",
+      "company_name": "NETAŞ TELEKOMÜNİKASYON A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 1.97,
+      "debt_to_equity": 102.5613,
+      "net_profit_margin": -0.292,
+      "roa": -0.1828,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Zero or negative equity: D/E is undefined and leverage vulnerability is set to High by rule.",
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

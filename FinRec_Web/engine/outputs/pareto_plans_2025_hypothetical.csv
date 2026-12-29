@@ -1,0 +1,592 @@
+﻿company_id,company_name,sector_group,composite_before,level_before,moderate_target,low_target,pareto_plans,balanced_equity_injection,balanced_asset_sale_repayment,balanced_margin_improvement_points,balanced_composite_score,balanced_composite_level
+C0002,A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",76.6149,High,reachable,reachable,195,225233,303086,1.66667,64.5016,Moderate
+C0004,A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,46.1626,Low,already reached,already reached,29,1.35321e+06,1.8204e+06,0,34.7003,Low
+C0005,A1 YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.,Electricity and gas,38.4745,Low,already reached,already reached,19,49152.1,423934,0,32.8583,Low
+C0006,ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",69.9467,Moderate,already reached,reachable,140,36629.4,94130.6,1.66667,60.1831,Moderate
+C0007,ADEL KALEMCİLİK TİCARET VE SANAYİ A.Ş.,"Paper, wood and other manufacturing",87.5466,High,reachable,not reachable within the limits,206,392135,158817,0,78.1081,High
+C0009,ADESE GAYRİMENKUL YATIRIM A.Ş.,Real estate,33.1067,Low,already reached,already reached,130,0,2.35492e+06,1.66667,27.6735,Low
+C0010,ADRA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,54.421,Moderate,already reached,not reachable within the limits,117,0,1.73936e+06,0,49.9083,Moderate
+C0012,AFYON ÇİMENTO SANAYİ T.A.Ş.,"Cement, ceramics and glass",36.4951,Low,already reached,already reached,16,55273.2,434139,0,33.9631,Low
+C0013,AG ANADOLU GRUBU HOLDİNG A.Ş.,Holdings and investment companies,68.1255,Moderate,already reached,reachable,116,3.65098e+07,6.83225e+07,3.33333,52.6252,Moderate
+C0015,AGROTECH YÜKSEK TEKNOLOJİ VE YATIRIM A.Ş.,"Food, beverage and agriculture",58.224,Moderate,already reached,not reachable within the limits,136,222867,959543,0,51.9618,Moderate
+C0016,AHES GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,13.2181,Low,already reached,already reached,17,63799.7,1.17356e+06,0,7.87876,Low
+C0017,AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş.,Electricity and gas,68.6131,Moderate,already reached,reachable,27,2.78499e+07,2.14356e+07,0,57.7958,Moderate
+C0020,AK YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,79.112,High,reachable,reachable,204,3.12843e+06,4.39051e+06,2.29435,62.019,Moderate
+C0021,AKADEMİ ÇEVRE ENTEGRE ATIK YÖNETİMİ ENDÜSTRİ A.Ş.,,74.9946,High,reachable,reachable,171,276061,473576,2.52969,63.1793,Moderate
+C0024,AKDENİZ YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,53.579,Moderate,already reached,not reachable within the limits,104,0,40031.1,0,50.9083,Moderate
+C0025,AKENERJİ ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,89.6655,High,reachable,not reachable within the limits,186,5.36976e+06,0,0,82.1148,High
+C0026,AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,29.626,Low,already reached,already reached,19,0,3.65329e+06,0,24.5623,Low
+C0027,AKFEN YENİLENEBİLİR ENERJİ A.Ş.,Electricity and gas,36.485,Low,already reached,already reached,15,0,7.55637e+06,0,30.1783,Low
+C0028,AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.,Construction and engineering,54.7692,Moderate,already reached,reachable,168,3.96526e+06,5.81318e+06,0,43.2139,Low
+C0029,AKHAN UN FABRİKASI VE TARIM ÜRÜNLERİ GIDA SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",76.2061,High,reachable,reachable,181,535738,918201,0.77166,66.9385,Moderate
+C0030,AKIN TEKSTİL A.Ş.,"Textiles, apparel and leather",20.3641,Low,already reached,already reached,15,0,1.00725e+06,0,13.5987,Low
+C0031,AKMERKEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,25.9697,Low,already reached,already reached,122,0,1.17741e+06,1.66667,20.1246,Low
+C0032,AKSA AKRİLİK KİMYA SANAYİİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",57.5376,Moderate,already reached,reachable,16,5.22535e+06,6.84735e+06,0,46.3517,Low
+C0033,AKSA ENERJİ ÜRETİM A.Ş.,Electricity and gas,60.2546,Moderate,already reached,reachable,208,9.66894e+06,1.2959e+07,0,48.9762,Low
+C0034,AKSU ENERJİ VE TİCARET A.Ş.,Electricity and gas,61.137,Moderate,already reached,not reachable within the limits,105,7004.13,104065,0,54.8292,Moderate
+C0038,AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",52.8344,Moderate,already reached,reachable,105,569944,3.64395e+06,0.516995,43.9441,Low
+C0039,AKİŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,24.4002,Low,already reached,already reached,119,0,5.4164e+06,1.66667,18.9215,Low
+C0040,ALARKO CARRIER SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",88.727,High,reachable,not reachable within the limits,196,811794,0,1.66667,80.069,High
+C0041,ALARKO GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,69.8016,Moderate,already reached,not reachable within the limits,52,868487,2.42419e+06,0,61.3295,Moderate
+C0042,ALARKO HOLDİNG A.Ş.,Holdings and investment companies,65.9151,Moderate,already reached,not reachable within the limits,127,4.52087e+06,1.25614e+07,0,57.3053,Moderate
+C0044,ALCATEL LUCENT TELETAŞ TELEKOMÜNİKASYON A.Ş.,Technology and defence,67.5712,Moderate,already reached,reachable,139,57595.3,561075,3.33333,54.0911,Moderate
+C0045,ALFA SOLAR ENERJİ SANAYİ VE TİCARET A.Ş.,Electricity and gas,76.5562,High,reachable,reachable,146,330211,1.18962e+06,3.33333,64.0653,Moderate
+C0047,ALKİM ALKALİ KİMYA A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",60.827,Moderate,already reached,reachable,105,0,628208,1.66667,53.9173,Moderate
+C0048,ALKİM KAĞIT SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",65.6945,Moderate,already reached,reachable,135,59200.3,326362,1.16835,57.2176,Moderate
+C0049,ALNUS YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,58.5344,Moderate,already reached,reachable,29,5.41569e+06,552219,0,47.255,Low
+C0050,ALTIN YUNUS ÇEŞME TURİSTİK TESİSLER A.Ş.,"Hotels, restaurants, sports and leisure",54.8638,Moderate,already reached,not reachable within the limits,126,67585.1,614616,0,49.2469,Moderate
+C0051,ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.,Technology and defence,64.7799,Moderate,already reached,reachable,184,456536,966184,3.33333,51.0675,Moderate
+C0052,ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",79.9624,High,reachable,reachable,187,555273,635167,1.33766,69.366,Moderate
+C0054,ALVES KABLO SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",79.245,High,reachable,reachable,206,1.0675e+06,0,0.455858,70.2151,High
+C0056,ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.,"Food, beverage and agriculture",59.7393,Moderate,already reached,reachable,26,1.94574e+07,4.13578e+07,0,50.3025,Moderate
+C0058,ANADOLU ISUZU OTOMOTİV SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",74.5578,High,reachable,not reachable within the limits,199,5.62235e+06,4.38889e+06,0,64.0154,Moderate
+C0060,ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",62.2315,Moderate,already reached,not reachable within the limits,93,15628.8,236295,0,55.9694,Moderate
+C0061,ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.,Construction and engineering,90.8878,High,reachable,not reachable within the limits,177,1.48539e+06,619889,1.66667,84.1149,High
+C0062,ARD GRUP BİLİŞİM TEKNOLOJİLERİ A.Ş.,Technology and defence,49.4355,Low,already reached,already reached,119,341196,851500,1.59799,37.4116,Low
+C0063,ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.,Technology and defence,92.3009,High,reachable,reachable,187,1.01227e+06,305076,5,75.702,High
+C0066,ARF BİO YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.,Electricity and gas,69.0527,Moderate,already reached,not reachable within the limits,120,75443.7,209175,0,60.1205,Moderate
+C0068,ARMADA GIDA TİCARET SANAYİ A.Ş.,"Food, beverage and agriculture",67.9086,Moderate,already reached,reachable,26,1.74806e+06,1.47481e+06,0,55.6183,Moderate
+C0069,ARSAN HOLDİNG A.Ş.,Holdings and investment companies,52.6337,Moderate,already reached,not reachable within the limits,32,82997.4,643276,0,50.0551,Moderate
+C0072,ARTEMİS HALI A.Ş.,"Textiles, apparel and leather",30.7901,Low,already reached,already reached,15,40998.8,301650,0,23.2884,Low
+C0073,ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,97.5722,High,not reachable within the limits,not reachable within the limits,125,0,0,1.66667,97.2501,High
+C0074,ARÇELİK A.Ş.,"Machinery, electrical equipment and vehicles",89.6734,High,reachable,not reachable within the limits,173,9.35253e+07,0,0.945011,83.5543,High
+C0075,ASCE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,30.299,Low,already reached,already reached,19,152010,2.60862e+06,0,24.8676,Low
+C0076,ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.,Technology and defence,47.2854,Low,already reached,already reached,140,2.69702e+07,4.31587e+07,0,35.4097,Low
+C0077,ASTOR ENERJİ A.Ş.,"Machinery, electrical equipment and vehicles",32.7824,Low,already reached,already reached,15,1.74043e+06,5.06844e+06,0,22.7958,Low
+C0078,ATA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,51.9156,Moderate,already reached,not reachable within the limits,124,0,87859.8,0,47.1274,Moderate
+C0079,ATA TURİZM İŞLETMECİLİK TAŞIMACILIK MADENCİLİK KUYUMCULUK SANAYİ VE DIŞ TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",36.7129,Low,already reached,already reached,15,65397.6,402962,0,28.292,Low
+C0081,ATA YATIRIM MENKUL KIYMETLER A.Ş.,Brokerage houses,88.3854,High,reachable,reachable,192,102943,521002,2.86647,67.7014,Moderate
+C0082,ATAKEY PATATES GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",47.6879,Moderate,already reached,reachable,109,47783.7,180599,3.80639,41.1525,Low
+C0083,ATAKULE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,52.6202,Moderate,already reached,not reachable within the limits,110,0,333226,0,50.1799,Moderate
+C0085,ATLANTİS YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,61.5259,Moderate,already reached,not reachable within the limits,105,0,18594.8,1.66667,54.8914,Moderate
+C0086,ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,42.6636,Moderate,already reached,reachable,25,0,0,3.33333,18.3628,Low
+C0088,ATP YAZILIM VE TEKNOLOJİ A.Ş.,Technology and defence,7.59686,Low,already reached,already reached,11,0,365347,0,5.43313,Low
+C0089,AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,28.06,Low,already reached,already reached,18,0,248490,0,23.2262,Low
+C0090,AVRASYA PETROL VE TURİSTİK TESİSLER YATIRIMLAR A.Ş.,"Hotels, restaurants, sports and leisure",23.6328,Low,already reached,already reached,16,0,69016.1,0,20.6869,Low
+C0091,AVRUPA YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,28.2009,Low,already reached,already reached,15,38245.7,226029,0,19.5952,Low
+C0092,AVRUPAKENT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,33.2865,Low,already reached,already reached,123,0,5.09839e+06,1.66667,27.76,Low
+C0094,AYDEM YENİLENEBİLİR ENERJİ A.Ş.,Electricity and gas,75.9502,High,reachable,not reachable within the limits,194,4.7625e+06,6.85442e+06,0,65.1764,Moderate
+C0095,AYEN ENERJİ A.Ş.,Electricity and gas,54.2019,Moderate,already reached,reachable,106,436125,2.68229e+06,1.54359,44.7919,Low
+C0096,AYES ÇELİK HASIR VE ÇİT SANAYİ A.Ş.,Basic metals,46.7799,Low,already reached,already reached,25,408002,575887,0,35.2725,Low
+C0097,AYGAZ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",35.0434,Low,already reached,already reached,18,0,8.2236e+06,0,29.7054,Low
+C0099,AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET A.Ş.,Technology and defence,87.1045,High,reachable,reachable,200,594687,0,3.33333,76.5932,High
+C0100,BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",66.8803,Moderate,already reached,reachable,185,954448,1.36712e+06,0,55.7388,Moderate
+C0101,BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",55.1333,Moderate,already reached,not reachable within the limits,113,0,142545,0,50.5752,Moderate
+C0102,BAK AMBALAJ SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",76.6023,High,reachable,reachable,133,449382,575303,1.05266,65.3642,Moderate
+C0103,BALATACILAR BALATACILIK SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",58.7,Moderate,already reached,not reachable within the limits,19,0,6283.09,0,53.9577,Moderate
+C0104,BALSU GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",84.858,High,reachable,not reachable within the limits,181,5.01333e+06,0,0.742342,77.0635,High
+C0106,BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",18.2911,Low,already reached,already reached,16,0,86121.1,0,15.8066,Low
+C0107,BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.,"Food, beverage and agriculture",82.0972,High,reachable,not reachable within the limits,178,2.82275e+06,2.51847e+06,1.66667,69.1104,Moderate
+C0109,BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",81.8969,High,reachable,not reachable within the limits,197,1.64751e+06,0,0.652772,73.7328,High
+C0110,BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,46.0428,Moderate,already reached,not reachable within the limits,19,4954.69,0,1.66667,45.766,Moderate
+C0111,BATISÖKE SÖKE ÇİMENTO SANAYİİ T.A.Ş.,"Cement, ceramics and glass",55.6069,Moderate,already reached,reachable,105,0,1.70002e+06,2.70775,47.3428,Low
+C0112,BATIÇİM BATI ANADOLU ÇİMENTO SANAYİİ A.Ş.,"Cement, ceramics and glass",58.6862,Moderate,already reached,reachable,105,269985,3.55739e+06,2.5093,49.0393,Low
+C0113,BAYDÖNER RESTORANLARI A.Ş.,"Hotels, restaurants, sports and leisure",77.5206,High,reachable,reachable,137,171322,318046,5,59.1556,Moderate
+C0114,BAYRAK EBT TABAN SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",91.5644,High,reachable,not reachable within the limits,189,85157.7,15945.1,0,83.5071,High
+C0115,BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,61.7712,Moderate,already reached,reachable,110,3.27642e+06,6.13564e+06,1.66667,50.1545,Moderate
+C0116,BAŞTAŞ BAŞKENT ÇİMENTO SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",41.9227,Low,already reached,already reached,124,0,989101,0.856521,34.8268,Low
+C0117,BERA HOLDİNG A.Ş.,Holdings and investment companies,45.9785,Low,already reached,already reached,121,0,4.24388e+06,3.33333,36.3172,Low
+C0119,BERKOSAN YALITIM VE TECRİT MADDELERİ ÜRETİM VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",46.8572,Low,already reached,already reached,126,11776.1,104167,0.320731,39.8546,Low
+C0120,BESLER GIDA VE KİMYA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",74.5435,High,reachable,reachable,168,3.50084e+06,4.08328e+06,0.721157,63.4835,Moderate
+C0121,BEST BRANDS GRUP ENERJİ YATIRIM A.Ş.,Electricity and gas,32.608,Low,already reached,already reached,20,28908.5,479680,0,26.7165,Low
+C0122,BEYAZ FİLO OTO KİRALAMA A.Ş.,Transport and rental,80.5493,High,reachable,reachable,206,91672.8,500113,3.33333,59.1752,Moderate
+C0123,BEŞİKTAŞ FUTBOL YATIRIMLARI SANAYİ VE TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",93.9946,High,not reachable within the limits,not reachable within the limits,164,4.6009e+06,0,1.66667,88.3293,High
+C0124,BLUME METAL KİMYA A.Ş.,Basic metals,46.8755,Low,already reached,already reached,17,0,67747.5,0,42.0414,Low
+C0125,BMS BİRLEŞİK METAL SANAYİ VE TİCARET A.Ş.,Basic metals,69.6488,Moderate,already reached,reachable,155,104996,250173,0,60.4404,Moderate
+C0126,BMS ÇELİK HASIR SANAYİ VE TİCARET A.Ş.,Basic metals,70.385,High,reachable,reachable,156,123986,196783,0.70645,58.5044,Moderate
+C0127,BOR ŞEKER A.Ş.,"Food, beverage and agriculture",52.3994,Moderate,already reached,reachable,117,0,915747,3.33333,45.8961,Moderate
+C0128,BORLEASE OTOMOTİV A.Ş.,Transport and rental,98.3278,High,not reachable within the limits,not reachable within the limits,100,4.23582e+06,0,0,94.1842,High
+C0129,BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.,Basic metals,68.7343,Moderate,already reached,reachable,16,5.76781e+06,7.6187e+06,0,58.1915,Moderate
+C0131,BORUSAN YATIRIM VE PAZARLAMA A.Ş.,Holdings and investment companies,10.4306,Low,already reached,already reached,12,0,1.89843e+06,0,8.17615,Low
+C0132,BOSCH FREN SİSTEMLERİ SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",61.5986,Moderate,already reached,reachable,96,100695,124675,0,50.6912,Moderate
+C0133,BOSSA TİCARET VE SANAYİ İŞLETMELERİ T.A.Ş.,"Textiles, apparel and leather",49.4559,Low,already reached,already reached,105,105696,1.49271e+06,0.697863,41.438,Low
+C0134,BOĞAZİÇİ BETON SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",79.4313,High,reachable,not reachable within the limits,130,1.06487e+06,1.37178e+06,1.66667,68.1931,Moderate
+C0136,BRİSA BRİDGESTONE SABANCI LASTİK SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",77.2002,High,reachable,reachable,145,4.25869e+06,5.20255e+06,1.17291,66.6972,Moderate
+C0137,BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,4.26871,Low,already reached,already reached,2,0,0,0,4.26871,Low
+C0138,BULLS YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,54.4911,Moderate,already reached,reachable,28,1.12104e+06,1.20613e+06,0,44.6412,Low
+C0141,BURSA ÇİMENTO FABRİKASI A.Ş.,"Cement, ceramics and glass",64.2353,Moderate,already reached,reachable,116,472575,2.80051e+06,1.66667,55.9883,Moderate
+C0142,BURÇELİK BURSA ÇELİK DÖKÜM SANAYİİ A.Ş.,Basic metals,70.9754,High,reachable,not reachable within the limits,141,72823.9,188234,0,61.9049,Moderate
+C0143,BURÇELİK VANA SANAYİ VE TİCARET A.Ş.,Basic metals,82.9414,High,reachable,not reachable within the limits,160,19202.6,18024.4,1.66667,70.095,High
+C0144,BÜLBÜLOĞLU VİNÇ SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",57.8161,Moderate,already reached,reachable,23,197427,456765,0,47.9193,Low
+C0145,BÜYÜK ŞEFLER GIDA TURİZM TEKSTİL DANIŞMANLIK ORGANİZASYON EĞİTİM SANAYİ VE TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",78.6996,High,reachable,reachable,171,98615,325471,3.33333,63.1055,Moderate
+C0146,BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş.,"Cement, ceramics and glass",77.0916,High,reachable,not reachable within the limits,201,1.77142e+06,2.47987e+06,0,66.4092,Moderate
+C0147,BİG MEDYA TEKNOLOJİ A.Ş.,Media and telecommunications,61.3437,Moderate,already reached,not reachable within the limits,105,23958.5,164730,0,54.2994,Moderate
+C0148,BİLKOM BİLİŞİM HİZMETLERİ A.Ş.,Technology and defence,82.8513,High,reachable,reachable,196,226579,1.13353e+06,3.33333,60.8815,Moderate
+C0149,BİLİCİ YATIRIM SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",48.9895,Moderate,already reached,reachable,110,0,311300,5,42.9631,Low
+C0150,BİM BİRLEŞİK MAĞAZALAR A.Ş.,Wholesale and retail trade,63.859,Moderate,already reached,reachable,16,2.56498e+07,3.38093e+07,0,52.8117,Moderate
+C0151,BİN ULAŞIM VE AKILLI ŞEHİR TEKNOLOJİLERİ A.Ş.,Technology and defence,54.3661,Moderate,already reached,not reachable within the limits,88,6815.01,107785,1.66667,52.0631,Moderate
+C0152,BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş.,Electricity and gas,91.7455,High,reachable,not reachable within the limits,173,1.37852e+06,484066,0,83.1813,High
+C0153,BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ A.Ş.,"Textiles, apparel and leather",24.1148,Low,already reached,already reached,18,0,253080,0,18.7306,Low
+C0154,BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.,Electricity and gas,79.3517,High,reachable,not reachable within the limits,159,740454,699898,0,67.1963,Moderate
+C0155,BİRLEŞİM MÜHENDİSLİK ISITMA SOĞUTMA HAVALANDIRMA SANAYİ VE TİCARET A.Ş.,Construction and engineering,87.2467,High,reachable,reachable,189,750350,0,1.66667,78.0766,High
+C0156,BİRLİK MENSUCAT TİCARET VE SANAYİ İŞLETMESİ A.Ş.,"Textiles, apparel and leather",97.2511,High,not reachable within the limits,not reachable within the limits,111,0,0,1.66667,96.9749,High
+C0158,BİZİM TOPTAN SATIŞ MAĞAZALARI A.Ş.,Wholesale and retail trade,92.6154,High,reachable,not reachable within the limits,152,588577,0,0.659242,91.1847,High
+C0159,CARREFOURSA CARREFOUR SABANCI TİCARET MERKEZİ A.Ş.,Wholesale and retail trade,95.4441,High,reachable,not reachable within the limits,161,1.92116e+06,0,1.61445,94.4289,High
+C0161,CASA EMTİA PETROL KİMYEVİ VE TÜREVLERİ SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,70.8618,High,reachable,not reachable within the limits,133,2300,25155.9,3.33333,60.4033,Moderate
+C0162,CEM ZEYTİN A.Ş.,"Food, beverage and agriculture",61.8987,Moderate,already reached,not reachable within the limits,105,0,544837,1.66667,55.5904,Moderate
+C0163,CEO EVENT MEDYA A.Ş.,Business services,57.5875,Moderate,already reached,reachable,105,0,61892.9,3.11435,41.7009,Low
+C0164,COCA-COLA İÇECEK A.Ş.,"Food, beverage and agriculture",59.5644,Moderate,already reached,reachable,19,2.08296e+07,1.90775e+07,0,47.1814,Low
+C0165,CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş.,Electricity and gas,75.1502,High,reachable,reachable,207,1.27403e+06,0,0.969717,66.2504,Moderate
+C0166,COSMOS YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,75.1454,High,reachable,reachable,146,7596.01,52046.5,3.33333,61.4377,Moderate
+C0168,CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.,Mining and quarrying,73.5381,High,reachable,reachable,195,1.908e+06,2.2044e+06,0.982499,63.1216,Moderate
+C0169,CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.,Electricity and gas,54.862,Moderate,already reached,reachable,16,2.20208e+06,2.86303e+06,0,43.6305,Low
+C0172,DAGİ GİYİM SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,83.8433,High,reachable,not reachable within the limits,204,514498,106063,1.33396,74.4006,High
+C0174,DAP GAYRİMENKUL GELİŞTİRME A.Ş.,Construction and engineering,61.1574,Moderate,already reached,reachable,121,2.5168e+06,3.14563e+06,1.32984,49.9135,Low
+C0175,DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş.,"Food, beverage and agriculture",76.9408,High,reachable,reachable,191,654145,1.36735e+06,1.66667,67.1303,Moderate
+C0176,DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.,Technology and defence,89.3554,High,reachable,reachable,195,259570,0,5,66.5659,Moderate
+C0177,DCT TRADİNG DIŞ TİCARET A.Ş.,Wholesale and retail trade,73.9828,High,reachable,reachable,176,83158.8,184566,1.04931,63.7563,Moderate
+C0178,DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş.,Basic metals,80.0669,High,reachable,reachable,163,231736,284582,1.27448,69.4271,Moderate
+C0180,DENGE YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,66.2431,Moderate,already reached,not reachable within the limits,98,28818.5,192806,0,59.3363,Moderate
+C0181,DENİZ EKO ENERJİ VE GERİ DÖNÜŞÜM A.Ş.,Electricity and gas,72.4807,High,reachable,reachable,180,590908,970368,2.93458,60.5694,Moderate
+C0184,DENİZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,26.2072,Low,already reached,already reached,16,0,699367,0,20.7762,Low
+C0186,DERLÜKS YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,73.7254,High,reachable,reachable,123,277011,515938,3.33333,58.7207,Moderate
+C0187,DERİMOD KONFEKSİYON AYAKKABI DERİ SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",72.7045,High,reachable,reachable,181,58233.2,179363,2.08321,58.7926,Moderate
+C0188,DESA DERİ SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",32.7605,Low,already reached,already reached,15,37546.7,533611,0,25.0766,Low
+C0189,DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.,Technology and defence,87.5108,High,reachable,reachable,185,34017.8,176532,3.33333,59.0997,Moderate
+C0191,DEVA HOLDİNG A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",59.853,Moderate,already reached,reachable,105,565328,3.76265e+06,1.42853,51.6957,Moderate
+C0194,DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.,"Food, beverage and agriculture",43.6025,Low,already reached,already reached,15,17627.2,242792,0,36.4222,Low
+C0195,DOF ROBOTİK SANAYİ A.Ş.,Technology and defence,43.7064,Low,already reached,already reached,19,139676,348025,0,33.902,Low
+C0196,DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş.,Basic metals,67.0061,Moderate,already reached,reachable,156,112659,261568,0.156554,56.7403,Moderate
+C0199,DOĞAN TREND OTOMOTİV TİCARET HİZMET VE TEKNOLOJİ A.Ş.,Wholesale and retail trade,96.1826,High,reachable,not reachable within the limits,161,518280,0,3.33333,91.2518,High
+C0200,DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.,Holdings and investment companies,66.453,Moderate,already reached,reachable,181,8.72254e+06,1.84596e+07,1.66667,55.3375,Moderate
+C0201,DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",96.4752,High,not reachable within the limits,not reachable within the limits,169,2.06676e+06,0,1.66667,90.7194,High
+C0204,DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.,Electricity and gas,41.3392,Low,already reached,already reached,105,209375,2.83271e+06,2.00473,29.6336,Low
+C0205,DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",90.2752,High,reachable,not reachable within the limits,202,21579.8,16761.2,0,79.8697,High
+C0207,DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,60.9911,Moderate,already reached,not reachable within the limits,105,290897,1.96016e+06,0,53.8546,Moderate
+C0208,DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.,Wholesale and retail trade,67.322,Moderate,already reached,reachable,185,9.33892e+06,1.30369e+07,0,55.8139,Moderate
+C0209,DURAN DOĞAN BASIM VE AMBALAJ SANAYİ A.Ş.,"Paper, wood and other manufacturing",78.6047,High,reachable,not reachable within the limits,204,144117,291424,1.66667,69.0708,Moderate
+C0210,DURUKAN ŞEKERLEME SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",50.3911,Moderate,already reached,reachable,18,146752,384506,0,41.1382,Low
+C0211,DYO BOYA FABRİKALARI SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",81.8594,High,reachable,reachable,199,1.63948e+06,915152,1.42674,73.2427,High
+C0212,DÖKTAŞ DÖKÜMCÜLÜK TİCARET VE SANAYİ A.Ş.,Basic metals,86.057,High,reachable,not reachable within the limits,197,2.61629e+06,0,1.47188,78.0901,High
+C0213,DÜNYA HOLDİNG A.Ş.,Holdings and investment companies,8.28783,Low,already reached,already reached,16,0,183611,0,3.26992,Low
+C0215,DİNAMİK ISI MAKİNA YALITIM MALZEMELERİ SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",42.0365,Low,already reached,already reached,17,0,166159,0,37.0648,Low
+C0216,DİRİTEKS DİRİLİŞ TEKSTİL SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",83.7922,High,reachable,not reachable within the limits,61,2641.79,3481.6,0,73.387,High
+C0217,DİTAŞ DOĞAN YEDEK PARÇA İMALAT VE TEKNİK A.Ş.,"Machinery, electrical equipment and vehicles",90.7689,High,reachable,not reachable within the limits,178,451243,79876.4,0,82.6654,High
+C0218,E-DATA TEKNOLOJİ PAZARLAMA A.Ş.,Technology and defence,63.4807,Moderate,already reached,reachable,117,0,140945,3.33333,47.0008,Low
+C0219,EBEBEK MAĞAZACILIK A.Ş.,Wholesale and retail trade,83.8306,High,reachable,not reachable within the limits,199,2.01182e+06,0,0.32145,74.1877,High
+C0220,ECOGREEN ENERJİ HOLDİNG A.Ş.,Electricity and gas,65.1586,Moderate,already reached,reachable,110,2.57363e+06,3.39154e+06,0.942215,53.0373,Moderate
+C0222,EDİP GAYRİMENKUL YATIRIM SANAYİ VE TİCARET A.Ş.,Construction and engineering,21.3166,Low,already reached,already reached,18,0,810948,0,15.8406,Low
+C0223,EFOR YATIRIM SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",78.9355,High,reachable,reachable,189,693529,1.15461e+06,1.85346,66.8007,Moderate
+C0225,EGE ENDÜSTRİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",53.7653,Moderate,already reached,reachable,136,0,1.02336e+06,0.967618,48.2327,Moderate
+C0226,EGE GÜBRE SANAYİİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",27.9781,Low,already reached,already reached,17,0,1.04208e+06,0,22.824,Low
+C0227,EGE PROFİL TİCARET VE SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",50.8411,Moderate,already reached,reachable,22,982191,1.54326e+06,0,39.2406,Low
+C0228,EGE SERAMİK SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",91.2301,High,reachable,not reachable within the limits,176,949830,168495,0,83.0349,High
+C0229,EGEPLAST EGE PLASTİK TİCARET VE SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",64.5588,Moderate,already reached,reachable,115,166616,500585,1.66667,55.0705,Moderate
+C0230,EGEYAPI AVRUPA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,59.6281,Moderate,already reached,reachable,199,1.20895e+06,776069,1.66667,49.3649,Low
+C0231,EKER SÜT ÜRÜNLERİ GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",59.4495,Moderate,already reached,reachable,110,1.10861e+06,1.54243e+06,0,47.5744,Low
+C0233,EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.,"Machinery, electrical equipment and vehicles",69.5904,Moderate,already reached,not reachable within the limits,154,280004,500574,0,59.277,Moderate
+C0234,EKSUN GIDA TARIM SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",83.78,High,reachable,reachable,184,192497,614446,4.167,67.9662,Moderate
+C0235,EKİZ KİMYA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",56.8285,Moderate,already reached,not reachable within the limits,127,0,41658.7,1.66667,51.854,Moderate
+C0236,ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",28.0418,Low,already reached,already reached,17,0,265820,0,22.3372,Low
+C0237,EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.,"Machinery, electrical equipment and vehicles",79.5657,High,reachable,reachable,181,188786,223841,1.66667,69.662,Moderate
+C0239,EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,71.8511,High,reachable,reachable,197,3.08222e+07,3.3519e+07,1.66667,60.3704,Moderate
+C0241,EMPA ELEKTRONİK SANAYİ VE TİCARET A.Ş.,Technology and defence,63.3048,Moderate,already reached,reachable,157,23053.5,198791,3.33333,45.512,Low
+C0242,EMİNİŞ AMBALAJ SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",72.9298,High,reachable,reachable,157,15225.5,35760.7,1.66667,62.428,Moderate
+C0244,ENDA ENERJİ HOLDİNG A.Ş.,Electricity and gas,54.0485,Moderate,already reached,not reachable within the limits,71,0,1.63921e+06,0,49.5362,Moderate
+C0245,ENERJİSA ENERJİ A.Ş.,Electricity and gas,76.2453,High,reachable,reachable,166,7.14149e+06,2.38598e+07,3.33333,62.7668,Moderate
+C0246,ENERYA ENERJİ A.Ş.,Electricity and gas,47.1375,Low,already reached,already reached,18,4.11667e+06,1.0594e+07,0,37.1958,Low
+C0247,ENKA İNŞAAT VE SANAYİ A.Ş.,Construction and engineering,29.4365,Low,already reached,already reached,18,2.83802e+06,4.9306e+07,0,23.5919,Low
+C0250,ENSARİ SINAİ YATIRIMLAR A.Ş.,"Textiles, apparel and leather",68.0257,Moderate,already reached,not reachable within the limits,151,125590,224915,0,57.8961,Moderate
+C0251,ERBOSAN ERCİYAS BORU SANAYİ VE TİCARET A.Ş.,Basic metals,58.782,Moderate,already reached,reachable,105,72706.2,496601,0.585622,51.1357,Moderate
+C0253,ERCİYAS ÇELİK BORU SANAYİ A.Ş.,Basic metals,88.3094,High,reachable,not reachable within the limits,178,3.2665e+06,0,1.12001,76.7507,High
+C0254,EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.,Basic metals,69.9038,Moderate,already reached,reachable,191,3.91877e+07,5.58531e+07,0,59.0383,Moderate
+C0255,EREĞLİ TEKSTİL TURİZM SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",48.0287,Low,already reached,already reached,16,2.28158e+06,2.9608e+06,0,36.7975,Low
+C0256,ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş.,Wholesale and retail trade,60.8442,Moderate,already reached,reachable,16,695121,901198,0,49.7047,Low
+C0257,ERSU MEYVE VE GIDA SANAYİ A.Ş.,"Food, beverage and agriculture",58.0948,Moderate,already reached,not reachable within the limits,108,0,52519.2,0,53.3976,Moderate
+C0258,ESCAR FİLO KİRALAMA HİZMETLERİ A.Ş.,Transport and rental,71.1654,High,reachable,not reachable within the limits,149,500239,905870,0,61.1282,Moderate
+C0260,ESCORT TEKNOLOJİ YATIRIM A.Ş.,Technology and defence,5.33814,Low,already reached,already reached,5,11244,0,0,5.15398,Low
+C0261,ESENBOĞA ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,70.8555,High,reachable,not reachable within the limits,90,1.18908e+06,2.10879e+06,0,60.3579,Moderate
+C0262,ETİLER GIDA VE TİCARİ YATIRIMLAR SANAYİ VE TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",78.8378,High,reachable,reachable,175,21145.3,136255,3.33333,63.3821,Moderate
+C0263,EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,51.5415,Moderate,already reached,not reachable within the limits,86,325.749,2127.28,1.66667,50.1147,Moderate
+C0264,EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,50.7134,Moderate,already reached,not reachable within the limits,86,0,2116.21,1.66667,49.3782,Moderate
+C0265,EURO TREND YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,54.2573,Moderate,already reached,not reachable within the limits,95,240.619,3827.13,1.66667,51.8164,Moderate
+C0266,EURO YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,9.34066,Low,already reached,already reached,14,11265.6,251022,0,6.94723,Low
+C0267,EUROPAP TEZOL KAĞIT SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",43.3921,Low,already reached,already reached,18,0,759914,0,38.4673,Low
+C0268,EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",43.544,Low,already reached,already reached,15,486454,1.5095e+06,0,34.4304,Low
+C0269,EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",54.2715,Moderate,already reached,reachable,18,739553,1.88421e+06,0,44.6047,Low
+C0270,EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,77.8469,High,reachable,not reachable within the limits,162,187378,285987,0,66.6582,Moderate
+C0271,EİP ECZACIBAŞI İLAÇ PAZARLAMA A.Ş.,Wholesale and retail trade,95.9088,High,reachable,not reachable within the limits,154,610071,0,1.66667,91.395,High
+C0272,EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.,Holdings and investment companies,32.6971,Low,already reached,already reached,124,0,7.50017e+06,1.6313,26.9348,Low
+C0274,FADE GIDA YATIRIM SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",49.6981,Low,already reached,already reached,105,0,243626,0.423295,42.6043,Low
+C0276,FEDERAL MOGUL İZMİT PİSTON VE PİM ÜRETİM TESİSLERİ A.Ş.,"Machinery, electrical equipment and vehicles",26.6625,Low,already reached,already reached,15,0,76678,0,20.9117,Low
+C0278,FENERBAHÇE FUTBOL A.Ş.,"Hotels, restaurants, sports and leisure",93.1193,High,not reachable within the limits,not reachable within the limits,175,7.17641e+06,0,0,82.2537,High
+C0279,FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.,Business services,40.1896,Low,already reached,already reached,104,0,58413.6,1.49544,35.7544,Low
+C0280,FONET BİLGİ TEKNOLOJİLERİ A.Ş.,Technology and defence,16.4643,Low,already reached,already reached,12,0,92098.3,0,13.8878,Low
+C0281,FORD OTOMOTİV SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",68.0803,Moderate,already reached,reachable,28,4.4214e+07,4.5078e+07,0,59.5646,Moderate
+C0282,FORMET METAL VE CAM SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",57.7526,Moderate,already reached,not reachable within the limits,143,17162.6,279718,0,52.4119,Moderate
+C0284,FORMÜL PLASTİK VE METAL SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",62.6219,Moderate,already reached,reachable,26,328520,459274,0,51.3431,Moderate
+C0285,FORTE BİLGİ İLETİŞİM TEKNOLOJİLERİ VE SAVUNMA SANAYİ A.Ş.,Technology and defence,41.3787,Low,already reached,already reached,29,686113,590897,0,29.1785,Low
+C0286,FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",80.6425,High,reachable,not reachable within the limits,127,194705,254414,0,70.1911,High
+C0287,FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,89.4444,High,reachable,not reachable within the limits,173,2.14289e+06,740346,0,81.203,High
+C0290,FİKRET PETROL ÜRÜNLERİ PAZARLAMA SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,85.651,High,reachable,not reachable within the limits,183,1.31795e+06,0,0,74.8775,High
+C0291,GALATA WIND ENERJİ A.Ş.,Electricity and gas,38.8466,Low,already reached,already reached,15,310471,2.03386e+06,0,31.1135,Low
+C0292,GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.,"Hotels, restaurants, sports and leisure",75.0229,High,reachable,reachable,195,1.3362e+06,4.37632e+06,3.33333,64.3046,Moderate
+C0294,GARANTİ FİLO YÖNETİM HİZMETLERİ A.Ş.,Transport and rental,77.4985,High,reachable,reachable,120,3.47021e+06,4.59502e+06,0,67.1392,Moderate
+C0295,GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.,Brokerage houses,28.9942,Low,already reached,already reached,119,0,1.7521e+06,0.421685,22.4095,Low
+C0296,GARANTİ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,48.1924,Moderate,already reached,reachable,62,0,0,6.66667,27.5534,Low
+C0297,GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.,"Hotels, restaurants, sports and leisure",67.0926,Moderate,already reached,reachable,164,41041.8,67423.2,3.09927,54.8786,Moderate
+C0298,GEDİK YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,78.4468,High,reachable,reachable,190,961178,611451,2.55893,50.6869,Moderate
+C0299,GEDİZ AMBALAJ SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",48.3772,Low,already reached,already reached,139,0,158950,0.350568,42.4804,Low
+C0301,GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,61.9409,Moderate,already reached,reachable,27,912131,1.94504e+06,0,52.4582,Moderate
+C0302,GENTAŞ DEKORATİF YÜZEYLER SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",52.176,Moderate,already reached,reachable,17,190343,547089,0,42.8313,Low
+C0303,GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",58.0725,Moderate,already reached,reachable,64,201214,526307,0,48.7267,Low
+C0304,GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",85.8613,High,reachable,reachable,195,616900,0,1.66667,76.8307,High
+C0305,GIPTA OFİS KIRTASİYE VE PROMOSYON ÜRÜNLERİ İMALAT SANAYİ A.Ş.,"Paper, wood and other manufacturing",31.5379,Low,already reached,already reached,15,0,192202,0,28.5465,Low
+C0306,GLOBAL MENKUL DEĞERLER A.Ş.,Brokerage houses,88.7999,High,reachable,reachable,193,60437.2,149332,2.76125,60.1713,Moderate
+C0307,GLOBAL YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,65.3879,Moderate,already reached,reachable,204,1.56466e+07,9.97265e+06,1.15696,55.8143,Moderate
+C0309,GOODYEAR LASTİKLERİ T.A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",95.3142,High,reachable,not reachable within the limits,167,2.83294e+06,0,1.66667,89.0481,High
+C0310,GRAINTURK HOLDİNG A.Ş.,Holdings and investment companies,16.5725,Low,already reached,already reached,108,0,520036,0.951692,13.3024,Low
+C0312,GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANAYİ VE TİCARET A.Ş.,Transport and rental,41.0998,Low,already reached,already reached,15,143858,421927,0,31.8019,Low
+C0313,GSD HOLDİNG A.Ş.,Holdings and investment companies,48.9216,Low,already reached,already reached,117,719621,2.0541e+06,1.66667,38.595,Low
+C0314,GÖKNUR GIDA MADDELERİ ENERJİ İMALAT İTHALAT İHRACAT TİCARET VE SANAYİ A.Ş.,"Food, beverage and agriculture",61.5821,Moderate,already reached,reachable,157,747822,1.72146e+06,0.413827,51.2206,Moderate
+C0315,GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",47.0107,Low,already reached,already reached,105,0,1.38533e+06,0.236584,40.0568,Low
+C0316,GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,51.0203,Moderate,already reached,not reachable within the limits,10,64491,667159,0,50.1913,Moderate
+C0317,GÜBRE FABRİKALARI T.A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",52.0844,Moderate,already reached,reachable,22,4.27402e+06,6.44613e+06,0,40.1625,Low
+C0318,GÜLER YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,30.5182,Low,already reached,already reached,15,1.05045e+06,2.76429e+06,0,20.5775,Low
+C0319,GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.,Construction and engineering,68.747,Moderate,already reached,reachable,209,7.09622e+06,6.50573e+06,3.33333,55.7964,Moderate
+C0320,GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.,"Food, beverage and agriculture",66.2519,Moderate,already reached,reachable,118,20937.9,120492,1.66667,57.3599,Moderate
+C0321,GÜR-SEL TURİZM TAŞIMACILIK VE SERVİS TİCARET A.Ş.,Transport and rental,26.0088,Low,already reached,already reached,15,227446,1.51856e+06,0,18.2301,Low
+C0322,GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,51.7383,Moderate,already reached,reachable,122,0,475491,1.50742,45.1946,Moderate
+C0323,GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş.,Construction and engineering,55.8937,Moderate,already reached,reachable,121,615909,3.11848e+06,3.33333,42,Low
+C0324,HACI ÖMER SABANCI HOLDİNG A.Ş.,Holdings and investment companies,84.4985,High,reachable,not reachable within the limits,172,6.99622e+08,0,1.66667,77.6153,High
+C0326,HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,26.9195,Low,already reached,already reached,105,2.67356e+06,8.10242e+06,0,17.4378,Low
+C0328,HALK YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,53.3134,Moderate,already reached,reachable,20,998655,867610,0,40.701,Low
+C0329,HAREKET PROJE TAŞIMACILIĞI VE YÜK MÜHENDİSLİĞİ A.Ş.,Transport and rental,86.6753,High,reachable,not reachable within the limits,212,1.59281e+06,1.72874e+06,0,77.651,High
+C0330,HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",56.3529,Moderate,already reached,reachable,141,0,773005,1.30768,50.0838,Moderate
+C0331,HATEKS HATAY TEKSTİL İŞLETMELERİ A.Ş.,"Textiles, apparel and leather",78.7405,High,reachable,reachable,173,388199,350580,1.66667,66.4439,Moderate
+C0333,HEDEF ARAÇ KİRALAMA VE SERVİS A.Ş.,Transport and rental,84.5342,High,reachable,reachable,208,2.3718e+06,621479,1.66667,77.0246,High
+C0334,HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,16.3064,Low,already reached,already reached,2,0,0,0,16.3064,Low
+C0335,HEDEF HOLDİNG A.Ş.,Holdings and investment companies,15.0103,Low,already reached,already reached,18,0,711538,0,9.90097,Low
+C0338,HEKTAŞ TİCARET T.A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",80.9311,High,reachable,not reachable within the limits,185,2.07834e+06,2.77299e+06,0,70.7097,High
+C0339,HOROZ LOJİSTİK KARGO HİZMETLERİ VE TİCARET A.Ş.,Transport and rental,77.9374,High,reachable,reachable,146,249414,874930,3.33333,63.2511,Moderate
+C0341,HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.,Electricity and gas,74.7103,High,reachable,not reachable within the limits,191,618636,918023,0,63.476,Moderate
+C0343,HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.,Media and telecommunications,82.404,High,reachable,not reachable within the limits,144,564890,535267,0,70.2028,High
+C0344,HİDROPAR HAREKET KONTROL TEKNOLOJİLERİ MERKEZİ SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",79.3013,High,reachable,not reachable within the limits,150,231361,219858,0,67.146,Moderate
+C0345,HİTİT BİLGİSAYAR HİZMETLERİ A.Ş.,Technology and defence,24.2458,Low,already reached,already reached,17,0,368985,0,18.3114,Low
+C0346,IC ENTERRA YENİLENEBİLİR ENERJİ A.Ş.,Electricity and gas,64.5396,Moderate,already reached,not reachable within the limits,112,1.64662e+06,5.16605e+06,0,56.0216,Moderate
+C0349,INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.,Technology and defence,89.2634,High,reachable,reachable,189,734729,836717,5,72.4011,High
+C0350,INVEO YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,37.9063,Low,already reached,already reached,119,65349.1,1.29316e+06,1.66667,32.3715,Low
+C0352,INVEST-AZ YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,90.5506,High,reachable,not reachable within the limits,181,383141,0,5,78.5827,High
+C0353,INVESTCO HOLDİNG A.Ş.,Holdings and investment companies,53.4615,Moderate,already reached,not reachable within the limits,20,77342.4,1.33053e+06,0,51.2512,Moderate
+C0355,IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",56.0334,Moderate,already reached,reachable,23,333076,507248,0,44.0649,Low
+C0357,IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.,Holdings and investment companies,57.664,Moderate,already reached,not reachable within the limits,121,14600.3,299397,0,52.7831,Moderate
+C0358,JANTSA JANT SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",57.1208,Moderate,already reached,reachable,105,66170.2,925222,1.70944,48.4955,Low
+C0359,KAFEİN YAZILIM HİZMETLERİ TİCARET A.Ş.,Technology and defence,59.0632,Moderate,already reached,reachable,122,0,221195,3.33333,44.0251,Low
+C0360,KALEKİM KİMYEVİ MADDELER SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",35.1448,Low,already reached,already reached,15,149660,987145,0,26.8599,Low
+C0361,KALESERAMİK ÇANAKKALE KALEBODUR SERAMİK SANAYİ A.Ş.,"Cement, ceramics and glass",90.8608,High,reachable,not reachable within the limits,183,2.64767e+06,0,1.66667,82.7587,High
+C0363,KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş.,Electricity and gas,83.8078,High,reachable,not reachable within the limits,205,4.64113e+06,0,1.66667,75.839,High
+C0364,KAPLAMİN AMBALAJ SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",76.3986,High,reachable,not reachable within the limits,177,113626,254984,1.66667,66.5912,Moderate
+C0365,KAPİTAL GAYRİMENKUL YATIRIMI GELİŞTİRME VE İŞLETMECİLİK A.Ş.,Real estate,63.1718,Moderate,already reached,not reachable within the limits,37,405064,2.95349e+06,0,56.5413,Moderate
+C0366,KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.,Basic metals,61.6864,Moderate,already reached,reachable,103,4.23921e+06,1.27045e+07,0,52.7546,Moderate
+C0367,KAREL ELEKTRONİK SANAYİ VE TİCARET A.Ş.,Technology and defence,93.8827,High,reachable,not reachable within the limits,169,2.69221e+06,0,1.66667,87.8938,High
+C0368,KARSAN OTOMOTİV SANAYİİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",78.8747,High,reachable,not reachable within the limits,209,2.03326e+06,1.03943e+06,0.453468,71.1778,High
+C0369,KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş.,"Textiles, apparel and leather",67.459,Moderate,already reached,reachable,160,134686,305155,2.49423,52.5989,Moderate
+C0371,KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",76.2179,High,reachable,not reachable within the limits,166,182939,430373,1.66667,66.2731,Moderate
+C0374,KATMERCİLER ARAÇ ÜSTÜ EKİPMAN SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",42.9471,Low,already reached,already reached,17,250006,1.36456e+06,0,34.8467,Low
+C0375,KAYATUR FİLO KİRALAMA A.Ş.,Transport and rental,97.447,High,not reachable within the limits,not reachable within the limits,148,2.63855e+06,0,0,89.6201,High
+C0376,KAYSERİ ŞEKER FABRİKASI A.Ş.,"Food, beverage and agriculture",69.5924,Moderate,already reached,not reachable within the limits,132,4.05448e+06,7.14298e+06,1.66667,58.6317,Moderate
+C0379,KENT GIDA MADDELERİ SANAYİİ VE TİCARET A.Ş.,"Food, beverage and agriculture",75.6831,High,reachable,reachable,185,634840,1.31634e+06,3.10907,62.4678,Moderate
+C0381,KERVAN GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",76.2799,High,reachable,reachable,143,1.37358e+06,1.6545e+06,2.04172,62.2954,Moderate
+C0382,KERVANSARAY YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,87.5138,High,reachable,not reachable within the limits,24,2.46173e+06,0,0,76.8324,High
+C0383,KIRAÇ GALVANİZ TELEKOMİNİKASYON METAL MAKİNE İNŞAAT ELEKTRİK SANAYİ VE TİCARET A.Ş.,Basic metals,27.0364,Low,already reached,already reached,15,117581,751074,0,19.0739,Low
+C0384,KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,42.4947,Low,already reached,already reached,109,1.2715e+06,3.5477e+06,0,33.6098,Low
+C0385,KLİMASAN KLİMA SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",84.0312,High,reachable,not reachable within the limits,205,1.19363e+06,248116,1.66667,74.4053,High
+C0386,KOCAER ÇELİK SANAYİ VE TİCARET A.Ş.,Basic metals,69.9295,Moderate,already reached,reachable,17,2.77326e+06,2.61983e+06,0,57.3151,Moderate
+C0387,KOLEKSİYON MOBİLYA SANAYİ A.Ş.,"Paper, wood and other manufacturing",57.0061,Moderate,already reached,reachable,18,201045,543882,0,48.1214,Low
+C0389,KONFRUT TARIM A.Ş.,"Food, beverage and agriculture",78.4033,High,reachable,reachable,120,196563,379705,3.33333,66.0496,Moderate
+C0390,KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş.,Construction and engineering,90.5689,High,reachable,not reachable within the limits,176,6.00367e+06,0,1.66667,83.6582,High
+C0391,KONYA KAĞIT SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",52.9218,Moderate,already reached,not reachable within the limits,121,0,969021,0,48.3177,Moderate
+C0392,KONYA ÇİMENTO SANAYİİ A.Ş.,"Cement, ceramics and glass",47.1608,Low,already reached,already reached,105,0,629966,0.296151,39.7478,Low
+C0393,KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,95.9033,High,not reachable within the limits,not reachable within the limits,92,2.23316e+06,216690,0,86.2345,High
+C0394,KORDSA TEKNİK TEKSTİL A.Ş.,"Textiles, apparel and leather",80.6641,High,reachable,reachable,186,5.7792e+06,5.02932e+06,1.66667,67.3506,Moderate
+C0395,KOROPLAST TEMİZLİK AMBALAJ ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",68.9703,Moderate,already reached,reachable,131,26779.2,140501,1.66667,60.5864,Moderate
+C0396,KORTEKS MENSUCAT SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",90.3642,High,reachable,not reachable within the limits,172,1.26159e+07,2.2378e+06,0,82.169,High
+C0397,KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,87.3732,High,reachable,not reachable within the limits,182,3.49311e+06,604099,0.797,78.3934,High
+C0400,KOZA POLYESTER SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",74.3462,High,reachable,reachable,113,719296,939842,0.863757,62.3141,Moderate
+C0403,KOÇ HOLDİNG A.Ş.,Holdings and investment companies,83.7369,High,reachable,not reachable within the limits,190,6.33754e+08,2.6588e+08,3.33333,73.5203,High
+C0404,KOÇ METALURJİ A.Ş.,Basic metals,60.4035,Moderate,already reached,reachable,105,118533,1.65517e+06,1.01824,53.1233,Moderate
+C0406,KRON TEKNOLOJİ A.Ş.,Technology and defence,35.567,Low,already reached,already reached,17,66386.6,118261,0,24.3817,Low
+C0408,KRİSTAL KOLA VE MEŞRUBAT SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",37.7916,Low,already reached,already reached,15,0,244869,0,30.0619,Low
+C0411,KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.,Wholesale and retail trade,94.4545,High,not reachable within the limits,not reachable within the limits,171,433842,64801.9,1.66667,87.3631,High
+C0412,KUYAŞ YATIRIM A.Ş.,Construction and engineering,93.5933,High,not reachable within the limits,not reachable within the limits,168,720818,251926,0,84.9374,High
+C0414,KUZEY BORU A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",62.6477,Moderate,already reached,reachable,25,1.31319e+06,1.10131e+06,0,50.403,Moderate
+C0415,KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,54.0659,Moderate,already reached,reachable,102,0,1.73826e+06,3.33333,44.8053,Low
+C0417,KUŞTUR KUŞADASI TURİZM ENDÜSTRİSİ A.Ş.,"Hotels, restaurants, sports and leisure",20.3463,Low,already reached,already reached,10,0,22615.5,0,18.8744,Low
+C0418,KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,24.7837,Low,already reached,already reached,111,0,138659,1.66667,21.5607,Low
+C0419,KÜTAHYA PORSELEN SANAYİ A.Ş.,"Cement, ceramics and glass",38.8131,Low,already reached,already reached,123,0,536331,0,33.4744,Low
+C0420,KÜTAHYA ŞEKER FABRİKASI A.Ş.,"Food, beverage and agriculture",57.8838,Moderate,already reached,reachable,105,0,790881,0,52.0365,Moderate
+C0421,KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,63.311,Moderate,already reached,not reachable within the limits,72,517481,3.40115e+06,0,56.0359,Moderate
+C0422,KİLER HOLDİNG A.Ş.,Holdings and investment companies,37.2087,Low,already reached,already reached,15,2.30752e+06,7.14422e+06,0,28.0954,Low
+C0423,KİMTEKS POLİÜRETAN SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",86.5907,High,reachable,reachable,193,1.654e+06,0,1.20619,77.4709,High
+C0424,LDR TURİZM A.Ş.,Transport and rental,27.5492,Low,already reached,already reached,15,445223,1.38382e+06,0,18.2514,Low
+C0425,LOGO YAZILIM SANAYİ VE TİCARET A.Ş.,Technology and defence,45.0678,Low,already reached,already reached,18,917278,832218,0,32.5474,Low
+C0426,LOKMAN HEKİM ENGÜRÜSAĞ SAĞLIK TURİZM EĞİTİM HİZMETLERİ VE İNŞAAT TAAHHÜT A.Ş.,Health services,68.4361,Moderate,already reached,reachable,130,642952,581010,0.94668,54.7063,Moderate
+C0428,LORAS HOLDİNG A.Ş.,Holdings and investment companies,60.0163,Moderate,already reached,not reachable within the limits,105,456624,3.34109e+06,1.66667,53.0634,Moderate
+C0429,LYDİA HOLDİNG A.Ş.,Holdings and investment companies,16.9047,Low,already reached,already reached,11,0,413717,0,14.6043,Low
+C0430,LYDİA YEŞİL ENERJİ KAYNAKLARI A.Ş.,Electricity and gas,13.0302,Low,already reached,already reached,19,53244.8,461334,0,7.50565,Low
+C0431,LÜKS KADİFE TİCARET VE SANAYİİ A.Ş.,"Textiles, apparel and leather",42.6763,Low,already reached,already reached,20,11965.6,197313,0,37.06,Low
+C0433,LİLA KAĞIT SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",28.4003,Low,already reached,already reached,18,0,1.92329e+06,0,22.4198,Low
+C0434,LİMAK DOĞU ANADOLU ÇİMENTO SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",20.0781,Low,already reached,already reached,18,52900,969151,0,14.3711,Low
+C0435,LİNK BİLGİSAYAR SİSTEMLERİ YAZILIMI VE DONANIMI SANAYİ VE TİCARET A.Ş.,Technology and defence,21.4097,Low,already reached,already reached,18,0,204418,0,15.9803,Low
+C0436,MACKOLİK İNTERNET HİZMETLERİ TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",19.4247,Low,already reached,already reached,20,5543.8,91319.1,0,13.9461,Low
+C0437,MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",59.7625,Moderate,already reached,reachable,130,32317.6,176959,0.39677,51.1452,Moderate
+C0438,MAKİNA TAKIM ENDÜSTRİSİ A.Ş.,"Machinery, electrical equipment and vehicles",57.6358,Moderate,already reached,reachable,105,17159.3,240008,1.08858,50.4925,Moderate
+C0439,MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.,Technology and defence,89.9548,High,reachable,not reachable within the limits,177,229669,176266,0,79.9632,High
+C0440,MARBAŞ MENKUL DEĞERLER A.Ş.,Brokerage houses,77.2281,High,reachable,not reachable within the limits,175,3.4183e+06,0,0,69.3091,Moderate
+C0441,MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.,Electricity and gas,71.5016,High,reachable,not reachable within the limits,96,800171,2.09486e+06,0,62.6153,Moderate
+C0442,MARKA YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,36.2819,Low,already reached,already reached,21,22064.3,33143.5,0,24.2679,Low
+C0444,MARMARİS ALTINYUNUS TURİSTİK TESİSLER A.Ş.,"Hotels, restaurants, sports and leisure",28.7583,Low,already reached,already reached,15,0,280271,0,26.5025,Low
+C0445,MARSHALL BOYA VE VERNİK SANAYİİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",89.4582,High,reachable,not reachable within the limits,183,457250,79137.4,1.66667,80.0158,High
+C0446,MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,27.7763,Low,already reached,already reached,15,141525,1.92464e+06,0,20.0455,Low
+C0447,MARTI OTEL İŞLETMELERİ A.Ş.,"Hotels, restaurants, sports and leisure",69.3642,Moderate,already reached,not reachable within the limits,145,1.14938e+06,2.86342e+06,0,60.064,Moderate
+C0449,MATRİKS FİNANSAL TEKNOLOJİLER A.Ş.,Technology and defence,21.5669,Low,already reached,already reached,116,6882.62,124145,0,15.9061,Low
+C0450,MAVİ GİYİM SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,58.777,Moderate,already reached,reachable,26,1.95746e+06,2.69814e+06,0,47.2233,Low
+C0451,MAZHAR ZORLU HOLDİNG A.Ş.,Holdings and investment companies,62.1192,Moderate,already reached,reachable,109,79968.4,518174,1.66667,54.3348,Moderate
+C0452,MEDİTERA TIBBİ MALZEME SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",49.6685,Moderate,already reached,reachable,121,0,359053,1.59549,41.5342,Low
+C0453,MEGA METAL SANAYİ VE TİCARET A.Ş.,Basic metals,67.322,Moderate,already reached,reachable,31,2.1478e+06,1.47092e+06,0,56.5532,Moderate
+C0454,MEGA POLİETİLEN KÖPÜK SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",91.3051,High,reachable,not reachable within the limits,177,1.07023e+06,0,1.66667,85.6849,High
+C0456,MEKA GLOBAL MAKİNE İMALAT SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",70.521,High,reachable,reachable,160,108068,249589,0.98013,59.5592,Moderate
+C0457,MEKSA YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,92.7912,High,not reachable within the limits,not reachable within the limits,169,486509,0,1.66667,86.8491,High
+C0458,MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",53.0083,Moderate,already reached,reachable,105,167733,2.17736e+06,0.838084,44.8056,Low
+C0459,MEPET METRO PETROL VE TESİSLERİ SANAYİ TİCARET A.Ş.,Wholesale and retail trade,36.3477,Low,already reached,already reached,16,0,156617,0,33.3569,Low
+C0460,MERCAN KİMYA SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",55.9501,Moderate,already reached,reachable,17,149877,391974,0,46.375,Low
+C0463,MERKO GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",57.06,Moderate,already reached,reachable,105,0,311613,1.66667,51.1166,Moderate
+C0464,MERİT TURİZM YATIRIM VE İŞLETME A.Ş.,"Hotels, restaurants, sports and leisure",16.3122,Low,already reached,already reached,3,9569.86,0,0,16.2201,Low
+C0467,METGÜN ENERJİ YATIRIMLARI A.Ş.,Electricity and gas,51.2179,Moderate,already reached,reachable,20,788298,2.02226e+06,0,41.7349,Low
+C0468,METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.,Holdings and investment companies,51.1989,Moderate,already reached,not reachable within the limits,23,0,101786,0,50.2777,Moderate
+C0469,METRO YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,41.9742,Moderate,already reached,reachable,18,0,0,3.33333,18.0859,Low
+C0470,MEYSU GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",44.6979,Low,already reached,already reached,16,208791,538726,0,34.2971,Low
+C0471,MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,25.8063,Low,already reached,already reached,18,0,1.01028e+06,0,20.1,Low
+C0472,MLP SAĞLIK HİZMETLERİ A.Ş.,Health services,57.7333,Moderate,already reached,reachable,20,9.10714e+06,8.22018e+06,0,45.5344,Low
+C0473,MMC SANAYİ VE TİCARİ YATIRIMLAR A.Ş.,Holdings and investment companies,98.8773,High,not reachable within the limits,not reachable within the limits,88,0,0,0,98.8773,High
+C0475,MOBİLTEL İLETİŞİM HİZMETLERİ SANAYİ VE TİCARET A.Ş.,Technology and defence,48.4975,Low,already reached,already reached,105,0,1.30496e+06,3.33333,34.2419,Low
+C0476,MOGAN ENERJİ YATIRIM HOLDİNG A.Ş.,Electricity and gas,73.0642,High,reachable,not reachable within the limits,109,5.99617e+06,1.4865e+07,0,63.8557,Moderate
+C0477,MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ A.Ş.,"Paper, wood and other manufacturing",71.0949,High,reachable,reachable,143,470100,1.19694e+06,1.66667,61.1464,Moderate
+C0479,MOPAŞ MARKETÇİLİK GIDA SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,65.7561,Moderate,already reached,reachable,180,631157,905939,0,54.4771,Moderate
+C0480,MİA TEKNOLOJİ A.Ş.,Technology and defence,59.3269,Moderate,already reached,not reachable within the limits,139,0,717256,0,54.3997,Moderate
+C0481,MİDAS MENKUL DEĞERLER A.Ş.,Brokerage houses,91.7612,High,reachable,not reachable within the limits,171,451122,0,1.66667,86.9669,High
+C0482,MİGROS TİCARET A.Ş.,Wholesale and retail trade,74.5908,High,reachable,not reachable within the limits,205,1.94506e+07,2.09583e+07,0,64.9698,Moderate
+C0485,MİSTRAL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,42.2035,Low,already reached,already reached,121,0,588084,3.33333,33.7385,Low
+C0487,NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.,Health services,47.6686,Low,already reached,already reached,118,0,230929,3.01829,37.7737,Low
+C0488,NATUREL YENİLENEBİLİR ENERJİ TİCARET A.Ş.,Electricity and gas,71.5936,High,reachable,not reachable within the limits,115,823068,2.16199e+06,0,62.8914,Moderate
+C0489,NATURELGAZ SANAYİ VE TİCARET A.Ş.,Electricity and gas,31.9695,Low,already reached,already reached,105,46645.7,690742,0.256162,24.6976,Low
+C0490,NET HOLDİNG A.Ş.,Holdings and investment companies,48.8435,Low,already reached,already reached,105,3.80047e+06,1.18795e+07,1.66667,38.4739,Low
+C0491,NETAŞ TELEKOMÜNİKASYON A.Ş.,Technology and defence,92.1608,High,reachable,not reachable within the limits,157,0,468392,5,83.0067,High
+C0492,NETCAD YAZILIM A.Ş.,Technology and defence,8.15009,Low,already reached,already reached,14,0,147879,0,6.12464,Low
+C0493,NUH ÇİMENTO SANAYİ A.Ş.,"Cement, ceramics and glass",39.6054,Low,already reached,already reached,119,0,2.86098e+06,0.303881,34.124,Low
+C0494,NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,49.351,Moderate,already reached,not reachable within the limits,67,30264.7,168149,1.66667,48.0619,Moderate
+C0497,NİĞBAŞ NİĞDE BETON SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",59.2949,Moderate,already reached,not reachable within the limits,41,0,50768.9,0,54.5067,Moderate
+C0498,OBA MAKARNACILIK SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",52.6293,Moderate,already reached,reachable,96,83335.5,316344,1.66667,50.0021,Moderate
+C0499,OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş.,Technology and defence,64.5608,Moderate,already reached,reachable,136,12084.4,119464,3.33333,50.7046,Moderate
+C0500,ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş.,Electricity and gas,41.7712,Low,already reached,already reached,105,271498,1.03488e+06,4.74665,34.6677,Low
+C0501,ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.,Technology and defence,57.7822,Moderate,already reached,reachable,109,27593.8,330997,3.33333,44.8042,Low
+C0502,OFİS YEM GIDA SANAYİ TİCARET A.Ş.,"Food, beverage and agriculture",70.0258,High,reachable,reachable,137,881873,1.02185e+06,1.06596,55.9774,Moderate
+C0503,ONCOSEM ONKOLOJİK SİSTEMLER SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",45.8968,Low,already reached,already reached,15,21715.7,62416,0,36.1851,Low
+C0504,ONUR YÜKSEK TEKNOLOJİ A.Ş.,Technology and defence,56.8291,Moderate,already reached,reachable,141,20856.9,343351,1.66667,51.0705,Moderate
+C0505,OPET PETROLCÜLÜK A.Ş.,Wholesale and retail trade,73.4147,High,reachable,reachable,155,8.38494e+06,9.4658e+06,0.187687,62.5042,Moderate
+C0507,ORGE ENERJİ ELEKTRİK TAAHHÜT A.Ş.,Construction and engineering,37.5794,Low,already reached,already reached,105,99697.8,595845,0.67246,28.0506,Low
+C0509,ORMA ORMAN MAHSÜLLERİ İNTEGRE SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",63.849,Moderate,already reached,reachable,133,407959,1.09892e+06,0.626325,53.8411,Moderate
+C0510,ORÇAY ORTAKÖY ÇAY SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",89.347,High,reachable,not reachable within the limits,175,316094,0,0,81.7964,High
+C0512,OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,67.4239,Moderate,already reached,reachable,100,69048.4,547023,2.32156,48.2176,Low
+C0513,OSTİM ENDÜSTRİYEL YATIRIMLAR VE İŞLETME A.Ş.,Holdings and investment companies,45.2486,Moderate,already reached,reachable,96,0,84139.7,3.33333,40.0752,Low
+C0514,OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",90.5522,High,reachable,not reachable within the limits,173,1.14072e+07,0,1.10124,84.1948,High
+C0515,OTOSOR OTOMOTİV A.Ş.,Wholesale and retail trade,63.6392,Moderate,already reached,reachable,16,1.18176e+06,1.09423e+06,0,50.6581,Moderate
+C0516,OTTO HOLDİNG A.Ş.,Holdings and investment companies,63.7704,Moderate,already reached,reachable,116,32245.8,93036.5,1.66667,53.7262,Moderate
+C0517,OYAK YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,47.3324,Low,already reached,already reached,126,843245,2.06596e+06,0,36.7474,Low
+C0518,OYAK YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,37.54,Low,already reached,already reached,86,296.283,0,3.33333,24.3558,Low
+C0519,OYAK ÇİMENTO FABRİKALARI A.Ş.,"Cement, ceramics and glass",27.5565,Low,already reached,already reached,17,0,8.02973e+06,0,21.6684,Low
+C0520,OYLUM SINAİ YATIRIMLAR A.Ş.,"Food, beverage and agriculture",60.5622,Moderate,already reached,not reachable within the limits,104,0,144811,1.66667,54.1128,Moderate
+C0521,PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,73.524,High,reachable,not reachable within the limits,77,41396.5,108912,0,64.7759,Moderate
+C0523,PANELSAN ÇATI CEPHE SİSTEMLERİ SANAYİ VE TİCARET A.Ş.,Basic metals,51.1565,Moderate,already reached,reachable,17,195255,496874,0,41.0769,Low
+C0524,PANORA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,15.5078,Low,already reached,already reached,14,37421.3,833909,0,12.7015,Low
+C0525,PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.,Technology and defence,65.6925,Moderate,already reached,not reachable within the limits,97,21794.5,71330.9,0,57.4049,Moderate
+C0528,PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,20.4752,Low,already reached,already reached,1,0,0,0,20.4752,Low
+C0529,PARK ELEKTRİK ÜRETİM MADENCİLİK SANAYİ VE TİCARET A.Ş.,Mining and quarrying,52.2916,Moderate,already reached,not reachable within the limits,110,36252.9,273815,1.66667,49.4355,Moderate
+C0530,PARSAN MAKİNA PARÇALARI SANAYİİ A.Ş.,"Machinery, electrical equipment and vehicles",71.2084,High,reachable,not reachable within the limits,153,980236,2.47032e+06,0,62.1382,Moderate
+C0533,PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.,Transport and rental,29.0164,Low,already reached,already reached,19,196161,546447,0,19.7641,Low
+C0534,PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,50.7318,Moderate,already reached,reachable,18,6.0188e+06,7.55484e+06,0,40.6963,Low
+C0535,PASİFİK HOLDİNG A.Ş.,Holdings and investment companies,17.7004,Low,already reached,already reached,17,0,2.2571e+06,0,15.0779,Low
+C0536,PASİFİK TEKNOLOJİ A.Ş.,Technology and defence,33.5221,Low,already reached,already reached,15,340390,969013,0,23.6734,Low
+C0537,PC İLETİŞİM VE MEDYA HİZMETLERİ SANAYİ TİCARET A.Ş.,Business services,62.9763,Moderate,already reached,reachable,152,270470,453907,1.65359,49.8473,Low
+C0538,PEGASUS HAVA TAŞIMACILIĞI A.Ş.,Transport and rental,72.3281,High,reachable,reachable,205,4.39972e+07,4.10168e+07,1.66667,62.5135,Moderate
+C0539,PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,52.6607,Moderate,already reached,reachable,141,409447,1.0064e+06,1.66667,41.9262,Low
+C0540,PENGUEN GIDA SANAYİ A.Ş.,"Food, beverage and agriculture",67.5969,Moderate,already reached,reachable,138,127094,680606,1.66667,59.3525,Moderate
+C0541,PENTA TEKNOLOJİ ÜRÜNLERİ DAĞITIM TİCARET A.Ş.,Technology and defence,81.9229,High,reachable,reachable,198,482987,1.39053e+06,5,56.849,Moderate
+C0544,PERGAMON STATUS DIŞ TİCARET A.Ş.,Wholesale and retail trade,70.7419,High,reachable,not reachable within the limits,24,1.39374e+06,243377,0,62.6849,Moderate
+C0545,PETKİM PETROKİMYA HOLDİNG A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",83.2566,High,reachable,not reachable within the limits,199,1.74739e+07,1.51332e+07,1.66667,70.5461,High
+C0546,PETROKENT TURİZM A.Ş.,"Hotels, restaurants, sports and leisure",27.4726,Low,already reached,already reached,111,0,104383,1.28834,22.7245,Low
+C0547,PINAR ENTEGRE ET VE UN SANAYİİ A.Ş.,"Food, beverage and agriculture",63.4817,Moderate,already reached,reachable,149,694268,1.68049e+06,0.63087,52.4276,Moderate
+C0548,PINAR SU VE İÇECEK SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",64.3821,Moderate,already reached,reachable,134,79403.1,404022,1.8063,53.1688,Moderate
+C0550,PINAR SÜT MAMÜLLERİ SANAYİİ A.Ş.,"Food, beverage and agriculture",74.7729,High,reachable,reachable,181,1.42157e+06,2.04256e+06,1.66667,62.52,Moderate
+C0551,PLASTİKKART AKILLI KART İLETİŞİM SİSTEMLERİ SANAYİ VE TİCARET A.Ş.,Technology and defence,54.3774,Moderate,already reached,reachable,132,0,82729.6,3.33333,36.3103,Low
+C0552,PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.,Transport and rental,55.5247,Moderate,already reached,reachable,144,666821,1.52659e+06,1.66667,43.0413,Low
+C0553,POLİSAN HOLDİNG A.Ş.,Holdings and investment companies,59.9257,Moderate,already reached,not reachable within the limits,146,225044,1.80646e+06,0,53.9859,Moderate
+C0554,POLİTEKNİK METAL SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",63.9902,Moderate,already reached,reachable,108,3866.06,47007.6,2.8031,53.6171,Moderate
+C0555,PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",48.7283,Low,already reached,already reached,126,3173.73,66266.5,0,43.5717,Low
+C0557,Q YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,41.5825,Low,already reached,already reached,105,436317,2.65157e+06,1.40878,32.832,Low
+C0566,QUA GRANITE HAYAL YAPI VE ÜRÜNLERİ SANAYİ TİCARET A.Ş.,"Cement, ceramics and glass",79.7592,High,reachable,not reachable within the limits,162,2.15223e+06,2.03078e+06,1.66667,66.91,Moderate
+C0568,RAL YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,40.7058,Low,already reached,already reached,16,1.63656e+06,1.55322e+06,0,27.8164,Low
+C0570,RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",78.3962,High,reachable,reachable,183,291790,255548,0,66.5636,Moderate
+C0571,REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.,Technology and defence,56.5771,Moderate,already reached,not reachable within the limits,86,0,988320,0,52.1569,Moderate
+C0572,REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,10.1757,Low,already reached,already reached,18,0,1.02202e+07,0,4.9746,Low
+C0573,REYSAŞ TAŞIMACILIK VE LOJİSTİK TİCARET A.Ş.,Transport and rental,32.0485,Low,already reached,already reached,15,0,4.49265e+06,0,25.4214,Low
+C0575,RODRİGO TEKSTİL SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",65.8907,Moderate,already reached,reachable,116,11327.1,14511.4,0.608279,54.3746,Moderate
+C0576,RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",9.58472,Low,already reached,already reached,15,0,171690,0,6.68535,Low
+C0577,RUBENİS TEKSTİL SANAYİ TİCARET A.Ş.,"Textiles, apparel and leather",56.5467,Moderate,already reached,reachable,141,32037.3,523636,1.66667,50.5565,Moderate
+C0578,RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.,Mining and quarrying,45.1066,Moderate,already reached,reachable,80,0,41115.4,5,38.8261,Low
+C0579,RÖNESANS GAYRİMENKUL YATIRIM A.Ş.,Real estate,32.7725,Low,already reached,already reached,15,6.57336e+06,1.98721e+07,0,23.2908,Low
+C0580,SAFKAR EGE SOĞUTMACILIK KLİMA SOĞUK HAVA TESİSLERİ İHRACAT İTHALAT SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",39.6609,Low,already reached,already reached,15,26729.4,169868,0,31.2397,Low
+C0581,SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.,Construction and engineering,46.0076,Moderate,already reached,reachable,28,59092.6,64203.7,0,36.4787,Low
+C0582,SANKO PAZARLAMA İTHALAT İHRACAT A.Ş.,Wholesale and retail trade,61.6836,Moderate,already reached,reachable,110,115816,345644,0.472241,52.0626,Moderate
+C0584,SANİCA ISI SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",75.0728,High,reachable,not reachable within the limits,169,538086,834192,0,63.8379,Moderate
+C0585,SANİFOAM ENDÜSTRİ VE TÜKETİM ÜRÜNLERİ SANAYİ TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",79.759,High,reachable,reachable,212,97366.1,156800,0.69587,71.1885,High
+C0587,SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.,"Paper, wood and other manufacturing",39.6921,Low,already reached,already reached,15,12426.8,80879.8,0,31.9593,Low
+C0588,SARKUYSAN ELEKTROLİTİK BAKIR SANAYİ VE TİCARET A.Ş.,Basic metals,78.6094,High,reachable,not reachable within the limits,209,2.9573e+06,3.13798e+06,0.125271,69.0796,Moderate
+C0589,SARTEN AMBALAJ SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",66.7625,Moderate,already reached,reachable,23,3.95246e+06,3.52482e+06,0,54.7474,Moderate
+C0590,SASA POLYESTER SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",80.5119,High,reachable,not reachable within the limits,134,2.49407e+07,3.20573e+07,0,70.3826,High
+C0591,SAY YENİLENEBİLİR ENERJİ EKİPMANLARI SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",47.2262,Low,already reached,already reached,17,36519,196191,0,39.2179,Low
+C0592,SDT UZAY VE SAVUNMA TEKNOLOJİLERİ A.Ş.,Technology and defence,64.3652,Moderate,already reached,reachable,141,85627.9,414945,3.33333,50.5097,Moderate
+C0593,SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",83.7385,High,reachable,not reachable within the limits,200,245650,0,0.867424,74.8371,High
+C0594,SELVA GIDA SANAYİ A.Ş.,"Food, beverage and agriculture",75.0718,High,reachable,not reachable within the limits,168,280342,437381,0,63.5607,Moderate
+C0595,SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.,Wholesale and retail trade,81.3444,High,reachable,reachable,209,7.64316e+06,4.04635e+06,0.347748,72.5817,High
+C0599,SERANİT GRANİT SERAMİK SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",88.7118,High,reachable,not reachable within the limits,195,1.60699e+06,311833,0,80.8849,High
+C0601,SERVET GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,24.4165,Low,already reached,already reached,125,0,2.54478e+06,1.66667,17.9735,Low
+C0602,SEYİTLER KİMYA SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",53.1055,Moderate,already reached,not reachable within the limits,120,2164.98,29081,1.66667,49.8824,Moderate
+C0603,SEĞMEN KARDEŞLER GIDA ÜRETİM VE AMBALAJ SANAYİ A.Ş.,"Food, beverage and agriculture",28.8173,Low,already reached,already reached,12,0,276527,0,26.3783,Low
+C0604,SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.,Business services,63.9193,Moderate,already reached,not reachable within the limits,110,5741.12,36953.2,1.66667,55.9517,Moderate
+C0605,SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş.,Electricity and gas,89.7342,High,reachable,not reachable within the limits,178,4.1448e+06,0,1.66667,82.3588,High
+C0606,SMARTİKS YAZILIM A.Ş.,Technology and defence,63.0915,Moderate,already reached,not reachable within the limits,110,20065,62763.6,1.66667,53.8794,Moderate
+C0607,SODAŞ SODYUM SANAYİİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",62.446,Moderate,already reached,not reachable within the limits,104,3500.98,25193.9,1.66667,55.0318,Moderate
+C0609,SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş.,"Paper, wood and other manufacturing",46.7204,Low,already reached,already reached,138,0,61770.9,0,41.1969,Low
+C0610,SUN TEKSTİL SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",56.8689,Moderate,already reached,reachable,145,548664,1.26946e+06,0.495606,45.5848,Low
+C0612,SUWEN TEKSTİL SANAYİ PAZARLAMA A.Ş.,Wholesale and retail trade,72.4673,High,reachable,reachable,30,468231,398859,0,60.7274,Moderate
+C0613,SÖKE DEĞİRMENCİLİK SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",70.6701,High,reachable,reachable,145,135446,661546,3.33333,59.1915,Moderate
+C0614,SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",75.7107,High,reachable,not reachable within the limits,188,284300,415144,0,64.4765,Moderate
+C0615,SÖNMEZ FİLAMENT SENTETİK İPLİK VE ELYAF SANAYİ A.Ş.,Real estate,52.9076,Moderate,already reached,not reachable within the limits,54,15418,248639,0,50.7429,Moderate
+C0616,SÖNMEZ PAMUKLU SANAYİİ A.Ş.,"Textiles, apparel and leather",52.2916,Moderate,already reached,not reachable within the limits,85,55388.8,419188,0,49.5292,Moderate
+C0619,SİLVERLİNE ENDÜSTRİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",72.9921,High,reachable,not reachable within the limits,160,113695,273699,1.66667,63.0446,Moderate
+C0620,SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,50.7475,Moderate,already reached,reachable,105,0,6.39433e+06,3.33333,41.9112,Low
+C0621,TAB GIDA SANAYİ VE TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",51.3948,Moderate,already reached,reachable,116,359381,3.66534e+06,3.33333,35.6691,Low
+C0622,TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,74.4367,High,reachable,reachable,155,0,1.4596e+06,2.57093,44.6096,Low
+C0624,TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş.,Health services,27.1502,Low,already reached,already reached,18,0,957215,0,21.9032,Low
+C0625,TARFİN TARIM A.Ş.,,91.2555,High,reachable,not reachable within the limits,181,247198,0,1.66667,85.2666,High
+C0626,TARKİM BİTKİ KORUMA SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",60.5449,Moderate,already reached,reachable,105,58732.1,388345,1.52313,52.0659,Moderate
+C0627,TAT GIDA SANAYİ A.Ş.,"Food, beverage and agriculture",76.1929,High,reachable,reachable,201,974099,1.07891e+06,0.660826,65.2297,Moderate
+C0628,TATLIPINAR ENERJİ ÜRETİM A.Ş.,Electricity and gas,74.4007,High,reachable,reachable,200,1.12821e+06,1.52872e+06,0,63.4431,Moderate
+C0629,TAV HAVALİMANLARI HOLDİNG A.Ş.,Holdings and investment companies,76.6605,High,reachable,reachable,210,1.71174e+07,2.52102e+07,3.33333,65.6677,Moderate
+C0633,TEK-ART İNŞAAT TİCARET TURİZM SANAYİ VE YATIRIMLAR A.Ş.,"Hotels, restaurants, sports and leisure",57.6475,Moderate,already reached,not reachable within the limits,21,32677.7,670300,0,52.7665,Moderate
+C0634,TEKFEN HOLDİNG A.Ş.,Holdings and investment companies,80.8609,High,reachable,not reachable within the limits,167,7.88142e+06,7.21949e+06,1.66667,68.0105,Moderate
+C0635,TEKNOSA İÇ VE DIŞ TİCARET A.Ş.,Wholesale and retail trade,93.1693,High,reachable,not reachable within the limits,156,3.23376e+06,0,1.52029,88.4673,High
+C0636,TEMAPOL POLİMER PLASTİK VE İNŞAAT SANAYİ TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",83.0096,High,reachable,reachable,212,202957,54954.3,1.40001,74.7612,High
+C0638,TERA FİNANSAL YATIRIMLAR HOLDİNG A.Ş.,Holdings and investment companies,45.3726,Low,already reached,already reached,16,33455.9,38071.6,0,34.6052,Low
+C0641,TERA YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,59.075,Moderate,already reached,reachable,30,3.01048e+07,0,0,48.2095,Low
+C0642,TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.,Holdings and investment companies,17.7195,Low,already reached,already reached,20,69197.4,1.14147e+06,0,11.8739,Low
+C0645,TGS DIŞ TİCARET A.Ş.,Wholesale and retail trade,73.3466,High,reachable,not reachable within the limits,20,4.70255e+06,0,0,67.0851,Moderate
+C0646,TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.,"Machinery, electrical equipment and vehicles",72.8792,High,reachable,reachable,194,1.70239e+07,1.73524e+07,0.197389,63.1181,Moderate
+C0647,TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,26.5269,Low,already reached,already reached,106,0,1.5688e+07,0,20.913,Low
+C0648,TR ANADOLU METAL MADENCİLİK İŞLETMELERİ A.Ş.,Mining and quarrying,22.7666,Low,already reached,already reached,16,0,2.58148e+06,0,20.6494,Low
+C0649,TR DOĞAL ENERJİ KAYNAKLARI ARAŞTIRMA VE ÜRETİM A.Ş.,Mining and quarrying,24.3405,Low,already reached,already reached,16,0,2.5437e+06,0,21.626,Low
+C0650,TRABZON LİMAN İŞLETMECİLİĞİ A.Ş.,Transport and rental,37.9545,Low,already reached,already reached,126,0,106643,3.33333,32.2178,Low
+C0651,TRABZONSPOR SPORTİF YATIRIM VE FUTBOL İŞLETMECİLİĞİ TİCARET A.Ş.,"Hotels, restaurants, sports and leisure",79.0894,High,reachable,not reachable within the limits,196,1.71246e+06,2.3573e+06,0,68.4994,Moderate
+C0652,TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,22.8847,Low,already reached,already reached,70,0,10361.5,1.66667,21.6874,Low
+C0653,TRIVE YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,86.6706,High,reachable,reachable,184,0,95556,4.82699,52.8336,Moderate
+C0654,TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,38.5441,Low,already reached,already reached,105,0,175131,3.33333,35.1024,Low
+C0655,TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",53.5294,Moderate,already reached,reachable,16,941921,2.68648e+06,0,44.6441,Low
+C0658,TUREKS TURUNÇ MADENCİLİK İÇ VE DIŞ TİCARET A.Ş.,"Cement, ceramics and glass",68.6178,Moderate,already reached,reachable,159,189389,427981,1.96375,54.8257,Moderate
+C0659,TUREKS TURİZM TAŞIMACILIK A.Ş.,Transport and rental,45.6024,Low,already reached,already reached,105,88615.6,1.09278e+06,3.33333,33.3807,Low
+C0661,TURK İLAÇ VE SERUM SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",91.6846,High,reachable,not reachable within the limits,180,1.05239e+06,688424,1.66667,81.9212,High
+C0662,TURKCELL İLETİŞİM HİZMETLERİ A.Ş.,Media and telecommunications,60.8341,Moderate,already reached,reachable,187,3.6186e+07,5.00573e+07,0,49.4174,Low
+C0663,TURKNET İLETİŞİM HİZMETLERİ A.Ş.,Media and telecommunications,72.1926,High,reachable,reachable,200,1.19373e+06,1.21659e+06,0.700777,62.7479,Moderate
+C0664,TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş.,Basic metals,78.0944,High,reachable,not reachable within the limits,166,806915,739078,1.26483,65.6124,Moderate
+C0665,TV8 TV YAYINCILIK A.Ş.,Media and telecommunications,66.0443,Moderate,already reached,reachable,187,683873,657422,0,57.1162,Moderate
+C0666,TÜMOSAN MOTOR VE TRAKTÖR SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",30.4972,Low,already reached,already reached,18,964335,2.44627e+06,0,20.5552,Low
+C0667,TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",53.9423,Moderate,already reached,reachable,112,3.33219e+07,5.91974e+07,0,42.6649,Low
+C0668,TÜRK ALTIN İŞLETMELERİ A.Ş.,Mining and quarrying,21.7499,Low,already reached,already reached,17,0,2.39272e+06,0,19.4492,Low
+C0669,TÜRK HAVA YOLLARI A.O.,Transport and rental,58.8244,Moderate,already reached,reachable,114,1.62823e+08,1.99674e+08,1.66667,46.5257,Low
+C0670,TÜRK PRYSMİAN KABLO VE SİSTEMLERİ A.Ş.,"Machinery, electrical equipment and vehicles",91.0486,High,reachable,not reachable within the limits,176,631698,0,1.8196,84.3181,High
+C0671,TÜRK TELEKOMÜNİKASYON A.Ş.,Media and telecommunications,58.5203,Moderate,already reached,reachable,14,3.21332e+07,4.26659e+07,0,47.3816,Low
+C0672,TÜRK TRAKTÖR VE ZİRAAT MAKİNELERİ A.Ş.,"Machinery, electrical equipment and vehicles",75.5639,High,reachable,reachable,168,2.28908e+06,3.96055e+06,0.492492,66.3967,Moderate
+C0673,TÜRK TUBORG BİRA VE MALT SANAYİİ A.Ş.,"Food, beverage and agriculture",56.8341,Moderate,already reached,reachable,15,3.56167e+06,4.73313e+06,0,46.0167,Low
+C0683,TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.,Holdings and investment companies,64.2794,Moderate,already reached,reachable,174,2.37673e+07,5.06933e+07,1.66667,52.4751,Moderate
+C0684,TİRYAKİ AGRO GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",86.0652,High,reachable,not reachable within the limits,193,1.21732e+07,4.9997e+06,1.72548,75.9619,High
+C0689,ULUSOY ELEKTRİK İMALAT TAAHHÜT VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",92.348,High,reachable,not reachable within the limits,158,328487,0,2.37484,89.3554,High
+C0690,ULUSOY UN SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",82.9098,High,reachable,reachable,199,2.99299e+06,2.24482e+06,1.91677,70.6275,High
+C0694,UŞAK SERAMİK SANAYİ A.Ş.,"Cement, ceramics and glass",75.7274,High,reachable,reachable,144,869024,1.07781e+06,1.09088,64.1477,Moderate
+C0697,VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,33.086,Low,already reached,already reached,121,0,3.11215e+06,0,28.0229,Low
+C0698,VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,65.9405,Moderate,already reached,not reachable within the limits,109,1288.09,8109.52,1.66667,57.8356,Moderate
+C0700,VAKKO TEKSTİL VE HAZIR GİYİM SANAYİ İŞLETMELERİ A.Ş.,Wholesale and retail trade,63.1826,Moderate,already reached,reachable,128,607085,1.58371e+06,0.263107,53.3763,Moderate
+C0701,VANET GIDA SANAYİ İÇ VE DIŞ TİCARET A.Ş.,"Food, beverage and agriculture",11.2589,Low,already reached,already reached,18,0,57222.5,0,6.56312,Low
+C0702,VBT YAZILIM A.Ş.,Technology and defence,65.4116,Moderate,already reached,reachable,171,157982,249169,3.33333,51.7203,Moderate
+C0703,VDF FİLO KİRALAMA A.Ş.,Transport and rental,51.1057,Moderate,already reached,reachable,107,130400,1.57684e+06,3.33333,38.5934,Low
+C0704,VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,70.0327,High,reachable,not reachable within the limits,40,424856,772145,0,59.6272,Moderate
+C0705,VERUSA HOLDİNG A.Ş.,Holdings and investment companies,54.3189,Moderate,already reached,not reachable within the limits,85,0,807747,0,50.0822,Moderate
+C0707,VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",83.571,High,reachable,not reachable within the limits,206,8.00146e+06,9.00182e+06,1.66667,73.6685,High
+C0708,VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",94.7289,High,not reachable within the limits,not reachable within the limits,174,3.22501e+07,0,1.66667,88.0052,High
+C0710,VİKİNG KAĞIT VE SELÜLOZ A.Ş.,"Paper, wood and other manufacturing",98.2465,High,not reachable within the limits,not reachable within the limits,101,1.29162e+06,0,0,92.0771,High
+C0711,VİŞNE MADENCİLİK ÜRETİM SANAYİ VE TİCARET A.Ş.,Mining and quarrying,38.0309,Low,already reached,already reached,92,0,101315,2.36049,33.8594,Low
+C0715,YAPI KREDİ YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,74.8248,High,reachable,not reachable within the limits,29,2.08185e+07,2.12525e+06,0,63.6371,Moderate
+C0717,YAPRAK SÜT VE BESİ ÇİFTLİKLERİ SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",44.9965,Low,already reached,already reached,15,6403.23,94802.5,0,38.3681,Low
+C0718,YATAŞ YATAK VE YORGAN SANAYİ TİCARET A.Ş.,"Textiles, apparel and leather",74.2782,High,reachable,reachable,139,1.97931e+06,2.39596e+06,2.60444,58.2224,Moderate
+C0721,YAYLA AGRO GIDA SANAYİ VE TİCARET A.Ş.,"Food, beverage and agriculture",69.7659,Moderate,already reached,reachable,168,3.62645e+06,3.16319e+06,0,57.5201,Moderate
+C0722,YAYLA ENERJİ ÜRETİM TURİZM VE İNŞAAT TİCARET A.Ş.,Construction and engineering,47.0713,Moderate,already reached,reachable,95,0,45394.6,1.66667,44.8567,Moderate
+C0723,YENİ GİMAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,7.10602,Low,already reached,already reached,12,0,678246,0,6.09346,Low
+C0724,YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.,Construction and engineering,73.5343,High,reachable,reachable,191,4.42996e+06,0,3.33333,62.9773,Moderate
+C0725,YEŞİL YAPI ENDÜSTRİSİ A.Ş.,Construction and engineering,20.2892,Low,already reached,already reached,11,13243.7,137125,0,19.2308,Low
+C0727,YONGA MOBİLYA SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",73.2554,High,reachable,reachable,147,139795,130340,0,60.9168,Moderate
+C0728,YÜKSELEN ÇELİK A.Ş.,Basic metals,79.7607,High,reachable,not reachable within the limits,128,118498,155856,0,69.4014,Moderate
+C0729,YÜNSA YÜNLÜ SANAYİ VE TİCARET A.Ş.,"Textiles, apparel and leather",38.0135,Low,already reached,already reached,15,0,598268,0,30.927,Low
+C0730,YİBİTAŞ YOZGAT İŞÇİ BİRLİĞİ İNŞAAT MALZEMELERİ TİCARET VE SANAYİ A.Ş.,"Cement, ceramics and glass",60.3086,Moderate,already reached,reachable,106,35258.9,233910,1.65804,51.7856,Moderate
+C0731,YİĞİT AKÜ MALZEMELERİ NAKLİYAT TURİZM İNŞAAT SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",54.9733,Moderate,already reached,reachable,105,332612,1.02853e+06,0.370303,45.071,Low
+C0732,Z GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,23.6158,Low,already reached,already reached,18,0,300044,0,18.0475,Low
+C0733,ZEDUR ENERJİ ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,37.6376,Low,already reached,already reached,17,28260.3,282278,0,32.021,Low
+C0734,ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,72.5301,High,reachable,reachable,176,1.40166e+06,942153,1.66667,62.2998,Moderate
+C0736,ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,83.364,High,reachable,not reachable within the limits,199,1.46238e+07,1.3067e+07,0,71.8994,High
+C0738,ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,20.4258,Low,already reached,already reached,18,0,9.39703e+06,0,14.8578,Low
+C0740,ÇAMSAN ENTEGRE AĞAÇ SANAYİ VE TİCARET A.Ş.,"Paper, wood and other manufacturing",72.3876,High,reachable,reachable,120,1.32601e+06,1.71596e+06,0.420275,60.9167,Moderate
+C0741,ÇAN2 TERMİK A.Ş.,Electricity and gas,48.229,Moderate,already reached,not reachable within the limits,94,0,773211,1.66667,46.8016,Moderate
+C0742,ÇATES ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,19.866,Low,already reached,already reached,16,0,1.49799e+06,0,14.4821,Low
+C0743,ÇAĞDAŞ CAM SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",30.6992,Low,already reached,already reached,18,67403.3,596664,0,24.118,Low
+C0745,ÇELEBİ HAVA SERVİSİ A.Ş.,Transport and rental,52.5427,Moderate,already reached,reachable,25,2.25886e+06,2.44542e+06,0,42.3716,Low
+C0746,ÇELİK HALAT VE TEL SANAYİİ A.Ş.,Basic metals,59.0955,Moderate,already reached,not reachable within the limits,130,64732.9,556722,0,53.6165,Moderate
+C0747,ÇELİK MOTOR TİCARET A.Ş.,Wholesale and retail trade,85.3039,High,reachable,reachable,197,849136,0,0.64698,72.0326,High
+C0748,ÇEMAŞ DÖKÜM SANAYİ A.Ş.,Basic metals,62.3288,Moderate,already reached,not reachable within the limits,138,28394.9,463648,0,57.0336,Moderate
+C0749,ÇEMTAŞ ÇELİK MAKİNA SANAYİ VE TİCARET A.Ş.,Basic metals,56.9398,Moderate,already reached,reachable,95,126662,905788,0,50.0795,Moderate
+C0750,ÇUHADAROĞLU METAL SANAYİ VE PAZARLAMA A.Ş.,Basic metals,95.6972,High,not reachable within the limits,not reachable within the limits,163,968721,0,0,90.8169,High
+C0752,ÇİMENTAŞ İZMİR ÇİMENTO FABRİKASI T.A.Ş.,"Cement, ceramics and glass",39.6409,Low,already reached,already reached,15,0,2.80085e+06,0,32.6926,Low
+C0753,ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.,"Cement, ceramics and glass",62.2524,Moderate,already reached,reachable,19,7.37203e+06,9.26009e+06,0,52.1252,Moderate
+C0754,ÖZAK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,33.1475,Low,already reached,already reached,126,0,7.786e+06,1.66667,28.0303,Low
+C0755,ÖZATA DENİZCİLİK SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",67.7299,Moderate,already reached,reachable,140,282412,716492,1.49626,57.6879,Moderate
+C0756,ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,27.1343,Low,already reached,already reached,77,0,162245,1.66667,25.7041,Low
+C0757,ÖZERDEN AMBALAJ SANAYİ A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",55.6277,Moderate,already reached,not reachable within the limits,119,0,39942.7,1.66667,50.1441,Moderate
+C0759,ÖZSU BALIK ÜRETİM A.Ş.,"Food, beverage and agriculture",65.8007,Moderate,already reached,reachable,29,375040,353250,0,57.0105,Moderate
+C0760,ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.,Basic metals,77.9403,High,reachable,reachable,142,592482,744154,0.8396,67.2097,Moderate
+C0761,ÜLKER BİSKÜVİ SANAYİ A.Ş.,"Food, beverage and agriculture",71.4196,High,reachable,reachable,194,1.21487e+07,1.26867e+07,0,62.7657,Moderate
+C0762,ÜNLÜ YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,75.1233,High,reachable,reachable,162,0,279883,3.33333,41.2886,Low
+C0763,ÜÇAY MÜHENDİSLİK ENERJİ VE İKLİMLENDİRME TEKNOLOJİLERİ A.Ş.,Construction and engineering,62.2291,Moderate,already reached,reachable,160,48667.9,206119,3.33333,45.3995,Low
+C0766,İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,92.1732,High,not reachable within the limits,not reachable within the limits,86,82218.7,0,0,84.5305,High
+C0767,İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş.,"Machinery, electrical equipment and vehicles",52.5458,Moderate,already reached,reachable,104,0,277365,1.00232,42.9554,Low
+C0768,İHLAS GAYRİMENKUL PROJE GELİŞTİRME VE TİCARET A.Ş.,Real estate,51.6658,Moderate,already reached,reachable,187,472995,488858,1.66667,42.0445,Low
+C0769,İHLAS GAZETECİLİK A.Ş.,Media and telecommunications,34.8986,Low,already reached,already reached,17,0,493370,0,29.4685,Low
+C0770,İHLAS HABER AJANSI A.Ş.,Media and telecommunications,66.5908,Moderate,already reached,not reachable within the limits,114,16522.4,50450.2,1.66667,57.4736,Moderate
+C0771,İHLAS HOLDİNG A.Ş.,Holdings and investment companies,83.0761,High,reachable,not reachable within the limits,198,3.25539e+06,2.87188e+06,0,71.4273,High
+C0772,İHLAS YAYIN HOLDİNG A.Ş.,Holdings and investment companies,65.8424,Moderate,already reached,reachable,130,214463,596865,1.66667,55.9384,Moderate
+C0773,İMAŞ MAKİNA SANAYİ A.Ş.,"Machinery, electrical equipment and vehicles",76.0384,High,reachable,not reachable within the limits,169,243271,554431,0,66.692,Moderate
+C0774,İNALLAR OTOMOTİV SANAYİ VE TİCARET A.Ş.,Wholesale and retail trade,78.9355,High,reachable,reachable,202,438123,485990,0.306599,68.3415,Moderate
+C0775,İNDEKS BİLGİSAYAR SİSTEMLERİ MÜHENDİSLİK SANAYİ VE TİCARET A.Ş.,Technology and defence,85.4228,High,reachable,reachable,196,1.62556e+06,1.98247e+06,5,64.12,Moderate
+C0776,İNFO YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,83.0524,High,reachable,not reachable within the limits,194,2.35433e+06,2.65233e+06,1.97159,75.159,High
+C0777,İNNOSA TEKNOLOJİ A.Ş.,Technology and defence,83.2197,High,reachable,not reachable within the limits,196,121214,106714,0,71.6627,High
+C0778,İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş.,Wholesale and retail trade,82.081,High,reachable,not reachable within the limits,185,325547,0,0,74.9908,High
+C0780,İSKENDERUN DEMİR VE ÇELİK A.Ş.,Basic metals,55.2474,Moderate,already reached,reachable,19,8.96671e+06,2.37244e+07,0,46.3165,Low
+C0785,İZ YATIRIM HOLDİNG A.Ş.,Holdings and investment companies,65.509,Moderate,already reached,not reachable within the limits,101,7804.82,51314.4,0,58.2339,Moderate
+C0786,İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.,Electricity and gas,32.4757,Low,already reached,already reached,85,0,461179,2.61404,28.3554,Low
+C0787,İZMİR DEMİR ÇELİK SANAYİ A.Ş.,Basic metals,78.5339,High,reachable,not reachable within the limits,176,4.58917e+06,5.45899e+06,0.626343,68.9541,Moderate
+C0788,İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.,"Chemicals, pharmaceuticals, petroleum and plastics",70.0845,High,reachable,reachable,145,26111,66123.2,1.66667,60.4122,Moderate
+C0791,İŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,51.0025,Moderate,already reached,not reachable within the limits,82,0,2.90964e+06,0,48.516,Moderate
+C0792,İŞ GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,18.6415,Low,already reached,already reached,15,0,1.45313e+06,0,12.3348,Low
+C0793,İŞ YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,73.2489,High,reachable,reachable,175,0,1.17717e+07,2.49017,48.2435,Low
+C0794,İŞ YATIRIM ORTAKLIĞI A.Ş.,Investment trusts,39.3346,Low,already reached,already reached,39,0,0,5,26.3536,Low
+C0795,İŞBİR HOLDİNG A.Ş.,Holdings and investment companies,70.2602,High,reachable,reachable,156,628684,1.50794e+06,1.66667,60.2172,Moderate
+C0796,İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.,"Textiles, apparel and leather",73.7241,High,reachable,reachable,168,461898,1.05176e+06,1.66667,63.5459,Moderate
+C0798,ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.,Real estate,54.2821,Moderate,already reached,not reachable within the limits,45,0,366717,0,52.1639,Moderate
+C0799,ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.,Brokerage houses,82.7661,High,reachable,reachable,136,0,304466,2.75642,43.8331,Low
+C0801,ŞOK MARKETLER TİCARET A.Ş.,Wholesale and retail trade,83.0926,High,reachable,reachable,199,1.05311e+07,0,0.852423,74.6041,High

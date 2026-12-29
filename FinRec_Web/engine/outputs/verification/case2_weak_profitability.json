@@ -1,0 +1,239 @@
+{
+  "mode": "existing_company",
+  "scoring_version": "v2.0",
+  "company_id": "C0741",
+  "company_name": "ÇAN2 TERMİK A.Ş.",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "ÇAN2 TERMİK A.Ş.: Improve Profitability (High); Improve Asset Efficiency (High).",
+  "financial_profile": {
+    "debt_to_equity": 0.075155,
+    "net_profit_margin": -0.162477,
+    "roa": -0.032361,
+    "asset_turnover": 0.199172,
+    "equity": 28766518.602,
+    "total_liabilities": 2161938.05,
+    "total_assets": 30928456.652,
+    "revenue": 6160091.89,
+    "net_income": -1000876.001,
+    "negative_equity": false,
+    "monetary_units": "thousand TL"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 8.5,
+      "level": "Low"
+    },
+    "profitability": {
+      "score": 91.4,
+      "level": "High"
+    },
+    "asset_return": {
+      "score": 84.6,
+      "level": "High"
+    },
+    "composite": {
+      "score": 48.2,
+      "level": "Moderate"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 1,
+      "priority_level": "High",
+      "priority_score": 91.4,
+      "urgency": "Immediate review",
+      "vulnerability_score": 91.4,
+      "vulnerability_level": "High",
+      "suitability_rating": 5.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 5.0,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is -16.2% against a reference median of 7.8%; it is lower (more adverse) than about 91% of 534 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: -20.2%, so the ratio is better this year.",
+        "Net losses were reported in 2 consecutive available years."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "Net Profit Margin of 0.0% is the edge of the Moderate band; at constant revenue this equals 1,000,876 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S3.loss_decomposition",
+          "title": "Loss decomposition",
+          "detail": "Separate operating, financing, tax and monetary-position items to locate the source of the loss."
+        },
+        {
+          "action_id": "S3.persistent_loss",
+          "title": "Persistent-loss turnaround review",
+          "detail": "Losses in 2 consecutive reported years: review the viability of loss-making lines."
+        },
+        {
+          "action_id": "S3.volume",
+          "title": "Revenue base assessment",
+          "detail": "Asset turnover is also weak: check whether fixed costs are spread over too little revenue."
+        },
+        {
+          "action_id": "S3.cost",
+          "title": "Operating cost analysis",
+          "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+        }
+      ],
+      "near_tie_with_next": true
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 2,
+      "priority_level": "High",
+      "priority_score": 89.6,
+      "urgency": "Immediate review",
+      "vulnerability_score": 84.6,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.73,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.52,
+      "priority_adjustments": [
+        {
+          "reason": "weak asset turnover confirms an asset-use problem",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "ROA is -3.2% against a reference median of 6.1%; it is lower (more adverse) than about 85% of 545 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: -4.8%, so the ratio is better this year.",
+        "DuPont check: asset turnover is 0.20 (peer median 0.67), so the low return is mainly turnover-driven."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "ROA of 0.0% is the edge of the Moderate band; at constant total assets this equals 1,000,876 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S4.utilization",
+          "title": "Asset utilization assessment",
+          "detail": "Turnover is 0.20 against a peer median of 0.67: check capacity use, receivables and inventory days."
+        },
+        {
+          "action_id": "S4.asset_review",
+          "title": "Low-return asset review",
+          "detail": "Rank asset groups by return and flag idle or non-core items."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 3,
+      "priority_level": "Low",
+      "priority_score": 8.5,
+      "urgency": "Monitor",
+      "vulnerability_score": 8.5,
+      "vulnerability_level": "Low",
+      "suitability_rating": 1.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 1.0,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Debt-to-Equity is 0.08 against a reference median of 0.62; it is higher (more adverse) than about 8% of 543 non-financial peers.",
+        "Previous year: 0.15, so the ratio is better this year."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S2.monitor",
+          "title": "Monitor leverage",
+          "detail": "No deleveraging action is indicated by D/E; track it annually."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0053",
+      "company_name": "ALTINYAĞ MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 1.65,
+      "debt_to_equity": 0.0527,
+      "net_profit_margin": -0.118,
+      "roa": -0.0358,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0756",
+      "company_name": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 4.49,
+      "debt_to_equity": 0.012,
+      "net_profit_margin": -0.0769,
+      "roa": -0.0018,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": 5.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0576",
+      "company_name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 4.73,
+      "debt_to_equity": 0.1466,
+      "net_profit_margin": -0.7448,
+      "roa": -0.0557,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0726",
+      "company_name": "YEŞİL YATIRIM HOLDİNG A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 4.93,
+      "debt_to_equity": 0.1363,
+      "net_profit_margin": null,
+      "roa": 0.024,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": null,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0698",
+      "company_name": "VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 4.96,
+      "debt_to_equity": 0.0109,
+      "net_profit_margin": null,
+      "roa": 0.0119,
+      "original_ratings": {
+        "S2": 1.0,
+        "S3": null,
+        "S4": 4.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

@@ -1,0 +1,221 @@
+{
+  "mode": "new_company",
+  "scoring_version": "v2.0",
+  "company_id": null,
+  "company_name": "Hypothetical Manufacturing Co. (not a real company)",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "Hypothetical Manufacturing Co. (not a real company): Reduce Debt (Medium).",
+  "financial_profile": {
+    "debt_to_equity": 0.790698,
+    "net_profit_margin": 0.109756,
+    "roa": 0.116883,
+    "asset_turnover": 1.064935,
+    "equity": 430000.0,
+    "total_liabilities": 340000.0,
+    "total_assets": 770000.0,
+    "revenue": 820000.0,
+    "net_income": 90000.0,
+    "negative_equity": false,
+    "monetary_units": "input currency units",
+    "interest_bearing_debt_to_equity": 0.3488
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 59.9,
+      "level": "Moderate"
+    },
+    "profitability": {
+      "score": 42.9,
+      "level": "Low"
+    },
+    "asset_return": {
+      "score": 26.1,
+      "level": "Low"
+    },
+    "composite": {
+      "score": 47.2,
+      "level": "Low"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 1,
+      "priority_level": "Medium",
+      "priority_score": 54.9,
+      "urgency": "Planned review",
+      "vulnerability_score": 59.9,
+      "vulnerability_level": "Moderate",
+      "suitability_rating": 3.49,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 3.17,
+      "priority_adjustments": [
+        {
+          "reason": "need score improved by 29 points in one year",
+          "points": -5.0
+        }
+      ],
+      "reasoning": [
+        "Debt-to-Equity is 0.79 against a reference median of 0.62; it is higher (more adverse) than about 60% of 543 non-financial peers.",
+        "Previous year: 2.40, so the ratio is better this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Low band",
+        "threshold_ratio": 0.6218,
+        "message": "Debt-to-Equity of 0.62 is the edge of the Low band; at constant equity this equals 72,609 less total liabilities."
+      },
+      "actions": [
+        {
+          "action_id": "S2.refinancing",
+          "title": "Refinancing options review",
+          "detail": "The company is profitable: compare refinancing terms and the scope for deleveraging from retained earnings."
+        },
+        {
+          "action_id": "S2.structure",
+          "title": "Capital structure analysis",
+          "detail": "Leverage is above the peer median but not extreme: set a target range before adding new liabilities."
+        },
+        {
+          "action_id": "S2.maturity",
+          "title": "Debt maturity review",
+          "detail": "Short-term items are 68% of total liabilities; map the maturity profile against expected cash inflows."
+        },
+        {
+          "action_id": "S2.fin_debt",
+          "title": "Interest-bearing debt check",
+          "detail": "Interest-bearing debt is 44% of total liabilities; direct the review to payables and other operating liabilities."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 2,
+      "priority_level": "Low",
+      "priority_score": 42.9,
+      "urgency": "Monitor",
+      "vulnerability_score": 42.9,
+      "vulnerability_level": "Low",
+      "suitability_rating": 2.64,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 2.37,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is 11.0% against a reference median of 7.8%; it is lower (more adverse) than about 43% of 534 non-financial peers.",
+        "Previous year: -5.0%, so the ratio is better this year."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S3.monitor",
+          "title": "Monitor margin",
+          "detail": "No profitability intervention is indicated by the net margin; track it annually."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 3,
+      "priority_level": "Low",
+      "priority_score": 26.1,
+      "urgency": "Monitor",
+      "vulnerability_score": 26.1,
+      "vulnerability_level": "Low",
+      "suitability_rating": 1.8,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 1.56,
+      "priority_adjustments": [],
+      "reasoning": [
+        "ROA is 11.7% against a reference median of 6.1%; it is lower (more adverse) than about 26% of 545 non-financial peers.",
+        "Previous year: -4.1%, so the ratio is better this year."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S4.monitor",
+          "title": "Monitor asset returns",
+          "detail": "No asset-efficiency action is indicated by ROA; track it annually."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0707",
+      "company_name": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 2.04,
+      "debt_to_equity": 1.4481,
+      "net_profit_margin": 0.1415,
+      "roa": 0.1618,
+      "original_ratings": {
+        "S2": 3.0,
+        "S3": 2.0,
+        "S4": 1.0
+      }
+    },
+    {
+      "company_id": "C0038",
+      "company_name": "AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 3.12,
+      "debt_to_equity": 1.1983,
+      "net_profit_margin": 0.1709,
+      "roa": 0.1886,
+      "original_ratings": {
+        "S2": 3.0,
+        "S3": 3.0,
+        "S4": 2.0
+      }
+    },
+    {
+      "company_id": "C0545",
+      "company_name": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 3.25,
+      "debt_to_equity": 1.3923,
+      "net_profit_margin": 0.1921,
+      "roa": 0.1813,
+      "original_ratings": {
+        "S2": 3.0,
+        "S3": 2.0,
+        "S4": 2.0
+      }
+    },
+    {
+      "company_id": "C0355",
+      "company_name": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 3.74,
+      "debt_to_equity": 1.1187,
+      "net_profit_margin": 0.1556,
+      "roa": 0.1651,
+      "original_ratings": {
+        "S2": 3.0,
+        "S3": 2.0,
+        "S4": 1.0
+      }
+    },
+    {
+      "company_id": "C0186",
+      "company_name": "DERLÜKS YATIRIM HOLDİNG A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 3.81,
+      "debt_to_equity": 1.4372,
+      "net_profit_margin": 0.1177,
+      "roa": 0.1813,
+      "original_ratings": {
+        "S2": 4.0,
+        "S3": 3.0,
+        "S4": 2.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

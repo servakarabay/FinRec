@@ -1,0 +1,225 @@
+{
+  "mode": "new_company",
+  "scoring_version": "v2.0",
+  "company_id": null,
+  "company_name": "Hypothetical Ratio-Only Co.",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "Hypothetical Ratio-Only Co.: Improve Asset Efficiency (Medium); Improve Profitability (Medium); Reduce Debt (Medium).",
+  "financial_profile": {
+    "debt_to_equity": 0.9,
+    "net_profit_margin": 0.02,
+    "roa": 0.01,
+    "asset_turnover": 0.5,
+    "equity": null,
+    "total_liabilities": null,
+    "total_assets": null,
+    "revenue": null,
+    "net_income": null,
+    "negative_equity": false,
+    "monetary_units": "input currency units"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 63.9,
+      "level": "Moderate"
+    },
+    "profitability": {
+      "score": 69.3,
+      "level": "Moderate"
+    },
+    "asset_return": {
+      "score": 73.6,
+      "level": "Moderate"
+    },
+    "composite": {
+      "score": 67.7,
+      "level": "Moderate"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 1,
+      "priority_level": "Medium",
+      "priority_score": 73.6,
+      "urgency": "Planned review",
+      "vulnerability_score": 73.6,
+      "vulnerability_level": "Moderate",
+      "suitability_rating": 4.18,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.26,
+      "priority_adjustments": [],
+      "reasoning": [
+        "ROA is 1.0% against a reference median of 6.1%; it is lower (more adverse) than about 74% of 545 non-financial peers."
+      ],
+      "gap_to_next_band": {
+        "target": "Low band",
+        "threshold_ratio": 0.0606,
+        "message": "ROA of 6.1% is the edge of the Low band."
+      },
+      "actions": [
+        {
+          "action_id": "S4.asset_review",
+          "title": "Low-return asset review",
+          "detail": "Rank asset groups by return and flag idle or non-core items."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 2,
+      "priority_level": "Medium",
+      "priority_score": 69.3,
+      "urgency": "Planned review",
+      "vulnerability_score": 69.3,
+      "vulnerability_level": "Moderate",
+      "suitability_rating": 3.96,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.0,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is 2.0% against a reference median of 7.8%; it is lower (more adverse) than about 69% of 534 non-financial peers."
+      ],
+      "gap_to_next_band": {
+        "target": "Low band",
+        "threshold_ratio": 0.0777,
+        "message": "Net Profit Margin of 7.8% is the edge of the Low band."
+      },
+      "actions": [
+        {
+          "action_id": "S3.margin",
+          "title": "Profit margin improvement opportunities",
+          "detail": "The company is profitable but below the peer median: prioritise the largest margin gaps by segment."
+        },
+        {
+          "action_id": "S3.cost",
+          "title": "Operating cost analysis",
+          "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 3,
+      "priority_level": "Medium",
+      "priority_score": 63.9,
+      "urgency": "Planned review",
+      "vulnerability_score": 63.9,
+      "vulnerability_level": "Moderate",
+      "suitability_rating": 3.7,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.0,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Debt-to-Equity is 0.90 against a reference median of 0.62; it is higher (more adverse) than about 64% of 543 non-financial peers."
+      ],
+      "gap_to_next_band": {
+        "target": "Low band",
+        "threshold_ratio": 0.6218,
+        "message": "Debt-to-Equity of 0.62 is the edge of the Low band."
+      },
+      "actions": [
+        {
+          "action_id": "S2.refinancing",
+          "title": "Refinancing options review",
+          "detail": "The company is profitable: compare refinancing terms and the scope for deleveraging from retained earnings."
+        },
+        {
+          "action_id": "S2.structure",
+          "title": "Capital structure analysis",
+          "detail": "Leverage is above the peer median but not extreme: set a target range before adding new liabilities."
+        },
+        {
+          "action_id": "S2.maturity_data",
+          "title": "Obtain the liability breakdown",
+          "detail": "Split total liabilities into interest-bearing debt, trade payables and other items, by maturity, before deciding on any deleveraging route."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0385",
+      "company_name": "KLİMASAN KLİMA SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 0.93,
+      "debt_to_equity": 1.6285,
+      "net_profit_margin": 0.0494,
+      "roa": 0.0322,
+      "original_ratings": {
+        "S2": 4.0,
+        "S3": 4.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0387",
+      "company_name": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 1.3,
+      "debt_to_equity": 0.905,
+      "net_profit_margin": 0.0154,
+      "roa": 0.0089,
+      "original_ratings": {
+        "S2": 4.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0155",
+      "company_name": "BİRLEŞİM MÜHENDİSLİK ISITMA SOĞUTMA HAVALANDIRMA SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 1.47,
+      "debt_to_equity": 1.5986,
+      "net_profit_margin": 0.0511,
+      "roa": 0.0356,
+      "original_ratings": {
+        "S2": 4.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0013",
+      "company_name": "AG ANADOLU GRUBU HOLDİNG A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 2.5,
+      "debt_to_equity": 1.8435,
+      "net_profit_margin": 0.0428,
+      "roa": 0.0317,
+      "original_ratings": {
+        "S2": 4.0,
+        "S3": 4.0,
+        "S4": 3.0
+      }
+    },
+    {
+      "company_id": "C0253",
+      "company_name": "ERCİYAS ÇELİK BORU SANAYİ A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 2.66,
+      "debt_to_equity": 1.7812,
+      "net_profit_margin": 0.0525,
+      "roa": 0.0359,
+      "original_ratings": {
+        "S2": 4.0,
+        "S3": 4.0,
+        "S4": 5.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

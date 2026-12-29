@@ -1,0 +1,252 @@
+{
+  "mode": "new_company",
+  "scoring_version": "v2.0",
+  "company_id": null,
+  "company_name": "Hypothetical Manufacturing Co. (not a real company)",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "Hypothetical Manufacturing Co. (not a real company): Improve Profitability (High); Reduce Debt (High); Improve Asset Efficiency (High).",
+  "financial_profile": {
+    "debt_to_equity": 2.4,
+    "net_profit_margin": -0.05,
+    "roa": -0.041176,
+    "asset_turnover": 0.823529,
+    "equity": 250000.0,
+    "total_liabilities": 600000.0,
+    "total_assets": 850000.0,
+    "revenue": 700000.0,
+    "net_income": -35000.0,
+    "negative_equity": false,
+    "monetary_units": "input currency units",
+    "interest_bearing_debt_to_equity": 1.52
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 89.0,
+      "level": "High"
+    },
+    "profitability": {
+      "score": 85.8,
+      "level": "High"
+    },
+    "asset_return": {
+      "score": 86.1,
+      "level": "High"
+    },
+    "composite": {
+      "score": 87.4,
+      "level": "High"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 1,
+      "priority_level": "High",
+      "priority_score": 95.8,
+      "urgency": "Immediate review",
+      "vulnerability_score": 85.8,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.79,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.39,
+      "priority_adjustments": [
+        {
+          "reason": "high leverage limits loss absorption",
+          "points": 5.0
+        },
+        {
+          "reason": "need score worsened by 16 points in one year",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "Net Profit Margin is -5.0% against a reference median of 7.8%; it is lower (more adverse) than about 86% of 534 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: 1.7%, so the ratio is worse this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "Net Profit Margin of 0.0% is the edge of the Moderate band; at constant revenue this equals 35,000 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S3.loss_decomposition",
+          "title": "Loss decomposition",
+          "detail": "Separate operating, financing, tax and monetary-position items to locate the source of the loss."
+        },
+        {
+          "action_id": "S3.cost",
+          "title": "Operating cost analysis",
+          "detail": "Benchmark cost of sales and operating expenses to revenue against peers with a similar profile."
+        }
+      ],
+      "near_tie_with_next": true
+    },
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 2,
+      "priority_level": "High",
+      "priority_score": 94.0,
+      "urgency": "Immediate review",
+      "vulnerability_score": 89.0,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.95,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 5.0,
+      "priority_adjustments": [
+        {
+          "reason": "net loss erodes equity",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "Debt-to-Equity is 2.40 against a reference median of 0.62; it is higher (more adverse) than about 89% of 543 non-financial peers.",
+        "Previous year: 1.62, so the ratio is worse this year.",
+        "A net loss in the same year reduces equity and pushes leverage up further."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 1.4957,
+        "message": "Debt-to-Equity of 1.50 is the edge of the Moderate band; at constant equity this equals 226,069 less total liabilities."
+      },
+      "actions": [
+        {
+          "action_id": "S2.financing_cost",
+          "title": "Financing cost assessment",
+          "detail": "The company is loss-making and highly levered: isolate finance expenses to test how much of the loss they explain."
+        },
+        {
+          "action_id": "S2.maturity",
+          "title": "Debt maturity review",
+          "detail": "Short-term items are 70% of total liabilities; map the maturity profile against expected cash inflows."
+        },
+        {
+          "action_id": "S2.fin_debt",
+          "title": "Interest-bearing debt check",
+          "detail": "Interest-bearing debt is 63% of total liabilities; direct the review to borrowings."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 3,
+      "priority_level": "High",
+      "priority_score": 91.1,
+      "urgency": "Near-term review",
+      "vulnerability_score": 86.1,
+      "vulnerability_level": "High",
+      "suitability_rating": 4.8,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.58,
+      "priority_adjustments": [
+        {
+          "reason": "need score worsened by 15 points in one year",
+          "points": 5.0
+        }
+      ],
+      "reasoning": [
+        "ROA is -4.1% against a reference median of 6.1%; it is lower (more adverse) than about 86% of 545 non-financial peers.",
+        "The value is negative because the company reported a net loss, which places it in the High band by rule.",
+        "Previous year: 1.6%, so the ratio is worse this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 0.0,
+        "message": "ROA of 0.0% is the edge of the Moderate band; at constant total assets this equals 35,000 more net profit."
+      },
+      "actions": [
+        {
+          "action_id": "S4.asset_review",
+          "title": "Low-return asset review",
+          "detail": "Rank asset groups by return and flag idle or non-core items."
+        },
+        {
+          "action_id": "S4.capital_allocation",
+          "title": "Capital allocation review",
+          "detail": "Compare planned investments with the current return on assets before committing capital."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0450",
+      "company_name": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 0.54,
+      "debt_to_equity": 4.0706,
+      "net_profit_margin": 0.0033,
+      "roa": 0.003,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0473",
+      "company_name": "MMC SANAYİ VE TİCARİ YATIRIMLAR A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 0.83,
+      "debt_to_equity": 4.1218,
+      "net_profit_margin": null,
+      "roa": 0.0032,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": null,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0067",
+      "company_name": "ARMADA BİLGİSAYAR SİSTEMLERİ SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 1.05,
+      "debt_to_equity": 4.0504,
+      "net_profit_margin": -0.0032,
+      "roa": -0.0046,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0761",
+      "company_name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 1.23,
+      "debt_to_equity": 3.9279,
+      "net_profit_margin": 0.0071,
+      "roa": 0.0053,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 5.0,
+        "S4": 5.0
+      }
+    },
+    {
+      "company_id": "C0235",
+      "company_name": "EKİZ KİMYA SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2020,
+      "distance": 1.35,
+      "debt_to_equity": 3.5979,
+      "net_profit_margin": 0.0044,
+      "roa": 0.0039,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 4.0,
+        "S4": 4.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

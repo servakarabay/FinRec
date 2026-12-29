@@ -1,0 +1,108 @@
+{
+  "mode": "new_company",
+  "scoring_version": "v2.0",
+  "company_id": null,
+  "company_name": "Hypothetical Sparse Co.",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "Hypothetical Sparse Co.: no strategy can be ranked with the available information.",
+  "financial_profile": {
+    "debt_to_equity": null,
+    "net_profit_margin": null,
+    "roa": null,
+    "asset_turnover": null,
+    "equity": null,
+    "total_liabilities": null,
+    "total_assets": null,
+    "revenue": 100000.0,
+    "net_income": null,
+    "negative_equity": false,
+    "monetary_units": "input currency units"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": null,
+      "level": "Insufficient information"
+    },
+    "profitability": {
+      "score": null,
+      "level": "Insufficient information"
+    },
+    "asset_return": {
+      "score": null,
+      "level": "Insufficient information"
+    },
+    "composite": {
+      "score": null,
+      "level": "Insufficient information"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": null,
+      "priority_level": "Not assessed",
+      "priority_score": null,
+      "urgency": "Not assessed",
+      "vulnerability_score": null,
+      "vulnerability_level": "Insufficient information",
+      "suitability_rating": null,
+      "suitability_basis": "not_available",
+      "model_predicted_suitability": null,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Debt-to-Equity is not available or not interpretable; no rating is given."
+      ],
+      "gap_to_next_band": null,
+      "actions": []
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": null,
+      "priority_level": "Not assessed",
+      "priority_score": null,
+      "urgency": "Not assessed",
+      "vulnerability_score": null,
+      "vulnerability_level": "Insufficient information",
+      "suitability_rating": null,
+      "suitability_basis": "not_available",
+      "model_predicted_suitability": null,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is not available or not interpretable; no rating is given."
+      ],
+      "gap_to_next_band": null,
+      "actions": []
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": null,
+      "priority_level": "Not assessed",
+      "priority_score": null,
+      "urgency": "Not assessed",
+      "vulnerability_score": null,
+      "vulnerability_level": "Insufficient information",
+      "suitability_rating": null,
+      "suitability_basis": "not_available",
+      "model_predicted_suitability": null,
+      "priority_adjustments": [],
+      "reasoning": [
+        "ROA is not available or not interpretable; no rating is given."
+      ],
+      "gap_to_next_band": null,
+      "actions": []
+    }
+  ],
+  "similar_companies": [],
+  "data_quality_warnings": [
+    "Insufficient information for leverage vulnerability.",
+    "Insufficient information for profitability vulnerability.",
+    "Insufficient information for asset return vulnerability.",
+    "Composite vulnerability needs leverage and at least one earnings indicator; no category is given.",
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}

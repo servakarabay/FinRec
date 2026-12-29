@@ -1,0 +1,211 @@
+{
+  "mode": "existing_company",
+  "scoring_version": "v2.0",
+  "company_id": "C0319",
+  "company_name": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+  "fiscal_year": 2025,
+  "peer_class": "corporate",
+  "headline": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.: Reduce Debt (High).",
+  "financial_profile": {
+    "debt_to_equity": 2.665376,
+    "net_profit_margin": 0.094046,
+    "roa": 0.065822,
+    "asset_turnover": 0.699888,
+    "equity": 17749149.017,
+    "total_liabilities": 47308164.06,
+    "total_assets": 65057313.077,
+    "revenue": 45532849.493,
+    "net_income": 4282200.089,
+    "negative_equity": false,
+    "monetary_units": "thousand TL"
+  },
+  "vulnerability": {
+    "leverage": {
+      "score": 90.4,
+      "level": "High"
+    },
+    "profitability": {
+      "score": 46.1,
+      "level": "Low"
+    },
+    "asset_return": {
+      "score": 48.1,
+      "level": "Low"
+    },
+    "composite": {
+      "score": 68.7,
+      "level": "Moderate"
+    }
+  },
+  "recommendations": [
+    {
+      "strategy_id": "S2",
+      "strategy_name": "Reduce Debt",
+      "rank": 1,
+      "priority_level": "High",
+      "priority_score": 90.4,
+      "urgency": "Near-term review",
+      "vulnerability_score": 90.4,
+      "vulnerability_level": "High",
+      "suitability_rating": 5.0,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 4.84,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Debt-to-Equity is 2.67 against a reference median of 0.62; it is higher (more adverse) than about 90% of 543 non-financial peers.",
+        "Previous year: 4.07, so the ratio is better this year."
+      ],
+      "gap_to_next_band": {
+        "target": "Moderate band",
+        "threshold_ratio": 1.4957,
+        "message": "Debt-to-Equity of 1.50 is the edge of the Moderate band; at constant equity this equals 20,760,303 less total liabilities."
+      },
+      "actions": [
+        {
+          "action_id": "S2.refinancing",
+          "title": "Refinancing options review",
+          "detail": "The company is profitable: compare refinancing terms and the scope for deleveraging from retained earnings."
+        },
+        {
+          "action_id": "S2.maturity",
+          "title": "Debt maturity review",
+          "detail": "Short-term items are 55% of total liabilities; map the maturity profile against expected cash inflows."
+        },
+        {
+          "action_id": "S2.fin_debt",
+          "title": "Interest-bearing debt check",
+          "detail": "Interest-bearing debt is 30% of total liabilities; direct the review to payables and other operating liabilities."
+        }
+      ]
+    },
+    {
+      "strategy_id": "S4",
+      "strategy_name": "Improve Asset Efficiency",
+      "rank": 2,
+      "priority_level": "Low",
+      "priority_score": 48.1,
+      "urgency": "Monitor",
+      "vulnerability_score": 48.1,
+      "vulnerability_level": "Low",
+      "suitability_rating": 2.9,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 3.38,
+      "priority_adjustments": [],
+      "reasoning": [
+        "ROA is 6.6% against a reference median of 6.1%; it is lower (more adverse) than about 48% of 545 non-financial peers.",
+        "Previous year: 8.6%, so the ratio is worse this year."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S4.monitor",
+          "title": "Monitor asset returns",
+          "detail": "No asset-efficiency action is indicated by ROA; track it annually."
+        }
+      ],
+      "near_tie_with_next": true
+    },
+    {
+      "strategy_id": "S3",
+      "strategy_name": "Improve Profitability",
+      "rank": 3,
+      "priority_level": "Low",
+      "priority_score": 46.1,
+      "urgency": "Monitor",
+      "vulnerability_score": 46.1,
+      "vulnerability_level": "Low",
+      "suitability_rating": 2.8,
+      "suitability_basis": "rule_v2",
+      "model_predicted_suitability": 2.84,
+      "priority_adjustments": [],
+      "reasoning": [
+        "Net Profit Margin is 9.4% against a reference median of 7.8%; it is lower (more adverse) than about 46% of 534 non-financial peers.",
+        "Previous year: 10.3%, so the ratio is worse this year."
+      ],
+      "gap_to_next_band": null,
+      "actions": [
+        {
+          "action_id": "S3.monitor",
+          "title": "Monitor margin",
+          "detail": "No profitability intervention is indicated by the net margin; track it annually."
+        }
+      ]
+    }
+  ],
+  "similar_companies": [
+    {
+      "company_id": "C0715",
+      "company_name": "YAPI KREDİ YATIRIM MENKUL DEĞERLER A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 1.29,
+      "debt_to_equity": 4.8715,
+      "net_profit_margin": 0.1241,
+      "roa": 0.0921,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 3.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0514",
+      "company_name": "OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş.",
+      "fiscal_year": 2022,
+      "distance": 2.49,
+      "debt_to_equity": 5.7297,
+      "net_profit_margin": 0.129,
+      "roa": 0.0876,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 3.0,
+        "S4": 4.0
+      }
+    },
+    {
+      "company_id": "C0135",
+      "company_name": "BRİSA BRIDGESTONE SABANCI LASTİK SANAYİ VE TİCARET A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 3.59,
+      "debt_to_equity": 3.456,
+      "net_profit_margin": 0.1514,
+      "roa": 0.0976,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 3.0,
+        "S4": 3.0
+      }
+    },
+    {
+      "company_id": "C0212",
+      "company_name": "DÖKTAŞ DÖKÜMCÜLÜK TİCARET VE SANAYİ A.Ş.",
+      "fiscal_year": 2021,
+      "distance": 3.76,
+      "debt_to_equity": 3.4724,
+      "net_profit_margin": 0.1278,
+      "roa": 0.0822,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 3.0,
+        "S4": 3.0
+      }
+    },
+    {
+      "company_id": "C0761",
+      "company_name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+      "fiscal_year": 2023,
+      "distance": 3.8,
+      "debt_to_equity": 2.1103,
+      "net_profit_margin": 0.0756,
+      "roa": 0.0686,
+      "original_ratings": {
+        "S2": 5.0,
+        "S3": 3.0,
+        "S4": 3.0
+      }
+    }
+  ],
+  "data_quality_warnings": [
+    "Scores compare with all non-financial companies; read them together with the sector comparison."
+  ],
+  "disclaimer": "Relative vulnerability indicators and analytical suggestions only. Not a credit rating, default probability or investment advice; financial benefit is not validated."
+}
