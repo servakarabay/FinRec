@@ -1,8 +1,11 @@
-## Data
+## AI Tools
+
 | AI Tool | Use |
 |---|---|
 |Claude|Most of the coding phases, graph-based system, web application|
 |ChatGPT|Data preparation, syntax checks|
+
+## Data
 
 | Source | Use |
 |---|---|
