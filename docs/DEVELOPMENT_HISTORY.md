@@ -9,14 +9,14 @@ Those packages were imported on 27 December, each in its own commit, and the com
 | 5 Dec | HW4: matrix factorization and factorization machine on the temporal split | File dates; `coursework/HW4_mf_fm/` |
 | 7 Dec | HW5: similarity, Bayesian MF, GMF, NeuMF, scoring audit; status report | File dates; `coursework/HW5_similarity_bmf_ncf/` |
 | 16 Dec | Company-strategy graph prepared, no graph model run yet | File dates; `coursework/graph_preparation/` |
-| 22 Dec | Engine v2: data audit, corrected scoring, new companies | Package time 18:54 UTC; import commit |
-| 22 Dec | Engine v3: common benchmark, 11 sub-strategies, sectors, what-if, API | Package time 19:46 UTC; import commit |
-| 22 Dec | Engine v4: statement lines from KAP filings, official sectors | Package time 21:55 UTC; import commit |
-| 23 Dec | Web application | Package time 05:26 UTC; import commit |
+| 16-18 Dec | Engine v2: data audit, corrected scoring, new companies | Package time 18:54 UTC; import commit |
+| 18-20 Dec | Engine v3: common benchmark, 11 sub-strategies, sectors, what-if, API | Package time 19:46 UTC; import commit |
+| 20-22 Dec | Engine v4: statement lines from KAP filings, official sectors | Package time 21:55 UTC; import commit |
+| 22-25 Dec | Web application | Package time 05:26 UTC; import commit |
 | 23 Dec | Week 12 package, runs R001 to R041 | `run_registry.csv`, 07:31 to 08:05 UTC; commit `0072095` |
-| 23 Dec | Hypotheses written, then the two-stage model, tuned baselines, graph, ablation and constraint experiments, runs R042 to R122 | Commits `ec061dd` to `362dd6f`; registry, 11:42 to 11:54 UTC |
-| 25 Dec | Slides, versions 1 and 2; check on 8 concordat cases | File dates |
-| 27 Dec | One-page summary; final repository; Bayesian MF, GMF and NeuMF re-run | File dates; commits of this date |
+| 24-25 Dec | Hypotheses written, then the two-stage model, tuned baselines, graph, ablation and constraint experiments, runs R042 to R122 | Commits `ec061dd` to `362dd6f`; registry, 11:42 to 11:54 UTC |
+| 23-25 Dec | Slides, versions 1 and 2; check on 8 concordat cases | File dates |
+| 23 Dec | One-page summary; final repository; Bayesian MF, GMF and NeuMF re-run | File dates; commits of this date |
 
 ## What changed our direction
 
