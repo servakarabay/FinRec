@@ -4,8 +4,8 @@ import { useNavigate } from "react-router-dom";
 import { useApi, type Json } from "../api";
 
 /** Search by name, ticker or company number. Results come from the engine's company directory. */
-export function CompanySearch({ section = "profile", autoFocus, onDone, placeholder = "Search by company name or ticker" }:
-  { section?: string; autoFocus?: boolean; onDone?: () => void; placeholder?: string }) {
+export function CompanySearch({ section = "profile", autoFocus, onDone, onPick, placeholder = "Search by company name or ticker" }:
+  { section?: string; autoFocus?: boolean; onDone?: () => void; onPick?: (c: Json) => void; placeholder?: string }) {
   const [q, setQ] = useState("");
   const [at, setAt] = useState(0);
   const [open, setOpen] = useState(false);
@@ -15,7 +15,7 @@ export function CompanySearch({ section = "profile", autoFocus, onDone, placehol
   const { data, error, loading } = useApi(text ? `/api/engine/companies?limit=12&q=${encodeURIComponent(text)}` : null, undefined, 120);
   const rows: Json[] = text && data ? data : [];
   useEffect(() => setAt(0), [data]);
-  const choose = (c: Json) => { setQ(""); setOpen(false); onDone?.(); go(`/company/${c.company_id}/${section}?year=${c.years.at(-1)}`); };
+  const choose = (c: Json) => { setQ(""); setOpen(false); onDone?.(); if (onPick) onPick(c); else go(`/company/${c.company_id}/${section}?year=${c.years.at(-1)}`); };
   return (
     <div className="search" ref={box} onBlur={(e) => { if (!box.current?.contains(e.relatedTarget)) setOpen(false); }}>
       <Search size={16} aria-hidden="true" />

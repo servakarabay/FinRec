@@ -1,4 +1,4 @@
-import { BookOpen, Building2, ChartNoAxesColumn, FilePlus2, HeartPulse, LayoutGrid, Scale, Search, SlidersHorizontal, Target } from "lucide-react";
+import { BookOpen, Building2, ChartNoAxesColumn, FilePlus2, HeartPulse, LayoutGrid, Scale, Search, SlidersHorizontal, Target, Waypoints } from "lucide-react";
 import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { CompanySearch } from "./components/CompanySearch";
@@ -10,6 +10,7 @@ const page = <K extends string>(load: () => Promise<Record<K, React.ComponentTyp
 const Overview = lazy(async () => ({ default: (await import("./pages/Overview")).Overview }));
 const Explorer = lazy(async () => ({ default: (await import("./pages/Explorer")).Explorer }));
 const NewCompany = lazy(async () => ({ default: (await import("./pages/NewCompany")).NewCompanyPage }));
+const Graph = lazy(async () => ({ default: (await import("./pages/Graph")).GraphPage }));
 const SECTIONS: Record<string, { label: string; icon: typeof Search; view: React.LazyExoticComponent<React.ComponentType<{ s: Subject }>> }> = {
   profile: { label: "Financial Profile", icon: Building2, view: page(() => import("./pages/Profile"), "Profile") },
   health: { label: "Health & Recommendations", icon: HeartPulse, view: page(() => import("./pages/Health"), "Health") },
@@ -36,6 +37,7 @@ function Sidebar() {
       <NavLink to="/" end><LayoutGrid size={17} />Overview</NavLink>
       <NavLink to="/companies"><ChartNoAxesColumn size={17} />Company Explorer</NavLink>
       <NavLink to="/new"><FilePlus2 size={17} />New Company Analysis</NavLink>
+      <NavLink to="/graph"><Waypoints size={17} />Knowledge Graph</NavLink>
       <h6>Company</h6>
       {id && last && last.id === id && <div className="nav-company" title={last.name}>{last.name}</div>}
       {Object.entries(SECTIONS).map(([k, v]) => {
@@ -124,6 +126,7 @@ export function App() {
               <Route path="/" element={<Overview />} />
               <Route path="/companies" element={<Explorer />} />
               <Route path="/new" element={<NewCompany />} />
+              <Route path="/graph" element={<Graph />} />
               <Route path="/select/:section" element={<Select />} />
               <Route path="/company/:id/:section" element={<CompanyFrame />} />
               <Route path="*" element={<Navigate to="/" replace />} />

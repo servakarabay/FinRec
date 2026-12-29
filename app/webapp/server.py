@@ -117,6 +117,17 @@ def overview(year: int | None = None):
     }
 
 
+@app.get("/api/sub-strategies/{sub_id}/companies")
+def recommended_companies(sub_id: str, year: int | None = None):
+    """Companies for which the engine recommends a sub-strategy, weakest overall score first."""
+    if sub_id not in engine_api.advisor().metadata()["sub_strategies"]:
+        raise HTTPException(404, f"Unknown sub-strategy {sub_id!r}")
+    y = _year(year)
+    d = index()[index().fiscal_year == y]
+    d = d[[s.get(sub_id) == "Recommended" for s in d.sub_status]].sort_values(["composite_score", "company_id"], ascending=[False, True])
+    return {"fiscal_year": y, "sub_strategy_id": sub_id, "company_ids": d.company_id.tolist()}
+
+
 @app.get("/api/companies/{company_id}/timeline")
 def timeline(company_id: str):
     """Statement totals, filing references and peer medians for every year of a company."""

@@ -19,12 +19,27 @@ If the port is taken: `python run.py --port 8010`.
 |---|---|
 | Overview | Dataset statistics, sector coverage, vulnerability distribution, most recommended strategies, data coverage |
 | Company Explorer | Search and filters over 470 to 715 companies per year, 2020-2025 |
+| Knowledge Graph | Interactive map of companies, sectors, ratios, warning signals, strategies and sub-strategies. Double-click a node to expand it |
 | Financial Profile | History against the sector, statement lines, KAP notification links |
 | New Company Analysis | Own figures or ratios, optional detail, previous year, currency and unit, live result |
 | Health & Recommendations | Vulnerability, three ranked strategies, eleven sub-strategies with evidence, scenarios, data reliability |
 | Peer Benchmarking | Sector medians and gaps, sector map, closest sector peers, financially similar companies |
 | What-if Simulator | Before and after for repayment, equity, asset sales, margin, revenue, financing cost, working capital |
 | Financial Optimization | Pareto frontier under your constraints, three suggested plans, scenario comparison |
+
+## Reading the Knowledge Graph
+
+Every node and arrow is a stored or live engine result for the selected year; the page adds no scores of its own.
+
+| Arrow | Meaning |
+|---|---|
+| `OPERATES_IN` | Sector of the company |
+| `SIMILAR_TO` | One of the five closest companies in the same sector and year |
+| `WEAK_IN` | The ratio is in the Moderate band, or High (thick arrow) |
+| `PRIORITY_1` to `PRIORITY_3` | Rank of the main strategy for the company |
+| `RECOMMENDED`, `CONDITIONAL`, `CONSIDER` | Status of the sub-strategy for the company |
+| `SUPPORTS` | A warning signal the company meets, and the sub-strategy it points to. Shown for Recommended and Conditional |
+| `PART_OF`, `TARGETS` | Sub-strategy of a strategy, and the ratio the strategy addresses |
 
 ## Limits to state when presenting
 

@@ -10,7 +10,7 @@ import { DIMENSION, STRATEGY } from "../theme";
 import { ITEM_LABEL, LINE_SOURCE } from "./Profile";
 
 /** Signals mix ratios, days, scores and amounts; the description says which one it is. */
-function signalValue(d: string, v: number | null, m: Money) {
+export function signalValue(d: string, v: number | null, m: Money) {
   if (missing(v)) return "n/a";
   if (/High band/.test(d)) return `${num(v)} pts`;
   if (/weakest third/.test(d)) return `${num(v, 0)}th pct`;

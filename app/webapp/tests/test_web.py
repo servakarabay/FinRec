@@ -62,10 +62,20 @@ def test_timeline_has_sources_and_peer_medians():
     assert y["peers"]["debt_to_equity"]["median"] == pytest.approx(a["peer_median"], abs=1e-5)
 
 
+def test_recommended_companies_match_the_engine():
+    subs = {x["id"]: x["status"] for x in c.get("/api/overview?year=2024").json()["sub_strategies"]}
+    for k, status in subs.items():
+        ids = c.get(f"/api/sub-strategies/{k}/companies?year=2024").json()["company_ids"]
+        assert len(ids) == len(set(ids)) == status.get("Recommended", 0)
+        live = engine_api.advisor().analyze_company(ids[0], 2024)["sub_strategies"]["items"]
+        assert next(x["status"] for x in live if x["sub_strategy_id"] == k) == "Recommended"
+
+
 def test_errors_and_paths():
     assert c.get("/api/overview?year=1999").status_code == 404
     assert c.get("/api/companies/none/timeline").status_code == 404
     assert c.post("/api/engine/simulate", json={"company_id": "C0022", "levers": {"equity_injection": 1}}).status_code == 422
+    assert c.get("/api/sub-strategies/S9.9/companies").status_code == 404
     assert c.get("/api/none").status_code == 404
     page = c.get("/company/C0063/health")
     assert page.status_code == 200 and "FinRec" in page.text
