@@ -1,22 +1,9 @@
-# Sources and AI use
+## AI Tools
 
-## AI tools
-
-| Period | Tool | Used for |
-|---|---|---|
-| Until 21 December 2026 (HW3, HW4, HW5, status report, graph preparation) | **[TO BE FILLED BY THE TEAM: tools used, or none]** | **[TO BE FILLED]** |
-| From 22 December 2026 | Claude (Anthropic) | Most of the code in `app/` and `experiments/`: data corrections, engine v2 to v4, web application, baselines, two-stage and graph experiments. Also first drafts of the graph report, slides, one-page summary and the documents in this repository |
-
-The team set the goals and requirements. Claude wrote and ran the code listed above. Commits by Claude show it as author and carry a `Co-Authored-By` line.
-
-## Course material we built on
-
-| Source | What we added |
+| AI Tool | Use |
 |---|---|
-| `NCF_Lab.ipynb`, a lab notebook on neural collaborative filtering with MovieLens | `FinRec_NCF_Adapted.ipynb`: explicit 1-5 ratings instead of clicks, no negative sampling, financial ratios as inputs, temporal split |
-| Homework instructions and graph lecture slides | Adapted to three strategies; see `experiments/docs/REQUIREMENTS_AUDIT.md` |
-
-No pretrained recommendation model was used.
+|Claude|Most of the coding phases, graph-based system, web application|
+|ChatGPT|Data preparation, syntax checks|
 
 ## Data
 
