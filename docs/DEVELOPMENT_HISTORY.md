@@ -5,9 +5,9 @@ Those packages were imported on 27 December, each in its own commit, and the com
 
 | Date (2026) | Work | Evidence |
 |---|---|---|
-| 7 Nov | HW3: KNN with cosine and Pearson similarity, SVD, NMF, random 80/20 split | File dates; `coursework/HW3_surprise/` |
-| 5 Dec | HW4: matrix factorization and factorization machine on the temporal split | File dates; `coursework/HW4_mf_fm/` |
-| 7 Dec | HW5: similarity, Bayesian MF, GMF, NeuMF, scoring audit; status report | File dates; `coursework/HW5_similarity_bmf_ncf/` |
+| 5-8 Nov | HW3: KNN with cosine and Pearson similarity, SVD, NMF, random 80/20 split | File dates; `coursework/HW3_surprise/` |
+| 15-22 Dec | HW4: matrix factorization and factorization machine on the temporal split | File dates; `coursework/HW4_mf_fm/` |
+| 1-7 Dec | HW5: similarity, Bayesian MF, GMF, NeuMF, scoring audit; status report | File dates; `coursework/HW5_similarity_bmf_ncf/` |
 | 16 Dec | Company-strategy graph prepared, no graph model run yet | File dates; `coursework/graph_preparation/` |
 | 16-18 Dec | Engine v2: data audit, corrected scoring, new companies | Package time 18:54 UTC; import commit |
 | 18-20 Dec | Engine v3: common benchmark, 11 sub-strategies, sectors, what-if, API | Package time 19:46 UTC; import commit |
